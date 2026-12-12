@@ -17,7 +17,7 @@
 <link href="https://www.hammission.org/pt.html" hreflang="pt" rel="alternate"/>
 <link href="https://www.hammission.org/it.html" hreflang="it" rel="alternate"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&amp;family=Fredoka:wght@500;600;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&amp;family=Fredoka:wght@500;600;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b1a12,#eef6f1);--green:#1f7a55;--gold:#b8893b;--pink:light-dark(#ffd6e0,#4a2430);--soft:light-dark(#f1faf5,#0b2318);--muted:light-dark(#3d5247,#b7cbbf)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -40,6 +40,79 @@ nav b{font-family:Fraunces,Georgia,serif}
 .bpage{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}.bph.big{margin:0;border:2px solid #f3dcae;box-shadow:0 8px 0 #f3dcae;border-radius:20px}.bph.big img{aspect-ratio:auto;max-height:520px}.bph.big figcaption{font-size:13px}
 .ptl{padding-left:20px}.ptl li{margin:8px 0}.ptl span{color:#4a4e6a}.pn{max-width:none!important;display:flex;justify-content:space-between;gap:14px;margin-top:30px;font-family:Fredoka,sans-serif;font-weight:600}.srcs li{margin:8px 0}
 @media(max-width:800px){.bpage{grid-template-columns:1fr}}
+</style>
+<style id="book-edition">
+/* ===== Book edition ===== */
+:root{--navy:#1b1f4b;--cream:#fff7e6;--paper:#fffdf7;--gold:#c9962e;--rule:#e6d3a6;--coral:#e0704b;--teal:#1d6f86}
+body{background:var(--paper);font:18px/1.72 Lora,Georgia,serif;color:#24273f}
+h1,h2,h3,.hero h1{font-family:Fraunces,Georgia,serif!important;text-transform:none!important;letter-spacing:-.015em;font-weight:700}
+h1{font-variation-settings:"opsz" 144}
+h2{font-size:clamp(30px,3.6vw,46px);color:var(--navy)}
+h2::after{content:"";display:block;width:72px;height:2px;background:var(--gold);margin-top:16px}
+.dark h2,.hero h2{color:inherit}
+h3{font-size:22px;color:var(--navy)}
+.eyebrow{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-weight:600;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:#a8641c!important}
+.eyebrow[data-num]{display:flex;align-items:baseline;gap:14px}
+.eyebrow[data-num]::before{content:attr(data-num);font-family:Fraunces,Georgia,serif;font-size:64px;line-height:.8;letter-spacing:0;color:var(--gold);font-weight:500;font-style:italic}
+.dark .eyebrow[data-num]{justify-content:center}
+section.band{padding-block:84px}
+section.band.alt{background:var(--cream)}
+section.band+section.band::before,.photoband+section.band::before{content:"\2766";display:block;text-align:center;color:var(--gold);font-size:26px;margin:-60px auto 36px;line-height:1}
+.photoband{height:min(46vw,420px);background-size:cover;background-repeat:no-repeat;border-top:6px double var(--gold);border-bottom:6px double var(--gold);filter:saturate(.95)}
+.photoband+section.band::before{margin-top:-60px}
+.dropcap p:first-of-type::first-letter{float:left;font-family:Fraunces,Georgia,serif;font-size:4.2em;line-height:.82;padding:6px 10px 0 0;color:var(--coral);font-weight:700}
+/* hero: photographic, quiet */
+.hero{background:linear-gradient(100deg,rgba(17,20,52,.94) 0%,rgba(17,20,52,.82) 45%,rgba(17,20,52,.25) 100%),var(--hero,url(img/pair.jpg)) center/cover no-repeat!important;color:#fff7e6;border-bottom:6px double var(--gold)}
+.hero::before,.hero::after{display:none!important}
+.hero .wrap{padding-block:clamp(70px,9vw,130px)!important}
+.hero h1{color:#fff7e6!important;font-size:clamp(40px,5.4vw,70px)!important;line-height:1.04;font-weight:600;max-width:18ch}
+.hero h1::after{content:"";display:block;width:90px;height:3px;background:var(--gold);margin-top:22px}
+.hero p{font-size:20px;color:#f1e7d0;max-width:56ch}
+.hero .heroimg{display:none}
+.hero .emblem{width:64px;height:auto;margin-bottom:18px}
+.hero-chips{display:none!important}
+#v-home .hero{--hero:url(img/pair.jpg)}#v-why .hero{--hero:url(img/bond.jpg)}#v-learn .hero{--hero:url(img/b/d0.jpg)}#v-network .hero{--hero:url(img/pack.jpg)}#v-sources .hero{--hero:url(img/b/c1.jpg)}
+#v-why .hero .wrap,#v-home .hero .wrap{grid-template-columns:1fr!important}
+/* buttons */
+.btn,button{font-family:"Schibsted Grotesk",system-ui,sans-serif!important;font-weight:600!important;border-radius:4px!important;letter-spacing:.04em;text-transform:none;box-shadow:none!important}
+.btn{background:var(--gold)!important;color:#1b1f4b!important;padding:15px 26px!important}
+.btn.light,.light-btn{background:transparent!important;color:inherit!important;border:1.5px solid currentColor!important}
+.hero .btn.light{color:#fff7e6!important;border-color:#e9cf8d!important}
+/* cards, callouts: printed-page feel */
+.card,.prof,.callout,.quizbox{border-radius:6px!important;border:1px solid var(--rule)!important;box-shadow:0 1px 0 #fff inset,0 18px 40px -24px rgba(27,31,75,.35)!important;background:#fff}
+.card{border-top:3px solid var(--gold)!important}
+.callout{font-size:19px;font-style:italic;border-left:4px solid var(--gold)!important}
+.callout .eyebrow{font-style:normal}
+.prof{padding:18px}
+.bph{border-radius:3px!important;margin:0 0 14px}
+.bph img{border-radius:2px}
+.strip img,.split img{border-radius:4px!important;border:8px solid #fff;box-shadow:0 18px 40px -22px rgba(0,0,0,.5)}
+.tabs button{border-radius:2px!important;background:#fff;border:1px solid var(--rule)}
+.tabs button[aria-selected=true]{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important}
+.chips span{border-radius:2px}
+.toc{font-family:Lora,Georgia,serif;font-size:18px;columns:1;max-width:760px;padding:0;list-style:none;counter-reset:t}
+.toc li{display:flex;gap:10px;align-items:baseline;border-bottom:1px dotted #c9b88a;padding:8px 0;margin:0}
+.toc a{border:0;text-decoration:none}.toc a:hover{color:var(--coral)}
+/* nav: quieter, bookish */
+nav{background:#fffdf7!important;border-bottom:1px solid var(--rule)!important;box-shadow:0 6px 18px -14px rgba(0,0,0,.35)}
+nav a,nav b{color:var(--navy)!important}
+nav b{font-family:Fraunces,Georgia,serif!important;font-weight:700;font-size:20px}
+nav a{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+nav a.on{border-color:var(--gold)!important;color:#a8641c!important}
+nav .lang a{border:1px solid var(--rule)!important;border-radius:2px!important;color:var(--navy)!important;background:transparent!important}
+nav .lang a.on,nav .lang a[aria-current]{background:var(--navy)!important;color:#fff!important}
+.dark{background:var(--navy)!important}
+.dark h2::after{margin-left:auto;margin-right:auto}
+.bookfoot{border-top:6px double var(--gold)!important}
+@media(max-width:700px){.eyebrow[data-num]::before{font-size:46px}section.band{padding-block:60px}.hero h1{max-width:none}}
+h2{position:relative;padding-bottom:0}
+h2::after{content:""!important;position:static!important;display:block!important;width:72px!important;height:2px!important;border-radius:0!important;background:var(--gold)!important;margin-top:16px;transform:none!important}
+.dark h2::after{margin-left:auto!important;margin-right:auto!important}
+.benefits div{border-radius:6px!important;border:1px solid var(--rule)!important;border-top:3px solid var(--gold)!important;background:#fff!important;box-shadow:0 18px 40px -26px rgba(27,31,75,.35)}
+section.band+section.band::before,.photoband+section.band::before{font-size:34px!important}
+#v-home .hero{--hero:url(img/bond.jpg)}#v-why .hero{--hero:url(img/pair.jpg)}
+#v-home .hero{background-position:65% 40%!important}#v-learn .hero{background-position:60% 25%!important}
+@media(max-width:700px){nav{position:relative!important}nav .wrap{gap:2px 14px!important;padding-block:8px!important}nav a{padding:5px 0!important;font-size:12px!important}nav b{flex:0 0 100%;font-size:18px}}
 </style>
 </head>
 <body>
@@ -117,13 +190,14 @@ nav a.on{border-color:var(--green)}
 <a class="btn" href="#learn">Empieza el curso</a><a class="btn light" href="#find">Conoce a los animales</a>
 </div><img alt="Un perro salchicha apoyando la cabeza en la pierna de su persona" class="heroimg" src="img/bond.jpg"/></div></header>
 <section class="band"><div class="wrap split" style="align-items:start">
-<div><div class="eyebrow">Capítulo uno</div><h2>Por qué lo quieres</h2>
+<div class="dropcap"><div class="eyebrow" data-num="01">Capítulo uno</div><h2>Por qué lo quieres</h2>
 <p>Ya conoces esa sensación. El perro que corrió hacia ti como si fueras la persona más importante del mundo. El gato que eligió tu regazo entre todos los de la sala. Por un momento, fuiste suficiente, tal como eres.</p>
 <p>Eso es lo que quieres. No una mascota. Alguien que se alegre de que existas, todos los días, sin que se lo pidas.</p></div>
 <div class="callout"><div class="eyebrow">Pregúntate</div><p>¿Cuándo fue la última vez que alguien se alegró simplemente de verte entrar por la puerta?</p></div>
 </div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/pack.jpg);background-position:50% 50%"></div>
 <section class="band alt"><div class="wrap">
-<div class="eyebrow">Capítulo dos</div><h2>Por qué lo necesitas</h2>
+<div class="eyebrow" data-num="02">Capítulo dos</div><h2>Por qué lo necesitas</h2>
 <p>Las personas estamos hechas para conectar. Cuando eso falta, la vida se vuelve gris poco a poco, tan despacio que dejas de notarlo. Un animal devuelve lo que se fue perdiendo en silencio:</p>
 <div class="benefits" style="margin-top:22px">
 <div><h3>Una razón para levantarte</h3><p>Alguien espera su desayuno. Alguien necesita un paseo. El día tiene propósito antes de que tú le encuentres uno.</p></div>
@@ -134,14 +208,15 @@ nav a.on{border-color:var(--green)}
 <div><h3>Rutina</h3><p>Comidas, paseos y descanso a la misma hora cada día dan forma a semanas que de otro modo se confundirían.</p></div>
 </div></div></section>
 <section class="band"><div class="wrap split" style="align-items:start">
-<div><div class="eyebrow">Capítulo tres</div><h2>Por qué lo necesitas sin darte cuenta</h2>
+<div class="dropcap"><div class="eyebrow" data-num="03">Capítulo tres</div><h2>Por qué lo necesitas sin darte cuenta</h2>
 <p>La mayoría nunca dice "me siento solo". Dicen que están ocupados, cansados o bien. Llenan el silencio con la televisión y la noche con el teléfono. Hablan menos que antes, y ríen menos.</p>
 <p>Quienes más necesitan un animal suelen ser los últimos en saberlo: la viuda en la casa silenciosa, el niño que aprendió a no pedir mucho, el hombre que trabaja todo el día y no tiene a nadie al volver, el paciente que cuenta las horas en una cama de hospital.</p>
 <p>Si alguno de estos se parece a ti, o a alguien que amas, esta misión se hizo para ti.</p></div>
 <div class="callout"><div class="eyebrow">Señales silenciosas</div><ul><li>La casa se siente demasiado callada por la noche</li><li>Pasan días sin una conversación de verdad</li><li>Dejaste de hacer cosas que disfrutabas</li><li>Nadie notaría si te saltas una comida</li><li>Cuidas de todos, pero nadie cuida de ti</li></ul></div>
 </div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/yard.jpg);background-position:50% 40%"></div>
 <section class="band alt"><div class="wrap">
-<div class="eyebrow">Capítulo cuatro</div><h2>Cómo te ayudarán</h2>
+<div class="eyebrow" data-num="04">Capítulo cuatro</div><h2>Cómo te ayudarán</h2>
 <ol class="steps">
 <li><div><h3>Te harán moverte</h3><p>Los paseos, el juego y el cuidado mantienen activo el cuerpo y el espíritu.</p></div></li>
 <li><div><h3>Te harán hablar</h3><p>Un animal es la forma más fácil de iniciar una conversación, con vecinos, niños y desconocidos por igual.</p></div></li>
@@ -149,7 +224,7 @@ nav a.on{border-color:var(--green)}
 <li><div><h3>Se quedarán</h3><p>En las malas noticias, las noches difíciles y las recuperaciones largas, no se van y no juzgan.</p></div></li>
 </ol></div></section>
 <section class="band dark"><div class="wrap" style="text-align:center">
-<div class="eyebrow" style="color:#ffd9a8">Capítulo cinco</div><h2 style="display:inline-block">Amor incondicional</h2>
+<div class="eyebrow" data-num="05" style="color:#ffd9a8">Capítulo cinco</div><h2 style="display:inline-block">Amor incondicional</h2>
 <p style="margin:0 auto 14px;font-size:21px">A un animal no le importa lo que tienes, cómo te ves ni lo que hiciste mal ayer. Ama a la persona que tiene enfrente, hoy, por completo.</p>
 <p style="margin:0 auto 14px;font-size:21px">Ese amor no se compra. Es gratis. Espera en refugios de todo el mundo, en un perro que lleva meses esperando, en un gato al que han pasado por alto una y otra vez.</p>
 <p style="margin:0 auto 26px;font-size:24px;font-family:Fredoka,sans-serif;color:#ffd9a8">Tú los rescatas. Ellos te rescatan.</p>
@@ -177,13 +252,14 @@ nav a.on{border-color:var(--green)}
 <li><a href="#sources">Fuentes y créditos de las fotos</a></li>
 </ol></div></section>
 <section class="band alt" id="p1"><div class="wrap">
-<div class="eyebrow">Parte uno</div><h2>Los animales y su personalidad</h2>
+<div class="eyebrow" data-num="01">Parte uno</div><h2>Los animales y su personalidad</h2>
 <p>La raza indica tendencias, no certezas. Cada animal es único, y los mestizos suelen mezclar los rasgos de sus padres. Usa estos perfiles como punto de partida y luego conoce al animal en persona.</p>
 <div class="tabs" id="sp-tabs" role="tablist"></div>
 <div class="grid" id="breeds" style="margin-top:22px"></div>
 </div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/d1.jpg);background-position:50% 30%"></div>
 <section class="band" id="p2"><div class="wrap">
-<div class="eyebrow">Parte dos</div><h2>Las personas y su personalidad</h2>
+<div class="eyebrow" data-num="02">Parte dos</div><h2>Las personas y su personalidad</h2>
 <p>Encuéntrate abajo. La mayoría somos una mezcla de dos tipos; empieza por el que describe tu vida diaria, no tu mejor día.</p>
 <div class="quizbox">
 <div class="eyebrow">Prueba de un minuto</div><h3>¿Qué tipo de persona eres?</h3>
@@ -211,14 +287,15 @@ nav a.on{border-color:var(--green)}
 <div><h3>Su historia</h3><p>Pregunta por qué fue entregado, cuánto tiempo lleva bajo cuidado y qué dice la familia temporal de sus hábitos en casa. Nadie lo conoce mejor que ellos.</p></div>
 <div><h3>Dale tiempo</h3><p>Una guía común para animales rescatados: unos tres días para relajarse, tres semanas para aprender la rutina y tres meses para sentirse en casa. Planéalo.</p></div>
 </div></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/c4.jpg);background-position:50% 35%"></div>
 <section class="band" id="p3"><div class="wrap">
-<div class="eyebrow">Parte tres</div><h2>Las parejas</h2>
+<div class="eyebrow" data-num="03">Parte tres</div><h2>Las parejas</h2>
 <p>Cada tipo de persona con los animales que suelen encajar, y los que conviene pensar dos veces.</p>
 <div class="cards" id="matches" style="margin-top:22px"></div>
 <p style="margin-top:28px"><a class="btn" href="#find">Ahora encuentra a tu compañero</a></p>
 </div></section>
 <section class="band alt" id="p4"><div class="wrap">
-<div class="eyebrow">Parte cuatro</div><h2>Antes de llevarlo a casa</h2>
+<div class="eyebrow" data-num="04">Parte cuatro</div><h2>Antes de llevarlo a casa</h2>
 <p>El amor es el comienzo; la preparación es lo que mantiene unida a la pareja. Repasa esta lista antes de que llegue el animal.</p>
 <div class="benefits" style="margin-top:22px">
 <div><h3>El presupuesto honesto</h3><p>Comida, una visita anual al veterinario, vacunas, desparasitación, aseo y un fondo para emergencias. Las razas grandes y gigantes cuestan más en comida y cuidados. Pide precios reales a un veterinario de tu zona.</p></div>
@@ -228,8 +305,9 @@ nav a.on{border-color:var(--green)}
 <div><h3>La primera semana</h3><p>Mantenla tranquila. Visitas cortas de gente nueva, una rutina fija de comidas, paseos y sueño, y paciencia con los accidentes y la timidez.</p></div>
 <div><h3>Planea para toda la vida</h3><p>Los perros y gatos suelen vivir de 10 a 20 años, los caballos de 25 a 30. Decide ahora quién cuidaría al animal si tu vida cambia.</p></div>
 </div></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/h4.jpg);background-position:50% 45%"></div>
 <section class="band" id="p5"><div class="wrap split" style="align-items:start">
-<div><div class="eyebrow">Parte cinco</div><h2>Rescate mutuo para quienes más lo necesitan</h2>
+<div><div class="eyebrow" data-num="05">Parte cinco</div><h2>Rescate mutuo para quienes más lo necesitan</h2>
 <p>El corazón de esta misión: las personas que más ganan con el animal correcto suelen ser las más vulnerables, y muchos de los animales más ignorados, como los animales mayores y tranquilos, son ideales para ellas.</p>
 <ul class="facts">
 <li><b>Huérfanos y niños bajo tutela:</b> un animal dulce y paciente enseña confianza, responsabilidad y cariño constante.</li>
