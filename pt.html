@@ -71,7 +71,7 @@ section.band+section.band::before,.photoband+section.band::before{content:"\2766
 .hero .heroimg{display:none}
 .hero .emblem{width:64px;height:auto;margin-bottom:18px}
 .hero-chips{display:none!important}
-#v-home .hero{--hero:url(img/pair.jpg)}#v-why .hero{--hero:url(img/bond.jpg)}#v-learn .hero{--hero:url(img/b/d0.jpg)}#v-network .hero{--hero:url(img/pack.jpg)}#v-sources .hero{--hero:url(img/b/c1.jpg)}
+#v-home .hero{--hero:url(img/pair.jpg)}#v-why .hero{--hero:url(img/b/d9.jpg)}#v-learn .hero{--hero:url(img/b/d0.jpg)}#v-network .hero{--hero:url(img/pack.jpg)}#v-sources .hero{--hero:url(img/b/c1.jpg)}
 #v-why .hero .wrap,#v-home .hero .wrap{grid-template-columns:1fr!important}
 /* buttons */
 .btn,button{font-family:"Schibsted Grotesk",system-ui,sans-serif!important;font-weight:600!important;border-radius:4px!important;letter-spacing:.04em;text-transform:none;box-shadow:none!important}
@@ -110,7 +110,7 @@ h2::after{content:""!important;position:static!important;display:block!important
 .dark h2::after{margin-left:auto!important;margin-right:auto!important}
 .benefits div{border-radius:6px!important;border:1px solid var(--rule)!important;border-top:3px solid var(--gold)!important;background:#fff!important;box-shadow:0 18px 40px -26px rgba(27,31,75,.35)}
 section.band+section.band::before,.photoband+section.band::before{font-size:34px!important}
-#v-home .hero{--hero:url(img/bond.jpg)}#v-why .hero{--hero:url(img/pair.jpg)}
+#v-home .hero{--hero:none}#v-why .hero{--hero:url(img/b/d9.jpg)}
 #v-home .hero{background-position:65% 40%!important}#v-learn .hero{background-position:60% 25%!important}
 @media(max-width:700px){nav{position:relative!important}nav .wrap{gap:2px 14px!important;padding-block:8px!important}nav a{padding:5px 0!important;font-size:12px!important}nav b{flex:0 0 100%;font-size:18px}}
 
@@ -133,6 +133,47 @@ blockquote.pull p{font-family:Fraunces,Georgia,serif;font-style:italic;font-size
 .pn{display:flex;justify-content:space-between;gap:16px;margin-top:34px;padding-top:18px;border-top:6px double var(--gold)}
 .pn a{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:19px}
 @media(max-width:700px){blockquote.pull::before{font-size:70px;top:-28px}}
+
+/* pass 3: big and photographic */
+#v-home .hero{min-height:88vh;display:flex;align-items:center}
+#v-home .hero>.wrap{width:100%}
+#v-home .hero h1{font-size:clamp(44px,6.4vw,92px)!important;max-width:15ch!important;line-height:1.02}
+#v-home .hero p{font-size:clamp(18px,1.6vw,22px);max-width:46ch}
+#v-home .hero .emblem{display:none}
+.hero .btn{font-size:18px;padding:16px 30px}
+.view:not(#v-home) .hero{min-height:62vh;display:flex;align-items:center}
+.view:not(#v-home) .hero>.wrap{width:100%}
+.lead{font-size:20px;max-width:52ch}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.mosaic a{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:6px;box-shadow:0 14px 30px rgba(27,31,75,.18);text-decoration:none}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;display:block}
+.mosaic a:hover img{transform:scale(1.07)}
+.mosaic span{position:absolute;left:0;right:0;bottom:0;padding:60px 18px 18px;background:linear-gradient(transparent,rgba(17,20,52,.88));color:#fff7e6}
+.mosaic b{display:block;font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600;line-height:1.1}
+.mosaic i{display:block;font-size:14px;opacity:.9;margin-top:4px;font-style:normal}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:26px}
+.step3{position:relative;display:block;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 14px 30px rgba(27,31,75,.14);color:inherit;text-decoration:none;border-top:4px solid var(--gold)}
+.step3 img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.step3 .sn{position:absolute;top:14px;left:14px;width:52px;height:52px;border-radius:50%;background:var(--gold);color:#1b1f4b;font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step3 h3{margin:18px 20px 6px;font-family:Fraunces,Georgia,serif;font-size:24px}
+.step3 p{margin:0 20px 22px}
+.fullquote{background:linear-gradient(rgba(17,20,52,.62),rgba(17,20,52,.62)),url(img/pack.jpg) center/cover no-repeat;padding:18vh 0;text-align:center;color:#fff7e6}
+.fullquote blockquote{margin:0 auto 30px;max-width:24ch}
+.fullquote p{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(28px,4vw,52px);line-height:1.25;margin:0}
+.strip img{height:clamp(220px,26vw,360px)!important;object-fit:cover}
+@media(max-width:800px){.mosaic{grid-template-columns:repeat(2,1fr)}.steps3{grid-template-columns:1fr}#v-home .hero{min-height:80vh}.mosaic b{font-size:19px}}
+
+#v-home .hero{background:radial-gradient(ellipse at 80% 30%,#2b3373 0%,#1b1f4b 55%,#11143a 100%)!important}
+#v-home .hero>.wrap{display:grid!important;grid-template-columns:1.05fr 1fr!important;gap:56px;align-items:center}
+body{border-left:0!important;border-right:0!important}
+.herogrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;transform:rotate(-2deg)}
+.herogrid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px;border:5px solid #fff7e6;box-shadow:0 20px 40px rgba(0,0,0,.4)}
+.herogrid img:nth-child(2){transform:translateY(28px)}
+.herogrid img:nth-child(4){transform:translateY(28px)}
+.fullquote blockquote{max-width:32ch!important}
+#listen{position:fixed;right:20px;bottom:20px;z-index:9999;background:var(--gold);color:#1b1f4b;border:3px solid #1b1f4b;border-radius:40px;padding:14px 24px;font:700 18px/1 system-ui,Arial,sans-serif;box-shadow:0 10px 26px rgba(0,0,0,.3);cursor:pointer;display:flex;gap:10px;align-items:center}
+#listen[aria-pressed=true]{background:#1b1f4b;color:#fff7e6;border-color:var(--gold)}
+@media(max-width:800px){#v-home .hero>.wrap{grid-template-columns:1fr!important}.herogrid{transform:none;margin-top:10px}.herogrid img:nth-child(2),.herogrid img:nth-child(4){transform:none}}
 </style>
 </head>
 <body>
@@ -178,10 +219,27 @@ nav a.on{border-color:var(--green)}
 <div>
 <svg aria-hidden="true" class="emblem" viewbox="0 0 120 140"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"></path><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"></path><g fill="#fff7e6"><circle cx="60" cy="74" r="7"></circle><circle cx="49" cy="64" r="3.6"></circle><circle cx="56" cy="59" r="3.6"></circle><circle cx="64" cy="59" r="3.6"></circle><circle cx="71" cy="64" r="3.6"></circle></g></svg><div class="eyebrow">Uma rede mundial de resgate e educação</div><h1>O par certo resgata duas vidas: a da pessoa e a do animal.</h1><div class="chips hero-chips"><span>Afinidade por personalidade</span><span>Rede mundial de resgate</span><span>Educação em primeiro lugar</span><span>Organização sem fins lucrativos 501(c)(3)</span></div>
 <p>A Human - Animal Matching Mission une pessoas e animais pela personalidade, para que cada um encontre o companheiro de que realmente precisa. Quando o par é o certo, a pessoa é resgatada da solidão e das dificuldades, e o animal é resgatado do abandono ou da devolução.</p>
-<a class="btn" href="#why">Por que você precisa</a><a class="btn" href="#find">Encontre seu par</a><a class="btn light" href="#matching">Como funciona</a><a class="btn light" href="#help">Como ajudar</a>
+<a class="btn" href="#find">Encontre seu par</a><a class="btn light" href="#why">Por que você precisa</a>
 </div>
-<img alt="Um dachshund apoiando a cabeça na perna do seu dono" class="heroimg" src="img/bond.jpg"/>
+<div class="herogrid"><img alt="Golden Retriever" src="img/b/d1.jpg"/><img alt="Siamese cat" src="img/b/c2.jpg"/><img alt="Arabian horse" src="img/b/h1.jpg"/><img alt="Two dachshunds asleep together" src="img/pair.jpg"/></div>
 </div></header>
+<section class="band mosaicband"><div class="wrap">
+<div class="eyebrow">A Escola HAMM</div>
+<h2>Conheça-os pela personalidade</h2>
+<p class="lead">48 raças e espécies, cada uma com seu temperamento, sua energia e as pessoas com quem melhor combina.</p>
+<div class="mosaic" id="mosaic"></div>
+<div style="text-align:center;margin-top:30px;max-width:none"><a class="btn" href="#learn">Ver todas as raças</a></div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Como funciona</div>
+<h2>Três passos para uma combinação que dura</h2>
+<div class="steps3">
+<a class="step3" href="#learn"><img alt="A relaxed Ragdoll cat" src="img/b/c4.jpg"/><span class="sn">1</span><h3>Conheça o seu tipo</h3><p>Faça o teste rápido e descubra sua personalidade, sua energia e seu estilo de vida.</p></a>
+<a class="step3" href="#find"><img alt="A Cavalier King Charles Spaniel" src="img/b/d9.jpg"/><span class="sn">2</span><h3>Conheça os animais certos</h3><p>Veja raças e animais reais de abrigos descritos pela personalidade, não só pela aparência.</p></a>
+<a class="step3" href="#why"><img alt="Um dachshund apoiando a cabeça na perna do seu dono" src="img/bond.jpg"/><span class="sn">3</span><h3>Leve para casa uma combinação que dura</h3><p>Uma boa combinação significa menos devoluções e duas vidas resgatadas.</p></a>
+</div>
+</div></section>
+<section class="fullquote"><div class="wrap"><blockquote><p>O amor incondicional não se compra. Ele só pode ser encontrado, e já está esperando por você.</p></blockquote><a class="btn" href="#find">Encontre seu par</a></div></section>
 <section class="band"><div class="wrap">
 <h2>Uma missão, três organizações</h2>
 <div class="cards">
@@ -753,6 +811,13 @@ el.innerHTML=`<p><a href="#learn" data-back="1">← ${UI.back}</a></p><div class
 <p style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#learn" data-go="p2">${UI.quiz}</a><a class="btn" href="#find">${UI.see}</a></p>
 <p class="pn">${pv?`<a href="#b-${pv}">← ${UI.prev}: ${esc(list[f.ix-1][0])}</a>`:'<span></span>'}${nx?`<a href="#b-${nx}">${UI.next}: ${esc(list[f.ix+1][0])} →</a>`:''}</p>`}
 function renderCredits(){const out=[];Object.keys(BREEDS).forEach((k,si)=>BREEDS[k].forEach((r,ix)=>{const id=SPLETTER[si]+ix,cr=CREDIT[id];if(cr)out.push(`<li><b>${esc(r[0])}:</b> ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0])}${cr[1]?' · '+esc(cr[1]):''}</li>`)}));$('credlist').innerHTML=out.join('')}
+
+function renderMosaic(){const el=document.getElementById('mosaic');if(!el)return;el.innerHTML=['d1','c1','h1','d4','c2','d0','h4','o0'].map(id=>{const f=bfind(id);if(!f)return'';const r=f.r;return `<a href="#b-${id}"><img src="img/b/${id}.jpg" alt="${r[0]}" loading="lazy"><span><b>${r[0]}</b><i>${r[2]}</i></span></a>`}).join('')}
+try{renderMosaic()}catch(e){}
+
+(function(){if(!('speechSynthesis' in window))return;const L=document.documentElement.lang||'en';const T={en:['Listen','Stop'],es:['Escuchar','Detener'],pt:['Ouvir','Parar'],it:['Ascolta','Ferma']}[L]||['Listen','Stop'];const V={en:'en-US',es:'es-MX',pt:'pt-BR',it:'it-IT'}[L]||'en-US';const b=document.createElement('button');b.id='listen';b.type='button';b.setAttribute('aria-pressed','false');const set=on=>{b.setAttribute('aria-pressed',on);b.innerHTML=(on?'&#9632; ':'&#128266; ')+T[on?1:0]};set(false);document.body.appendChild(b);
+function txt(){const v=[...document.querySelectorAll('.view')].find(x=>x.offsetParent!==null)||document.querySelector('main')||document.body;return [...v.querySelectorAll('h1,h2,h3,p,li,blockquote')].filter(e=>e.offsetParent!==null&&!e.closest('nav,button,.mosaic span i')).map(e=>e.innerText.trim()).filter(Boolean)}
+b.onclick=()=>{if(speechSynthesis.speaking){speechSynthesis.cancel();set(false);return}const parts=txt();if(!parts.length)return;set(true);parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=V;u.rate=.95;if(i===parts.length-1)u.onend=()=>set(false);speechSynthesis.speak(u)})};window.addEventListener('hashchange',()=>{speechSynthesis.cancel();set(false)})})();
 function showSp(sp){document.querySelectorAll('#sp-tabs button').forEach(b=>b.setAttribute('aria-selected',b.textContent===sp));
 const si=Object.keys(BREEDS).indexOf(sp);$('breeds').innerHTML=BREEDS[sp].map(([n,sz,pers,best,note,v],ix)=>{const id='dcho'[si]+ix,cr=CREDIT[id]||[];return `<article class="prof"><figure class="bph"><a href="#b-${id}" tabindex="-1"><img src="img/b/${id}.jpg" alt="${esc(n)}" loading="lazy"></a><figcaption>Foto: ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0]||'')}${cr[1]?' · '+esc(cr[1]):''}</figcaption></figure><div class="meta">${esc(SING[sp]||sp)} · ${esc(sz)}</div><h3><a class="blink" href="#b-${id}">${esc(n)}</a></h3><p><b>Personalidade:</b> ${esc(pers)}</p>${bars(v)}<dl><dt class="good">Ideal para</dt><dd>${esc(best)}</dd><dt class="warn">Atenção</dt><dd>${esc(note)}</dd></dl><a class="more" href="#b-${id}">${UI.full} →</a></article>`}).join('')}
 $('sp-tabs').innerHTML=Object.keys(BREEDS).map(k=>`<button type="button" role="tab">${esc(k)}</button>`).join('');
