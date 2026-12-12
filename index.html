@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human - Animal Matching Mission</title>
+<meta name="description" content="Human - Animal Matching Mission (HAMM), a Texas 501(c)(3) charity: a free course on matching people and animals by personality. 48 breeds, 8 person types, 4 languages. The right match rescues two lives.">
+<link rel="icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.hammission.org/">
+<meta property="og:title" content="Human - Animal Matching Mission">
+<meta property="og:description" content="The right match rescues two lives. A free course on matching people and animals by personality, in 4 languages.">
+<meta property="og:image" content="https://www.hammission.org/img/og.jpg">
+<link rel="alternate" hreflang="en" href="https://www.hammission.org/">
+<link rel="alternate" hreflang="es" href="https://www.hammission.org/es.html">
+<link rel="alternate" hreflang="pt" href="https://www.hammission.org/pt.html">
+<link rel="alternate" hreflang="it" href="https://www.hammission.org/it.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b1a12,#eef6f1);--green:#1f7a55;--gold:#b8893b;--pink:light-dark(#ffd6e0,#4a2430);--soft:light-dark(#f1faf5,#0b2318);--muted:light-dark(#3d5247,#b7cbbf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
+a{color:inherit}p{max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section.band{padding-block:56px}.alt{background:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+.hero{background:linear-gradient(135deg,#0d2a1e,#1f5a40);color:#f6f1e6}.hero .btn{background:#b8893b;color:#0d1a12}.hero .btn.light{background:transparent;color:#f6f1e6;border:2px solid #f6f1e6}
+.eyebrow{font-size:14px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+nav b{font-family:Fraunces,Georgia,serif}
+.card{box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 34px rgba(0,0,0,.07)}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.benefits div{border-top:3px solid var(--gold);padding-top:14px}
+.bph{margin:-4px -4px 14px;border-radius:14px;overflow:hidden;background:#f3e7cc}.bph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.bph figcaption{font-size:11px;color:#5b5f7a;padding:4px 8px;line-height:1.3}.bph figcaption a{color:#5b5f7a}.blink{color:inherit;text-decoration:none}.blink:hover{color:var(--teal);text-decoration:underline}.prof .more{display:inline-block;margin-top:14px;font-family:Fredoka,sans-serif;font-weight:600;color:var(--teal)}
+.bpage{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}.bph.big{margin:0;border:2px solid #f3dcae;box-shadow:0 8px 0 #f3dcae;border-radius:20px}.bph.big img{aspect-ratio:auto;max-height:520px}.bph.big figcaption{font-size:13px}
+.ptl{padding-left:20px}.ptl li{margin:8px 0}.ptl span{color:#4a4e6a}.pn{max-width:none!important;display:flex;justify-content:space-between;gap:14px;margin-top:30px;font-family:Fredoka,sans-serif;font-weight:600}.srcs li{margin:8px 0}
+@media(max-width:800px){.bpage{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--green)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding-block:10px}
+nav b{font-weight:800;margin-right:auto;font-size:18px}
+nav a{text-decoration:none;font-weight:600;padding:10px 0;border-bottom:3px solid transparent}
+nav a.on{border-color:var(--green)}
+</style>
+<nav><div class="wrap"><b>Human - Animal Matching Mission</b><span class="lang"><a href="index.html" class="cur" onclick="location.href='index.html'+location.hash;return false">EN</a> <a href="es.html" onclick="location.href='es.html'+location.hash;return false">ES</a> <a href="pt.html" onclick="location.href='pt.html'+location.hash;return false">PT</a> <a href="it.html" onclick="location.href='it.html'+location.hash;return false">IT</a></span>
+<a href="#home">Home</a><a href="#why">Why you need one</a><a href="#learn">Learn</a><a href="#find">Find your match</a><a href="#network">Rescue network</a><a href="#matching">How matching works</a><a href="#sisters">Sister charities</a><a href="#help">How to help</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.view{display:none}.view.show{display:block}
+.hero{background:var(--green);color:#04140d}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:56px}
+.hero h1{font-size:clamp(36px,5.2vw,56px)}
+.hero p{font-size:20px}
+.heroimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;box-shadow:0 14px 44px rgba(0,0,0,.28)}
+.btn{display:inline-block;background:#04140d;color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px;margin:8px 10px 0 0}
+.btn.light{background:#fff;color:#04140d}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.card{background:var(--bg);border-radius:18px;padding:24px;box-shadow:0 2px 0 var(--green) inset,0 6px 24px rgba(0,0,0,.06)}
+.alt .card{background:var(--bg)}
+.card .n{font-size:40px;font-weight:800;color:var(--green);line-height:1}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+@media(max-width:780px){.split{grid-template-columns:1fr}}
+.tag{display:inline-block;background:var(--pink);padding:4px 12px;border-radius:999px;font-weight:600;font-size:15px;margin-bottom:12px}
+.facts{margin:0;padding:0 0 0 16px;list-style:none;border-left:4px solid var(--green)}
+.facts li{margin:6px 0;color:var(--muted)}.facts b{color:var(--ink)}
+.steps{counter-reset:s;display:grid;gap:18px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--green);color:#04140d;font-weight:800;font-size:24px}
+.dark{background:#0b1a12;color:#eef6f1}.dark a{color:#7ff0c0}
+</style>
+
+<!-- HOME -->
+<div class="view" id="v-home">
+<header class="hero"><div class="wrap">
+<div>
+<svg class="emblem" viewBox="0 0 120 140" aria-hidden="true"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"/><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"/><g fill="#fff7e6"><circle cx="60" cy="74" r="7"/><circle cx="49" cy="64" r="3.6"/><circle cx="56" cy="59" r="3.6"/><circle cx="64" cy="59" r="3.6"/><circle cx="71" cy="64" r="3.6"/></g></svg><div class="eyebrow">A worldwide rescue and education network</div><h1>The right match rescues two lives: the person's and the animal's.</h1><div class="chips hero-chips"><span>Personality matching</span><span>Global rescue network</span><span>Education first</span><span>501(c)(3) nonprofit</span></div>
+<p>Human - Animal Matching Mission connects people and animals by personality, so each one finds the companion it truly needs. When the match is right, the person is rescued from loneliness and hardship, and the animal is rescued from being abandoned or returned.</p>
+<a class="btn" href="#why">Why you need one</a><a class="btn" href="#find">Find your match</a><a class="btn light" href="#matching">How matching works</a><a class="btn light" href="#help">How to help</a>
+</div>
+<img class="heroimg" src="img/bond.jpg" alt="A dachshund resting its head on its person's leg">
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>One mission, three charities</h2>
+<div class="cards">
+<div class="card"><span class="tag">Main organization</span><h3>Human - Animal Matching Mission</h3><p>Matching people and animals by personality, for the mutual benefit and mutual rescue of both.</p><a href="#matching">Read more</a></div>
+<div class="card"><span class="tag">Sister charity</span><h3>Unconditional Universal Love</h3><p>Care and support for people in the greatest need, such as children in orphanages and patients in hospitals and hospices.</p><a href="#sisters">Read more</a></div>
+<div class="card"><span class="tag">Sister charity</span><h3>Unconditional Love Foundation</h3><p>Giving unconditional love to those who need it most.</p><a href="#sisters">Read more</a></div>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Who the matches serve</h2>
+<p>The people who gain most from the right animal are often the most vulnerable: orphans, the elderly, the ill, and others living through hardship or isolation. The animals gain a home that fits them and stays.</p>
+<div class="strip" style="margin-top:24px">
+<img src="img/rest.jpg" alt="A long-haired brown dachshund resting">
+<img src="img/yard.jpg" alt="A dachshund sitting in a sunny yard">
+<img src="img/pair.jpg" alt="Two dachshunds together on a chair">
+<img src="img/pack.jpg" alt="Several dachshunds asleep together on a blanket">
+</div>
+</div></section>
+</div>
+
+<!-- WHY -->
+<div class="view" id="v-why">
+<header class="hero"><div class="wrap" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)"><div>
+<div class="eyebrow">Before you begin</div>
+<h1>The love you have been looking for is waiting for you.</h1>
+<p>No conditions. No price. No history it holds against you. It only asks to be found.</p>
+<a class="btn" href="#learn">Start the course</a><a class="btn light" href="#find">Meet the animals</a>
+</div><img class="heroimg" src="img/bond.jpg" alt="A dachshund resting its head on its person's leg"></div></header>
+
+<section class="band"><div class="wrap split" style="align-items:start">
+<div><div class="eyebrow">Chapter One</div><h2>Why you want one</h2>
+<p>You already know the feeling. The dog that ran to you as if you were the most important person in the world. The cat that chose your lap out of every lap in the room. For a moment, you were enough, exactly as you are.</p>
+<p>That is what you want. Not a pet. A someone who is glad you exist, every single day, without being asked.</p></div>
+<div class="callout"><div class="eyebrow">Ask yourself</div><p>When was the last time someone was simply happy to see you walk through the door?</p></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Chapter Two</div><h2>Why you need one</h2>
+<p>People are built for connection. When it is missing, life goes gray slowly, so slowly you stop noticing. An animal brings back what quietly went missing:</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>A reason to get up</h3><p>Someone is waiting for breakfast. Someone needs a walk. The day has a purpose before you have found one yourself.</p></div>
+<div><h3>A reason to go outside</h3><p>The walk you would have skipped happens anyway, and with it the sun, the air, and the neighbor who stops to say hello.</p></div>
+<div><h3>Touch</h3><p>A warm head on your knee, a purr against your chest. Many people go days without a kind touch. An animal gives it freely.</p></div>
+<div><h3>Someone to care for</h3><p>Being needed is its own medicine. Caring for another life reminds you that your life matters too.</p></div>
+<div><h3>Calm</h3><p>Stroking an animal slows you down. The worries of the day get smaller while it breathes quietly beside you.</p></div>
+<div><h3>Routine</h3><p>Meals, walks and rest at the same times every day give shape to weeks that might otherwise blur together.</p></div>
+</div></div></section>
+
+<section class="band"><div class="wrap split" style="align-items:start">
+<div><div class="eyebrow">Chapter Three</div><h2>Why you need one without realizing it</h2>
+<p>Most people never say "I am lonely." They say they are busy, or tired, or fine. They fill the silence with television and the evening with their phone. They talk less than they used to, and laugh less.</p>
+<p>The ones who need an animal most are often the last to know it: the widow in the quiet house, the child who has learned not to ask for much, the man who works all day and comes home to no one, the patient counting hours in a hospital bed.</p>
+<p>If any of these sound like you, or like someone you love, this mission was made for you.</p></div>
+<div class="callout"><div class="eyebrow">Quiet signs</div><ul><li>The house feels too quiet in the evening</li><li>Days pass without a real conversation</li><li>You stopped doing things you used to enjoy</li><li>No one would notice if you skipped a meal</li><li>You give care to everyone but have no one to give it to you</li></ul></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Chapter Four</div><h2>How they will help you</h2>
+<ol class="steps">
+<li><div><h3>They will make you move</h3><p>Walks, play and care keep body and spirit active.</p></div></li>
+<li><div><h3>They will make you talk</h3><p>An animal is the easiest conversation starter in the world, with neighbors, children and strangers alike.</p></div></li>
+<li><div><h3>They will make you laugh</h3><p>Every animal is a small comedian. Laughter comes back to a home that had forgotten it.</p></div></li>
+<li><div><h3>They will stay</h3><p>Through bad news, hard nights and long recoveries, they do not leave and they do not judge.</p></div></li>
+</ol></div></section>
+
+<section class="band dark"><div class="wrap" style="text-align:center">
+<div class="eyebrow" style="color:#ffd9a8">Chapter Five</div><h2 style="display:inline-block">Unconditional love</h2>
+<p style="margin:0 auto 14px;font-size:21px">An animal does not care what you own, what you look like, or what you did wrong yesterday. It loves the person in front of it, today, completely.</p>
+<p style="margin:0 auto 14px;font-size:21px">That love cannot be bought. It is free. It is waiting in rescues all over the world, in a dog that has waited months, in a cat that has been passed over again and again.</p>
+<p style="margin:0 auto 26px;font-size:24px;font-family:Fredoka,sans-serif;color:#ffd9a8">You rescue them. They rescue you.</p>
+<a class="btn" href="#learn">Find the one that fits you</a>
+</div></section>
+</div>
+
+<!-- LEARN -->
+<div class="view" id="v-learn">
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
+<div class="eyebrow">The HAMM School</div>
+<h1>Know the animal. Know yourself. Then match.</h1>
+<p>A complete course on choosing a companion: the main breeds of dogs, cats and horses and their personalities, the main human personalities, and which ones fit which. Education comes first, because an informed choice is the match that lasts.</p>
+<div class="chips hero-chips"><span>Part One: The animals</span><span>Part Two: The people</span><span>Part Three: The matches</span></div>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Contents</div><h2>What this course covers</h2>
+<ol class="toc">
+<li><a href="#why">Before you begin · Why you need one</a></li>
+<li><a href="#learn" data-go="p1">Part One · The animals and their personalities</a></li>
+<li><a href="#learn" data-go="p2">Part Two · The people and their personalities</a></li>
+<li><a href="#learn" data-go="p2b">How to read an animal's personality</a></li>
+<li><a href="#learn" data-go="p3">Part Three · The matches</a></li>
+<li><a href="#learn" data-go="p4">Part Four · Before you bring them home</a></li>
+<li><a href="#learn" data-go="p5">Part Five · Mutual rescue for those who need it most</a></li>
+<li><a href="#sources">Sources and photo credits</a></li>
+</ol></div></section>
+<section class="band alt" id="p1"><div class="wrap">
+<div class="eyebrow">Part One</div><h2>The animals and their personalities</h2>
+<p>Breed tells you tendencies, not certainties. Every animal is an individual, and mixed breeds often blend the traits of their parents. Use these profiles as a starting point, then meet the animal itself.</p>
+<div class="tabs" role="tablist" id="sp-tabs"></div>
+<div id="breeds" class="grid" style="margin-top:22px"></div>
+</div></section>
+<section class="band" id="p2"><div class="wrap">
+<div class="eyebrow">Part Two</div><h2>The people and their personalities</h2>
+<p>Find yourself below. Most people are a blend of two types; start with the one that describes your everyday life, not your best day.</p>
+<div class="quizbox">
+<div class="eyebrow">One-minute quiz</div><h3>Which person type are you?</h3>
+<form id="ptype" class="form">
+<label>A normal day for you is...<select name="q1"><option value="0">Quiet, at home</option><option value="1">Outdoors and moving</option><option value="2">Long hours at work</option><option value="3">Busy with family</option></select></label>
+<label>Your home is...<select name="q2"><option value="0">House with a yard</option><option value="1">Apartment or small home</option><option value="2">Farm or acreage</option></select></label>
+<label>Your age group<select name="q3"><option value="0">Under 60</option><option value="1">60 or older</option></select></label>
+<label>Children at home<select name="q4"><option value="0">No</option><option value="1">Yes</option></select></label>
+<label>You most want an animal for...<select name="q5"><option value="0">Company and comfort</option><option value="1">Adventure and exercise</option><option value="2">Training and teaching</option><option value="3">Healing through a hard time</option></select></label>
+<label>Hours the animal would be alone each day<select name="q6"><option value="0">0 to 4</option><option value="1">5 to 8</option><option value="2">More than 8</option></select></label>
+<div class="wide"><button type="submit">Show my type</button></div>
+</form>
+<div id="ptres" aria-live="polite"></div>
+</div>
+<div id="people" class="grid" style="margin-top:22px"></div>
+</div></section>
+<section class="band alt" id="p2b"><div class="wrap">
+<div class="eyebrow">Read the animal</div><h2>How to read an animal's personality</h2>
+<p>A profile is a promise; meeting the animal is the proof. Before you decide, spend time with it and watch for these signs.</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>Body language</h3><p>A loose, wiggly body and soft eyes mean relaxed. A stiff body, tucked tail, pinned ears or a hard stare mean worried or warning. Cats show trust with slow blinks and a tail held high.</p></div>
+<div><h3>Energy</h3><p>Watch the animal after the first excitement passes. The calm it settles into is its everyday energy, and the one you will live with.</p></div>
+<div><h3>People</h3><p>Does it come to you, wait for you, or stay away? Gently touch its paws, ears and back. Easy acceptance is a good sign for families and for care visits.</p></div>
+<div><h3>Other animals</h3><p>Ask the rescue how it does with dogs, cats and small pets, and arrange a slow, supervised meeting with any animal you already have.</p></div>
+<div><h3>Its history</h3><p>Ask why it was surrendered, how long it has been in care, and what the foster family says about its habits at home. Fosters know the animal best.</p></div>
+<div><h3>Give it time</h3><p>A common guide for rescued animals: about three days to decompress, three weeks to learn the routine, and three months to feel at home. Plan for it.</p></div>
+</div></div></section>
+<section class="band" id="p3"><div class="wrap">
+<div class="eyebrow">Part Three</div><h2>The matches</h2>
+<p>Each person type with the animals that tend to fit, and the ones to think twice about.</p>
+<div id="matches" class="cards" style="margin-top:22px"></div>
+<p style="margin-top:28px"><a class="btn" href="#find">Now find your match</a></p>
+</div></section>
+<section class="band alt" id="p4"><div class="wrap">
+<div class="eyebrow">Part Four</div><h2>Before you bring them home</h2>
+<p>Love is the start; preparation is what keeps the match together. Go through this list before the animal arrives.</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>The honest budget</h3><p>Food, a yearly vet visit, vaccines, parasite prevention, grooming, and a fund for emergencies. Large and giant breeds cost more in food and care. Ask a local vet for real prices where you live.</p></div>
+<div><h3>The home check</h3><p>Secure fences and gates, cords and chemicals out of reach, toxic plants removed, a quiet corner that is the animal's own. For cats: high places, scratching posts, a litter box away from food.</p></div>
+<div><h3>The supply list</h3><p>Collar or harness with an ID tag, leash, bowls, bed, crate if used, toys, grooming tools, and the same food the rescue has been feeding for the first weeks.</p></div>
+<div><h3>Who does what</h3><p>Decide who feeds, walks, cleans and takes the animal to the vet. Agree on house rules before day one, so the animal hears one voice.</p></div>
+<div><h3>The first week</h3><p>Keep it quiet. Short visits from new people, a steady routine for meals, walks and sleep, and patience with accidents and shyness.</p></div>
+<div><h3>Plan for life</h3><p>Dogs and cats often live 10 to 20 years, horses 25 to 30. Decide now who would care for the animal if your life changes.</p></div>
+</div></div></section>
+<section class="band" id="p5"><div class="wrap split" style="align-items:start">
+<div><div class="eyebrow">Part Five</div><h2>Mutual rescue for those who need it most</h2>
+<p>The heart of this mission: the people who gain most from the right animal are often the most vulnerable, and many of the animals most often overlooked, such as calm senior animals, are well suited to them.</p>
+<ul class="facts">
+<li><b>Orphans and children in care:</b> a gentle, patient animal teaches trust, responsibility and steady affection.</li>
+<li><b>The elderly:</b> a calm companion gives routine, reasons to move, and company through the long hours.</li>
+<li><b>The ill and those recovering:</b> a quiet, devoted animal brings comfort and purpose on hard days.</li>
+<li><b>Senior and overlooked animals:</b> often calm, already trained, and the most grateful of all.</li>
+</ul>
+<p style="margin-top:18px">Where the person cannot care for an animal full time, supervised visits from calm, trained animals can still bring much of the same comfort.</p></div>
+<img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
+</div></section>
+</div>
+
+<!-- FIND -->
+<style>
+.quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:18px 0 26px}
+label{display:block;font-weight:600}
+select,input,textarea{width:100%;font:16px inherit;font-family:inherit;padding:12px;border-radius:12px;border:2px solid var(--muted);background:var(--bg);color:var(--ink);margin-top:6px}
+textarea{min-height:90px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:20px}
+.pet{background:var(--bg);border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.pet img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--pink)}
+.pet .b{padding:18px}
+.pet .fit{display:inline-block;background:var(--green);color:#04140d;font-weight:800;border-radius:999px;padding:3px 12px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{background:var(--soft);border-radius:999px;padding:3px 10px;font-size:14px}
+.empty{padding:28px;border:2px dashed var(--muted);border-radius:18px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.form .wide{grid-column:1/-1}
+button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border:0;background:var(--green);color:#04140d;cursor:pointer;min-height:44px}
+#status{margin-top:12px;font-weight:600}
+</style>
+<div class="view" id="v-find">
+<section class="band"><div class="wrap">
+<span class="tag">Find your match</span>
+<h2>Animals waiting for the right person</h2>
+<p>Each animal is listed by the rescue that cares for it, with its personality in plain words. Tell us a little about yourself, and the animals that fit you best rise to the top.</p>
+<div class="quiz">
+<label>Your energy<select id="q-energy"><option value="">Any</option><option value="1">Calm, quiet days</option><option value="2">Some walks and play</option><option value="3">Very active</option></select></label>
+<label>Your home<select id="q-home"><option value="">Any</option><option value="apt">Apartment</option><option value="house">House with yard</option></select></label>
+<label>Children at home<select id="q-kids"><option value="">Doesn't matter</option><option value="yes">Yes</option></select></label>
+<label>Other pets<select id="q-pets"><option value="">Doesn't matter</option><option value="yes">Yes</option></select></label>
+<label>Looking for<select id="q-species"><option value="">Any animal</option><option value="Dog">Dog</option><option value="Cat">Cat</option><option value="Other">Other</option></select></label>
+</div>
+<div id="list" class="grid"></div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>For rescues: list an animal</h2>
+<p>Rescues that work with Human - Animal Matching Mission can add each animal here, with its personality, so people can find the right one.</p>
+<form id="addform" class="form">
+<label>Animal's name<input name="name" required maxlength="60"></label>
+<label>Species<select name="species"><option value="Dog">Dog</option><option value="Cat">Cat</option><option value="Other">Other</option></select></label>
+<label>Breed or mix<input name="breed" maxlength="60"></label>
+<label>Age<input name="age" maxlength="30" placeholder="e.g. 2 years"></label>
+<label>Energy<select name="energy"><option value="1">Calm</option><option value="2" selected>Moderate</option><option value="3">High</option></select></label>
+<label>Best home<select name="home"><option value="any">Any</option><option value="house">House with yard</option><option value="apt">Apartment is fine</option></select></label>
+<label>Good with children<select name="kids"><option value="yes">Yes</option><option value="no">No</option><option value="unknown">Not known</option></select></label>
+<label>Good with other pets<select name="pets"><option value="yes">Yes</option><option value="no">No</option><option value="unknown">Not known</option></select></label>
+<label class="wide">Personality, in your own words<textarea name="personality" required maxlength="600"></textarea></label>
+<label>Rescue name<input name="rescue" required maxlength="80"></label>
+<label>Rescue city<input name="city" maxlength="60"></label>
+<label>Rescue website (https://...)<input name="link" maxlength="200"></label>
+<label>Photo link (https://...)<input name="photo" maxlength="300"></label>
+<div class="wide"><button type="submit">Add this animal</button><div id="status"></div></div>
+</form>
+</div></section>
+</div>
+
+<!-- NETWORK -->
+<div class="view" id="v-network">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">The Global Rescue Network</div>
+<h1>One place where every rescue's animals can be seen, understood and matched.</h1>
+<p>Human - Animal Matching Mission invites dog, cat and animal rescues everywhere to list their animals by personality, free of charge. Every partner rescue reaches people searching for the right companion, and every match is built to last.</p>
+<a class="btn" href="#join">Join the network</a><a class="btn light" href="#find">See the animals</a>
+</div><img class="heroimg" src="img/pack.jpg" alt="A group of dogs together"></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Why rescues join</div><h2>Built for rescues, at no cost</h2>
+<div class="benefits">
+<div><h3>Free listing</h3><p>No fees, no contracts. A 501(c)(3) nonprofit service for rescues of every size.</p></div>
+<div><h3>Personality first</h3><p>Each animal is presented by character and needs, not only by breed and age, so people choose with understanding.</p></div>
+<div><h3>Matches that last</h3><p>The aim is better-informed adopters, so matches stay matched and fewer animals come back.</p></div>
+<div><h3>Your name, your link</h3><p>Every animal carries your rescue's name and a direct link to you. Adoptions stay with you.</p></div>
+<div><h3>Worldwide reach</h3><p>One shared directory, open to rescues in any country.</p></div>
+<div><h3>Education included</h3><p>Guides on choosing a companion prepare people before they ever contact you.</p></div>
+</div></div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">How it works</div><h2>Three steps to join</h2>
+<ol class="steps">
+<li><div><h3>Apply</h3><p>Send your rescue's details with the form below.</p></div></li>
+<li><div><h3>Verification</h3><p>Human - Animal Matching Mission confirms each rescue before it is listed, to keep the network trustworthy.</p></div></li>
+<li><div><h3>List your animals</h3><p>Add each animal with its photo and personality. People find them on Find your match.</p></div></li>
+</ol></div></section>
+<section class="band" id="join"><div class="wrap">
+<div class="eyebrow">Partner application</div><h2>Join the Global Rescue Network</h2>
+<form id="joinform" class="form">
+<label>Rescue name<input name="rescue" required maxlength="100"></label>
+<label>Country<input name="country" required maxlength="60"></label>
+<label>City<input name="city" maxlength="60"></label>
+<label>Animals you care for<select name="kinds"><option>Dogs</option><option>Cats</option><option>Dogs and cats</option><option>Other animals</option></select></label>
+<label>Contact name<input name="contact" required maxlength="80"></label>
+<label>Contact email<input name="email" type="email" required maxlength="120"></label>
+<label>Website or social page (https://...)<input name="link" maxlength="200"></label>
+<label>Registration or charity number, if any<input name="reg" maxlength="60"></label>
+<label class="wide">About your rescue<textarea name="about" maxlength="800"></textarea></label>
+<div class="wide"><button type="submit">Send application</button><div id="jstatus" style="margin-top:12px;font-weight:600"></div></div>
+</form></div></section>
+</div>
+
+<!-- MATCHING -->
+<div class="view" id="v-matching">
+<section class="band"><div class="wrap split">
+<div>
+<span class="tag">How matching works</span>
+<h2>Personality first, then the match</h2>
+<p>Many adoptions fail because the person and the animal were a poor fit, not because either was bad. A calm person and a high-energy dog can both be wonderful and still be wrong for each other. Human - Animal Matching Mission is above all an educational effort: it teaches people to look at an animal's temperament, and at their own, before an animal comes home.</p>
+</div>
+<img src="img/rest.jpg" alt="A long-haired brown dachshund resting its head">
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>The four steps</h2>
+<ol class="steps">
+<li><div><h3>Know the person</h3><p>Personality, daily life, home, needs and hopes.</p></div></li>
+<li><div><h3>Know the animal</h3><p>Temperament, energy, history and needs.</p></div></li>
+<li><div><h3>Make the match</h3><p>Pair the two whose personalities fit, for the good of both.</p></div></li>
+<li><div><h3>Stay with them</h3><p>Guidance and follow-up so the bond lasts, and responsible companionship is learned.</p></div></li>
+</ol>
+</div></section>
+<section class="band"><div class="wrap split">
+<img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
+<div><h2>Mutual rescue</h2><p>The rescue goes both ways. The person gains companionship, comfort, healing and purpose. The animal gains a person who understands it and a home that does not give it back.</p></div>
+</div></section>
+</div>
+
+<!-- SISTERS -->
+<div class="view" id="v-sisters">
+<section class="band"><div class="wrap">
+<span class="tag">Sister charity</span>
+<h2>Unconditional Universal Love</h2>
+<div class="split" style="align-items:start">
+<p>Unconditional Universal Love is a contribution-based nonprofit that brings care and support to people in the greatest need, such as children in orphanages and patients in hospitals and hospices.</p>
+<ul class="facts"><li><b>Type:</b> Texas nonprofit corporation</li><li><b>Federal status:</b> 501(c)(3) public charity</li><li><b>EIN:</b> 39-4040864</li><li><b>Gifts:</b> tax-deductible as allowed by law</li></ul>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<span class="tag">Sister charity</span>
+<h2>Unconditional Love Foundation</h2>
+<div class="split" style="align-items:start">
+<p>Unconditional Love Foundation exists to give unconditional love to those who need it most.</p>
+<ul class="facts"><li><b>Type:</b> Texas nonprofit corporation</li><li><b>Federal status:</b> application in preparation</li></ul>
+</div>
+</div></section>
+</div>
+
+<!-- HELP -->
+<div class="view" id="v-help">
+<section class="band"><div class="wrap">
+<div class="eyebrow">How to help</div><h2>Five ways to help, in order of impact</h2>
+<p>The greatest help is not money. It is a life matched with a home, and a message carried further. Here is how you can help, starting with what matters most.</p>
+<ol class="steps" style="margin-top:26px">
+<li><div><h3>Adopt</h3><p>The best help of all. Learn your type, meet an animal that fits you, and give it a home for life. One right match rescues two lives.</p><a class="btn" href="#learn">Start with the course</a> <a class="btn" href="#find">See the animals</a></div></li>
+<li><div><h3>Link your website to ours</h3><p>Rescues, shelters, veterinarians, pet stores, trainers, schools, churches and community pages: add a link to Human - Animal Matching Mission on your site, and list your animals here. Every link brings the concept to more people, and every person who learns to match well is a match that lasts.</p><a class="btn" href="#network">Join the rescue network</a></div></li>
+<li><div><h3>Share the message</h3><p>Send this site to one person who lives alone, one family thinking about a pet, or one rescue that needs to be seen. Talk about matching by personality. Education spreads person by person.</p></div></li>
+<li><div><h3>Volunteer or give goods</h3><p>Help with matching, follow-up visits and education. Pet supplies, blankets and other essentials go to the people and animals served.</p><a class="btn" href="#contact">Offer your help</a></div></li>
+<li><div><h3>Give funds</h3><p>Money is part of the mission, but the last line item. Gifts to Human - Animal Matching Mission, a 501(c)(3) public charity (EIN 33-2104876), are tax-deductible as allowed by law. You can give securely through PayPal.</p><a class="btn" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD" target="_blank" rel="noopener">Donate through PayPal</a></div></li>
+</ol>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">For websites</div><h2>Add this link to your site</h2>
+<p>Copy the text below into your website's links or partners page.</p>
+<pre class="snippet">Human - Animal Matching Mission: match by personality, rescue two lives.
+https://www.hammission.org</pre>
+</div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about">
+<section class="band"><div class="wrap split" style="align-items:start">
+<div><h2>About</h2><p>Human - Animal Matching Mission is a Texas nonprofit corporation, formed in November 2024 and recognized by the IRS as a 501(c)(3) public charity. Its two sister charities were formed in Texas in August 2025. All three share one aim: to bring love and companionship to those who need it most.</p></div>
+<ul class="facts"><li><b>Human - Animal Matching Mission:</b> EIN 33-2104876, 501(c)(3) public charity, exempt since November 25, 2024</li><li><b>Unconditional Universal Love:</b> EIN 39-4040864, 501(c)(3) public charity, exempt since August 28, 2025</li><li><b>Unconditional Love Foundation:</b> Texas nonprofit corporation, federal application in preparation</li></ul>
+</div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+<section class="band dark"><div class="wrap">
+<h2>Get in touch</h2>
+<p>To adopt, link your website, volunteer, partner, or give, write to <a href="mailto:HumanAnimalMatchingMission@yahoo.com">HumanAnimalMatchingMission@yahoo.com</a>.</p>
+<p style="color:#b7cbbf;font-size:15px">Human - Animal Matching Mission, Austin, Texas.</p>
+</div></section>
+</div>
+
+<!-- BREED PAGE -->
+<div class="view" id="v-breed"><section class="band"><div class="wrap" id="bdetail"></div></section></div>
+
+<!-- SOURCES -->
+<div class="view" id="v-sources">
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
+<div class="eyebrow">Sources and credits</div>
+<h1>Where this course comes from</h1>
+<p>The breed profiles summarize general tendencies that breed clubs, registries and animal-welfare groups describe. They are a starting point, not a guarantee: every animal is an individual. The photographers below shared their work under free licenses.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Further reading</div><h2>Breed clubs and animal-care organizations</h2>
+<ul class="srcs">
+<li><a href="https://www.akc.org" target="_blank" rel="noopener">American Kennel Club</a>: dog breed standards and temperament</li>
+<li><a href="https://www.thekennelclub.org.uk" target="_blank" rel="noopener">The Kennel Club (UK)</a>: dog breed information</li>
+<li><a href="https://www.fci.be" target="_blank" rel="noopener">Fédération Cynologique Internationale</a>: the world dog organization</li>
+<li><a href="https://cfa.org" target="_blank" rel="noopener">The Cat Fanciers' Association</a>: cat breed profiles</li>
+<li><a href="https://tica.org" target="_blank" rel="noopener">The International Cat Association</a>: cat breed profiles</li>
+<li><a href="https://www.aqha.com" target="_blank" rel="noopener">American Quarter Horse Association</a>: horse breed information</li>
+<li><a href="https://www.aspca.org" target="_blank" rel="noopener">ASPCA</a>: pet care and adoption guidance</li>
+<li><a href="https://www.avma.org" target="_blank" rel="noopener">American Veterinary Medical Association</a>: animal health and ownership</li>
+</ul>
+<div class="eyebrow" style="margin-top:36px">Photo credits</div><h2>The photographers</h2>
+<p>Breed photos come from Wikimedia Commons and are used under the licenses shown. Select a name to see the original photo and its full license.</p>
+<ol class="srcs" id="credlist"></ol>
+</div></section>
+</div>
+
+<footer class="bookfoot"><div class="wrap">
+<div><b>Human - Animal Matching Mission</b> · Texas nonprofit corporation · 501(c)(3) public charity · EIN 33-2104876</div>
+<div>Sister charities: Unconditional Universal Love (EIN 39-4040864) · Unconditional Love Foundation</div>
+<div>© 2026 Human - Animal Matching Mission. Breed profiles describe general tendencies; every animal is an individual. <a href="#sources">Sources and photo credits</a></div>
+</div></footer>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tabs button{background:#fff;color:var(--navy);border:2px solid #e8cfa0;box-shadow:none;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.prof{background:#fff;border:2px solid #f3dcae;border-radius:20px;box-shadow:0 8px 0 #f3dcae;padding:22px}
+.prof .meta{font-family:Fredoka,sans-serif;color:var(--coral);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.prof dt{font-family:Fredoka,sans-serif;font-weight:600;margin-top:8px}.prof dd{margin:0}.prof dl{margin:10px 0 0}
+.bars{display:grid;gap:4px;margin-top:10px;font-family:Fredoka,sans-serif;font-size:14px}
+.bars div{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px}
+.bars i{display:block;height:10px;border-radius:5px;background:#f3e6cc;overflow:hidden}.bars i b{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--coral))}
+.good{color:#2f7d4f}.warn{color:#b2452b}
+.quizbox{background:#fff;border:3px solid var(--gold);border-radius:22px;padding:26px;margin-top:22px;box-shadow:0 8px 0 #f3dcae}
+.result{margin-top:20px;background:var(--mint);border-left:6px solid var(--teal);border-radius:0 16px 16px 0;padding:18px 22px}
+.result .big{font-family:Fredoka,sans-serif;font-size:28px;font-weight:700;color:var(--coral)}
+.bookfoot{background:var(--navy);color:#e8e6f5;font-size:14px;padding:26px 0;border-top:6px solid var(--gold)}
+.bookfoot b{color:var(--gold)}.bookfoot div div{margin:4px 0}
+.eyebrow,.prof .meta{color:#b4472a!important}.hero .eyebrow,.dark .eyebrow{color:#ffd9a8!important}
+.toc{columns:2 320px;padding-left:22px;font-family:Fredoka,sans-serif;font-size:19px}.toc li{margin:8px 0;break-inside:avoid}.toc a{text-decoration:none;border-bottom:2px dotted var(--coral)}
+section[id]{scroll-margin-top:130px}
+.callout{background:#fff;border:3px solid var(--gold);border-radius:20px;padding:24px;box-shadow:0 8px 0 #f3dcae;font-size:20px}
+.callout ul{margin:0;padding-left:20px}.callout li{margin:6px 0}
+.dark h2::after{left:50%;transform:translateX(-50%)}
+.snippet{background:#fff;border:2px dashed var(--coral);border-radius:14px;padding:18px;white-space:pre-wrap;font-size:16px}
+.steps .btn{margin-top:8px}
+.light-btn{background:#fff!important;color:var(--navy)!important;border:2px solid var(--coral);box-shadow:none!important}
+nav .lang{font-family:Fredoka,sans-serif}nav .lang a{display:inline-block;padding:4px 10px;border:2px solid var(--gold);border-radius:999px;margin-left:6px;text-transform:none}nav .lang a.cur{background:var(--gold);color:var(--navy)}
+/* ===== Book-style theme (matches the Warren Ashford book design) ===== */
+:root{--cream:#fff7e6;--navy:#1b1f4b;--teal:#1d6f86;--coral:#ef7d57;--gold:#f2b33d;--mint:#e6f2f1;--green:var(--teal);--bg:var(--cream);--ink:var(--navy);--soft:var(--mint);--pink:#fde3d6;--muted:#5a5f7d;color-scheme:light}
+body{background:var(--cream);color:var(--navy);font:18px/1.7 Lora,Georgia,serif;border-left:10px solid var(--coral);border-right:10px solid var(--coral)}
+h1,h2,h3,nav b,.btn,button,.tag,.eyebrow,label,.chips span,.fit,.n{font-family:Fredoka,system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:0;color:var(--navy)}
+nav{background:linear-gradient(90deg,var(--navy),var(--teal));border-bottom:5px solid var(--gold)}
+nav b{color:var(--gold);font-size:19px}
+nav a{color:#fff;font-family:Fredoka,sans-serif;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+nav a.on{border-color:var(--coral);color:var(--gold)}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#1b1f4b 0%,#1d6f86 58%,#f2a24d 100%)}
+.hero::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 70%,rgba(255,255,255,.07) 0 6deg,transparent 6deg 14deg);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{color:var(--gold);text-transform:uppercase;letter-spacing:.01em;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.hero p{color:#fff}
+.hero .btn{background:var(--coral);color:#fff;box-shadow:0 4px 0 #b9543a}
+.hero .btn.light{background:transparent;color:#fff;border:2px solid var(--gold);box-shadow:none}
+.heroimg{border:6px solid var(--gold);border-radius:22px}
+.emblem{width:84px;height:98px;display:block;margin-bottom:14px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.eyebrow{color:var(--coral);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+.hero .eyebrow{color:#ffd9a8}
+.hero-chips{margin-top:18px}.hero-chips span{border:0;color:#fff;font-weight:600;padding:6px 14px}
+.hero-chips span:nth-child(1){background:var(--teal)}.hero-chips span:nth-child(2){background:var(--coral)}.hero-chips span:nth-child(3){background:#2f8f5b}.hero-chips span:nth-child(4){background:#3b4cc0}
+.tag{background:var(--coral);color:#fff;text-transform:uppercase;letter-spacing:.14em;font-size:12px;padding:5px 14px}
+section.band{padding-block:64px;border-bottom:1px solid #f0dfc0}
+.alt{background:var(--mint)}
+h2{position:relative;padding-bottom:14px}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--coral),var(--gold))}
+.card,.pet{background:#fff;border:2px solid #f3dcae;border-radius:20px;box-shadow:0 8px 0 #f3dcae}
+.card .n{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--coral);color:#fff;font-size:28px;border:4px solid var(--gold)}
+.steps li::before{background:var(--coral);color:#fff;border:4px solid var(--gold);font-family:Fredoka,sans-serif}
+.facts{background:#e3f1f4;border-left:6px solid var(--teal);border-radius:0 14px 14px 0;padding:16px 20px}
+.facts li{color:var(--navy)}
+.strip img,.split img{border:5px solid #fff;box-shadow:0 8px 24px rgba(27,31,75,.18)}
+.benefits div{background:#fff;border:2px solid #f3dcae;border-top:6px solid var(--coral);border-radius:16px;padding:20px}
+button,.btn{background:var(--coral);color:#fff;box-shadow:0 4px 0 #b9543a}
+.pet .fit{background:var(--teal);color:#fff}
+.chips span{background:var(--mint)}
+select,input,textarea{border:2px solid #e8cfa0;background:#fff;color:var(--navy)}
+.dark{background:linear-gradient(180deg,#1b1f4b,#1d6f86);color:#fff}.dark h2{color:var(--gold)}.dark a{color:#ffd9a8}
+.empty{border-color:#e8cfa0;background:#fff}
+a{color:var(--teal)}
+</style>
+<script>
+{
+const views=['home','why','learn','find','network','matching','sisters','help','about','contact','breed','sources'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const BREEDS={
+Dogs:[
+['Labrador Retriever','Large','Friendly, eager to please, outgoing','Families, active people, first-time owners','Needs daily exercise and something to do; chews when bored',[5,5,5,5]],
+['Golden Retriever','Large','Gentle, patient, affectionate','Families with children, therapy work, seniors with mobility','Sheds heavily; does not like long hours alone',[4,5,5,5]],
+['German Shepherd','Large','Loyal, protective, intelligent','Experienced owners who will train daily','Needs firm, consistent training and lots of activity',[5,4,5,3]],
+['Beagle','Medium','Curious, merry, nose-driven','Active families, other dogs','Follows its nose and wanders; can be vocal',[4,4,2,5]],
+['Dachshund','Small','Bold, clever, devoted to its person','Apartments, singles, couples, seniors','Stubborn; protect its long back from jumping',[3,5,2,3]],
+['Poodle','Small to large','Very smart, elegant, sensitive','Allergy-conscious homes, people who enjoy training','Needs regular grooming and mental work',[4,4,5,4]],
+['Bulldog','Medium','Calm, easygoing, affectionate','Apartments, quiet homes, relaxed owners','Overheats easily; limited stamina',[2,5,2,4]],
+['Chihuahua','Toy','Alert, devoted, big personality','Seniors, singles, small spaces','Fragile with young children; can be wary of strangers',[3,5,3,2]],
+['Border Collie','Medium','Brilliant, intense, tireless worker','Farms, athletes, dog sports','Unhappy without a job; not for quiet homes',[5,3,5,3]],
+['Cavalier King Charles Spaniel','Small','Sweet, gentle, people-loving','Seniors, families, the ill or lonely','Does poorly when left alone',[3,5,4,5]],
+['Boxer','Large','Playful, energetic, protective of family','Active families with older children','Bouncy and strong; needs training early',[5,5,3,4]],
+['Greyhound','Large','Quiet, gentle, a "couch sprinter"','Calm adults, apartments, retirees','Must be leashed; may chase small animals',[2,4,3,4]],
+['Siberian Husky','Large','Friendly, independent, escape artist','Very active owners in cool climates','Needs huge exercise; howls and roams',[5,4,2,4]],
+['Shih Tzu','Toy','Affectionate, cheerful, lap dog','Seniors, apartments, low-activity homes','Daily coat care',[2,5,3,4]],
+['Australian Shepherd','Medium','Smart, energetic, loyal herder','Active owners, ranches, dog sports','Needs a job and daily exercise; may herd children',[5,4,5,4]],
+['Yorkshire Terrier','Toy','Brave, lively, affectionate','Apartments, seniors, singles','Fragile; can be vocal; coat care',[3,5,3,3]],
+['Pug','Small','Charming, clownish, loves people','Apartments, families, seniors','Breathing and heat issues from the flat face',[2,5,3,5]],
+['Rottweiler','Large','Confident, protective, devoted','Experienced owners with training time','Powerful; needs early socialization',[4,4,4,3]],
+['Bernese Mountain Dog','Giant','Calm, gentle, good-natured','Families with room, cool climates','Shorter lifespan; heavy shedding',[3,5,4,5]],
+['Doberman Pinscher','Large','Alert, loyal, intelligent','Experienced, active owners','Needs training and company; sensitive',[5,4,5,3]],
+['Miniature Schnauzer','Small','Spirited, friendly, watchful','Families, apartments','Barks to alert; regular grooming',[4,4,4,4]],
+['French Bulldog','Small','Easygoing, playful, adaptable','Apartments, city living','Heat and breathing issues; costly health care',[2,5,3,4]],
+['Bichon Frise','Small','Cheerful, gentle, people-oriented','Allergy-conscious homes, seniors','Dislikes being alone; grooming',[3,5,4,5]],
+['Great Dane','Giant','Gentle, friendly, calm indoors','Calm owners with space and budget','Shorter lifespan; large food costs',[3,4,3,4]],
+['Mixed-breed rescue','Any','Unique; often hardy and adaptable','Anyone, once matched by temperament','Meet the individual; ask the rescue about its history',[3,4,3,4]]],
+Cats:[
+['Domestic Shorthair','Medium','Varied, adaptable, independent','Almost any home','Personality varies widely; meet the cat',[3,3,3,4]],
+['Maine Coon','Large','Gentle giant, sociable, dog-like','Families, homes with dogs','Long coat needs brushing',[3,4,4,5]],
+['Siamese','Medium','Talkative, clingy, very social','People home most of the day','Loud and demanding when lonely',[4,5,4,4]],
+['Persian','Medium','Quiet, calm, decorative','Calm homes, seniors','Daily grooming; flat face can cause breathing issues',[1,4,2,3]],
+['Ragdoll','Large','Relaxed, floppy, affectionate','Families, first-time cat owners, the ill','Should be kept indoors; very trusting',[2,5,3,5]],
+['Bengal','Medium','Athletic, curious, wild-looking','Active owners who play with it daily','Climbs everything; bored Bengals cause mischief',[5,3,4,3]],
+['British Shorthair','Medium','Easygoing, quiet, dignified','Working people, apartments','Does not love being carried',[2,3,2,4]],
+['Abyssinian','Medium','Active, curious, playful','Active homes, people who play daily','Bored easily; not a lap cat',[5,3,4,4]],
+['Scottish Fold','Medium','Sweet, calm, adaptable','Quiet homes, seniors','Folded ears come with joint problems; ask about health',[2,4,3,4]],
+['Russian Blue','Medium','Gentle, reserved, loyal to its people','Quiet homes, working adults','Shy with strangers; likes routine',[3,4,3,3]],
+['Norwegian Forest Cat','Large','Friendly, calm, outdoorsy look','Families, homes with dogs','Thick coat needs brushing',[3,4,3,4]],
+['Senior adult cats','Any','Settled, calm, affectionate','Seniors, first-time owners, quiet homes','Possible health costs; very grateful',[1,5,3,4]],
+['Sphynx','Medium','Warm, extroverted, attention-loving','Allergy-aware homes, people home often','Needs baths and warmth',[4,5,3,4]]],
+Horses:[
+['Quarter Horse','Large','Calm, steady, willing','Beginners, ranch work, therapy riding','Needs regular work to stay sensible',[3,4,5,4]],
+['Arabian','Medium','Spirited, intelligent, people-bonded','Experienced riders, endurance','Sensitive; reacts to rough handling',[5,4,4,3]],
+['Thoroughbred','Large','Fast, sensitive, energetic','Experienced riders, sport','Can be nervous; needs confident handling',[5,3,4,2]],
+['Morgan','Medium','Versatile, kind, hardy','Families, driving and riding','Easy keeper; watch weight',[3,4,4,4]],
+['Miniature Horse','Small','Gentle, curious, sociable','Therapy visits, children, small acreage','Still a horse: needs space and care',[3,5,4,5]],
+['Draft breeds (Clydesdale, Percheron)','Very large','Gentle giants, patient','Calm owners with room and budget','Large feed and farrier costs',[2,4,4,4]]],
+'Other animals':[
+['Rabbit','Small','Gentle, social, quiet','Calm adults, indoor homes','Fragile; not ideal for small children; lives 8 to 12 years',[3,3,3,2]],
+['Guinea pig','Small','Chatty, social, easy to handle','Children with adult help, small homes','Should live in pairs',[2,4,2,4]],
+['Parakeet (budgie)','Small','Cheerful, social, can learn words','Seniors, apartments','Needs daily interaction; keep in pairs if alone often',[3,3,3,4]],
+['Senior animals of any species','Any','Settled, calm, grateful','Seniors, quiet homes, first-time owners','Possible health costs; huge rewards',[1,5,4,5]]]};
+const SING={Dogs:'Dog',Cats:'Cat',Horses:'Horse','Other animals':'Animal'};
+const BARS=['Energy','Affection','Trainability','With children'];
+const PEOPLE=[
+['The Quiet Homebody','Enjoys calm days at home, reading, TV, routine.','A low-energy, affectionate companion that loves the couch.'],
+['The Active Adventurer','Runs, hikes, travels outdoors, always on the move.','A high-energy partner that wants to go everywhere.'],
+['The Busy Professional','Long work days, out of the house, limited time.','An independent animal that is fine alone for hours.'],
+['The Family Hub','Children, noise, visitors, a full house.','A patient, sturdy, people-loving animal.'],
+['The Gentle Senior','Retired, slower pace, wants company and purpose.','A calm, small-to-medium, easy-care companion.'],
+['The Healing Heart','Living with illness, loss, loneliness or recovery.','A gentle, devoted animal that gives comfort.'],
+['The Trainer','Loves teaching, structure, sports and challenges.','A smart, driven animal that thrives on work.'],
+['The Small-Space Dweller','Apartment or small home, maybe close neighbors.','A quiet, compact animal with modest exercise needs.']];
+const MATCH=[
+['The Quiet Homebody','Bulldog, Shih Tzu, Greyhound, Persian, British Shorthair, senior animals','Border Collie, Husky, Bengal'],
+['The Active Adventurer','Labrador, Border Collie, Husky, Boxer, Arabian horse','Bulldog, Persian, Shih Tzu'],
+['The Busy Professional','British Shorthair, Domestic Shorthair, pairs of cats, adult Greyhound','Cavalier, Siamese, puppies of any breed'],
+['The Family Hub','Golden Retriever, Labrador, Beagle, Maine Coon, Ragdoll, Quarter Horse','Chihuahua, Siberian Husky for small children'],
+['The Gentle Senior','Cavalier, Shih Tzu, Dachshund, Ragdoll, Persian, Miniature Horse, senior animals','Boxer, Border Collie, Bengal'],
+['The Healing Heart','Golden Retriever, Cavalier, Ragdoll, Miniature Horse, senior animals','High-drive working breeds'],
+['The Trainer','Border Collie, German Shepherd, Poodle, Arabian, Bengal','Bulldog, Persian'],
+['The Small-Space Dweller','Dachshund, Shih Tzu, Chihuahua, Bulldog, Greyhound, most cats, rabbits','Husky, Border Collie, large drafts']];
+function bars(v){return '<div class="bars">'+BARS.map((b,i)=>`<div><span>${b}</span><i><b style="width:${v[i]*20}%"></b></i></div>`).join('')+'</div>'}
+const CREDIT={"d0": ["IDS.photos from Tiverton, UK", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"], "d1": ["Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedri", "Public domain", "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"], "d2": ["gomagoti", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"], "d3": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"], "d4": ["Katemil94", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"], "d5": ["Tim Wilson from Blaine, MN, USA", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg"], "d6": ["Av3553 at English Wikipedia.", "GFDL", "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg"], "d7": ["Bonnie van den Born, http://www.bonfoto.nl. The original uploader was ", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"], "d8": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"], "d9": ["Andreweatock", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"], "d10": ["Mood210", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"], "d11": ["Neurodoc", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"], "d12": ["xJaM (talk · contribs)", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"], "d13": ["Canino21", "Public domain", "https://commons.wikimedia.org/wiki/File:Shihtzu_(cropped).jpg"], "d14": ["Martin Voss", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"], "d15": ["Svenska Mässan from Sweden", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:(2_version)_Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg"], "d16": ["Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; deriva", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"], "d17": ["Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub (ADRK) e.V.", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Rottweiler_standing_facing_left.jpg"], "d18": ["FriendlyToaster", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"], "d19": ["Miroslav Cacik", "Copyrighted free use", "https://commons.wikimedia.org/wiki/File:Dobermann_handling.jpg"], "d20": ["Canarian", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper_(cropped).jpg"], "d21": ["Ildar Sagdejev (Specious)", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"], "d22": ["Heike Andres", "CC BY-SA 3.0 de", "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"], "d23": ["Lilly M", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"], "d24": ["Mribakov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Mongrel_1.jpg"], "c0": ["torne (where's my lens cap?)", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Three_stray_cats_in_Japan_street,_August_2014.jpg"], "c1": ["Wikimedia Commons contributor", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"], "c2": ["Meekahoo", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"], "c3": ["The original uploader was Lajoma at Finnish Wikipedia.", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"], "c4": ["Simone Johnsson", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg"], "c5": ["User:Lightburst", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"], "c6": ["BritishEmpire", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"], "c7": ["Karin Langner-Bahmann", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg"], "c8": ["Heikki Siltala", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"], "c9": ["Anna Utekhina http://kidsphoto.ru/", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"], "c10": ["Gangburgondes", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_(cropped).jpg"], "c11": ["Karin Langner-Bahmann, upload von Martin Bahmann", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"], "c12": ["Dmitry Makeev", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"], "h0": ["Rumo", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Roan.jpg"], "h1": ["Ealdgyth", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg"], "h2": ["Wikimedia Commons contributor", "Public domain", "https://commons.wikimedia.org/wiki/File:Applebite-Gentlemen.jpg"], "h3": ["Photo: Anthony Domire JR.", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:ChestnutSilver.jpg"], "h4": ["Just chaos", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Miniature_Horse2.jpg"], "h5": ["Bonnie U. Gruenberg", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Clydesdale_horse_by_Bonnie_Gruenberg.JPG"], "o0": ["Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Heimtier_004_2023_08_26.jpg"], "o1": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg"], "o2": ["Benjamint444", "GFDL 1.2", "https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg"], "o3": ["Human - Animal Matching Mission", "Used with permission", ""]};
+const UI={full:'Full profile',back:'Back to all breeds',suits:'Suits these person types',twice:'Think twice for these types',prev:'Previous',next:'Next',quiz:'Take the one-minute quiz',see:'See animals waiting now',size:'Size',none:'Fits many person types; meet the individual animal.',type:'Type'};
+const BTYPE={d0:[[1,3,6],[0,7]],d1:[[3,5,6],[2]],d2:[[6,1],[7,4]],d3:[[3,1],[2]],d4:[[7,4,0],[]],d5:[[6,3,4],[]],d6:[[0,7],[1]],d7:[[4,7,0],[3]],d8:[[6,1],[0,7,2]],d9:[[4,5,0],[2]],d10:[[1,3],[4,7]],d11:[[0,7,2],[]],d12:[[1],[7,2,0]],d13:[[0,4,7],[1]],d14:[[1,6],[0,7,2]],d15:[[7,4,0],[3]],d16:[[7,0,3],[1]],d17:[[6],[4,7]],d18:[[3,0],[7]],d19:[[6,1],[2,7]],d20:[[3,7],[]],d21:[[7,0],[1]],d22:[[4,5,7],[2]],d23:[[0],[7]],d24:[[],[]],c0:[[2,7],[]],c1:[[3],[]],c2:[[0,4,5],[2]],c3:[[0,4],[3]],c4:[[3,5,4],[]],c5:[[1,6],[0,4]],c6:[[2,7,0],[]],c7:[[1,3],[0,4]],c8:[[0,4],[]],c9:[[2,0],[3]],c10:[[3],[]],c11:[[4,0,5],[]],c12:[[0,5],[2]],h0:[[3,5],[]],h1:[[1,6],[4]],h2:[[1,6],[4,3]],h3:[[3],[]],h4:[[5,4,3],[]],h5:[[0],[]],o0:[[0,7],[3]],o1:[[3,7],[]],o2:[[4,7],[]],o3:[[4,5,0],[]]};
+const SPLETTER='dcho';
+function bfind(id){const si=SPLETTER.indexOf(id[0]),k=Object.keys(BREEDS)[si];if(!k)return null;const ix=+id.slice(1);const r=BREEDS[k][ix];return r?{k,ix,r}:null}
+function renderBreed(id){const f=bfind(id),el=$('bdetail');if(!f){el.innerHTML='';return}
+const [n,sz,pers,best,note,v]=f.r,cr=CREDIT[id]||[],list=BREEDS[f.k],L=SPLETTER[Object.keys(BREEDS).indexOf(f.k)];
+const [good,bad]=BTYPE[id]||[[],[]];
+const pt=i=>`<li><b>${UI.type} ${String.fromCharCode(65+i)}:</b> ${esc(PEOPLE[i][0])}. <span>${esc(PEOPLE[i][1])}</span></li>`;
+const pv=f.ix>0?L+(f.ix-1):'',nx=f.ix<list.length-1?L+(f.ix+1):'';
+el.innerHTML=`<p><a href="#learn" data-back="1">← ${UI.back}</a></p><div class="bpage"><figure class="bph big"><img src="img/b/${id}.jpg" alt="${esc(n)}"><figcaption>Photo: ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0]||'')}${cr[1]?' · '+esc(cr[1]):''}</figcaption></figure>
+<div class="prof"><div class="meta">${esc(SING[f.k]||f.k)} · ${UI.size}: ${esc(sz)}</div><h1 style="margin:.2em 0">${esc(n)}</h1><p><b>Personality:</b> ${esc(pers)}</p>${bars(v)}<dl><dt class="good">Best for</dt><dd>${esc(best)}</dd><dt class="warn">Keep in mind</dt><dd>${esc(note)}</dd></dl></div></div>
+<div class="split" style="margin-top:30px;align-items:start"><div><h2>${UI.suits}</h2>${good.length?`<ul class="ptl">${good.map(pt).join('')}</ul>`:`<p>${UI.none}</p>`}</div>${bad.length?`<div><h2>${UI.twice}</h2><ul class="ptl">${bad.map(pt).join('')}</ul></div>`:''}</div>
+<p style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#learn" data-go="p2">${UI.quiz}</a><a class="btn" href="#find">${UI.see}</a></p>
+<p class="pn">${pv?`<a href="#b-${pv}">← ${UI.prev}: ${esc(list[f.ix-1][0])}</a>`:'<span></span>'}${nx?`<a href="#b-${nx}">${UI.next}: ${esc(list[f.ix+1][0])} →</a>`:''}</p>`}
+function renderCredits(){const out=[];Object.keys(BREEDS).forEach((k,si)=>BREEDS[k].forEach((r,ix)=>{const id=SPLETTER[si]+ix,cr=CREDIT[id];if(cr)out.push(`<li><b>${esc(r[0])}:</b> ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0])}${cr[1]?' · '+esc(cr[1]):''}</li>`)}));$('credlist').innerHTML=out.join('')}
+function showSp(sp){document.querySelectorAll('#sp-tabs button').forEach(b=>b.setAttribute('aria-selected',b.textContent===sp));
+const si=Object.keys(BREEDS).indexOf(sp);$('breeds').innerHTML=BREEDS[sp].map(([n,sz,pers,best,note,v],ix)=>{const id='dcho'[si]+ix,cr=CREDIT[id]||[];return `<article class="prof"><figure class="bph"><a href="#b-${id}" tabindex="-1"><img src="img/b/${id}.jpg" alt="${esc(n)}" loading="lazy"></a><figcaption>Photo: ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0]||'')}${cr[1]?' · '+esc(cr[1]):''}</figcaption></figure><div class="meta">${esc(SING[sp]||sp)} · ${esc(sz)}</div><h3><a class="blink" href="#b-${id}">${esc(n)}</a></h3><p><b>Personality:</b> ${esc(pers)}</p>${bars(v)}<dl><dt class="good">Best for</dt><dd>${esc(best)}</dd><dt class="warn">Keep in mind</dt><dd>${esc(note)}</dd></dl><a class="more" href="#b-${id}">${UI.full} →</a></article>`}).join('')}
+$('sp-tabs').innerHTML=Object.keys(BREEDS).map(k=>`<button type="button" role="tab">${esc(k)}</button>`).join('');
+$('sp-tabs').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')showSp(e.target.textContent)});
+showSp('Dogs');
+$('people').innerHTML=PEOPLE.map(([n,d,w],i)=>`<article class="prof"><div class="meta">Type ${String.fromCharCode(65+i)}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><dl><dt class="good">Looks for</dt><dd>${esc(w)}</dd></dl></article>`).join('');
+$('matches').innerHTML=MATCH.map(([n,g,w],i)=>`<div class="card"><div class="n">${String.fromCharCode(65+i)}</div><h3>${esc(n)}</h3><p class="good"><b>Strong matches:</b> ${esc(g)}</p><p class="warn"><b>Think twice:</b> ${esc(w)}</p></div>`).join('');
+$('ptype').addEventListener('submit',e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const q=k=>+f[k];
+let t;
+if(q('q5')===3)t=5;else if(q('q3')===1)t=4;else if(q('q4')===1)t=3;else if(q('q5')===2)t=6;else if(q('q1')===1||q('q5')===1)t=1;else if(q('q1')===2||q('q6')===2)t=2;else if(q('q2')===1)t=7;else t=0;
+const P=PEOPLE[t],M=MATCH[t],L=String.fromCharCode(65+t);let extra=(q('q2')===2?' With land, a horse or a miniature horse may also fit you.':'')+(q('q6')===2&&t!==2?' Because the animal would be alone more than 8 hours, lean toward independent animals such as adult cats or a pair of cats.':'');
+$('ptres').innerHTML=`<div class="result"><div class="big">Type ${L}: ${esc(P[0])}</div><p>${esc(P[1])}</p><p class="good"><b>Strong matches:</b> ${esc(M[1])}</p><p class="warn"><b>Think twice:</b> ${esc(M[2])}</p><p>${esc(extra)}</p><a class="btn" href="#find">Find animals that fit me</a></div>`;});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();const go=()=>document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'});const want=a.getAttribute('href');if(want&&location.hash!==want){location.hash=want;setTimeout(go,60)}else go()}});
+let animals=[],db=null,loaded=false;
+function score(a){let s=0,m=0;const e=$('q-energy').value,h=$('q-home').value,k=$('q-kids').value,p=$('q-pets').value,sp=$('q-species').value;
+if(sp&&a.species!==sp)return -1;
+if(e){m+=3;s+=3-Math.abs(+e-(+a.energy||2))*1.5}
+if(h){m+=2;s+=(a.home==='any'||a.home===h||(h==='house'))?2:0}
+if(k==='yes'){m+=2;s+=a.kids==='yes'?2:a.kids==='unknown'?1:0}
+if(p==='yes'){m+=2;s+=a.pets==='yes'?2:a.pets==='unknown'?1:0}
+return m?Math.max(0,Math.round(s/m*100)):null}
+const lab={1:'Calm',2:'Moderate energy',3:'High energy'};
+function render(){const L=$('list');
+if(!loaded){L.innerHTML='<div class="empty">Loading the animals...</div>';return}
+const rows=animals.map(a=>({a,s:score(a)})).filter(x=>x.s!==-1).sort((x,y)=>(y.s??0)-(x.s??0));
+if(!rows.length){L.innerHTML='<div class="empty">The first rescues are joining now. While their animals are being added, take the course to learn your type, so you are ready to recognize your match. <a href="#learn">Start the course</a> · <a href="#network">Rescues: join the network</a></div>';return}
+L.innerHTML=rows.map(({a,s})=>`<article class="pet">${okUrl(a.photo)?`<img src="${esc(a.photo)}" alt="${esc(a.name)}">`:''}<div class="b">${s!=null?`<span class="fit">${s}% fit</span>`:''}<h3 style="margin-top:8px">${esc(a.name)}</h3><div>${esc([a.species,a.breed,a.age].filter(Boolean).join(' · '))}</div><div class="chips"><span>${esc(lab[a.energy]||'')}</span><span>Kids: ${esc(a.kids)}</span><span>Other pets: ${esc(a.pets)}</span></div><p>${esc(a.personality)}</p><div><b>${esc(a.rescue)}</b>${a.city?', '+esc(a.city):''}${okUrl(a.link)?` · <a href="${esc(a.link)}">Visit rescue</a>`:''}</div></div></article>`).join('')}
+['q-energy','q-home','q-kids','q-pets','q-species'].forEach(id=>$(id).addEventListener('change',render));
+render();
+const HASDB=typeof claude!=='undefined'&&claude&&typeof claude.use==='function';
+const timer=HASDB?setTimeout(()=>{if(!loaded){$('list').innerHTML='<div class="empty">The animal list could not be loaded right now.</div>'}},10000):0;
+if(!HASDB){loaded=true;animals=[];render()}
+const mailForm=(subj,f)=>{location.href='mailto:HumanAnimalMatchingMission@yahoo.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(Object.entries(f).filter(([k,v])=>v).map(([k,v])=>k+': '+v).join('\n'))};
+if(HASDB)claude.use('db').then(d=>{db=d;if(!db){clearTimeout(timer);$('list').innerHTML='<div class="empty">Sign in to see and add animals.</div>';return}
+db.collection('animals').onSnapshot(snap=>{clearTimeout(timer);loaded=true;animals=snap.docs.map(x=>({id:x.id,...x.data()}));render()},()=>{clearTimeout(timer);$('list').innerHTML='<div class="empty">The animal list could not be loaded right now.</div>'})});
+$('joinform').addEventListener('submit',async ev=>{ev.preventDefault();const st=$('jstatus');if(!HASDB){mailForm('Rescue network application',Object.fromEntries(new FormData(ev.target)));st.textContent='Your email program is opening with your application. Press Send there to finish.';return}if(!db){st.textContent='Applications need you to be signed in for now.';return}
+const f=Object.fromEntries(new FormData(ev.target));f.sent=Date.now();
+try{st.textContent='Sending...';await db.doc('partners/p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set(f);st.textContent='Thank you. Your application was received.';ev.target.reset()}catch(e){st.textContent='The application could not be sent right now.'}});
+$('addform').addEventListener('submit',async ev=>{ev.preventDefault();const st=$('status');if(!HASDB){mailForm('Animal listing',Object.fromEntries(new FormData(ev.target)));st.textContent='Your email program is opening with this animal. Press Send there to finish.';return}if(!db){st.textContent='Adding animals needs you to be signed in.';return}
+const f=Object.fromEntries(new FormData(ev.target));f.added=Date.now();
+try{st.textContent='Saving...';await db.doc('animals/a'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set(f);st.textContent=f.name+' was added.';ev.target.reset()}catch(e){st.textContent='This could not be saved. Rescues need to be invited to add animals.'}});
+function show(){let h=location.hash.slice(1);if(h==='join'){views.forEach(v=>document.getElementById('v-'+v).classList.toggle('show',v==='network'));setTimeout(()=>document.getElementById('join').scrollIntoView(),0);return}let bid='';if(h.startsWith('b-')){bid=h.slice(2);h='breed';renderBreed(bid)}if(h==='sources')renderCredits();if(!views.includes(h))h='home';
+views.forEach(v=>document.getElementById('v-'+v).classList.toggle('show',v===h));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(h==='breed'||h==='sources'?'learn':h)));
+window.scrollTo(0,0);}
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
