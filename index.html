@@ -113,6 +113,26 @@ section.band+section.band::before,.photoband+section.band::before{font-size:34px
 #v-home .hero{--hero:url(img/bond.jpg)}#v-why .hero{--hero:url(img/pair.jpg)}
 #v-home .hero{background-position:65% 40%!important}#v-learn .hero{background-position:60% 25%!important}
 @media(max-width:700px){nav{position:relative!important}nav .wrap{gap:2px 14px!important;padding-block:8px!important}nav a{padding:5px 0!important;font-size:12px!important}nav b{flex:0 0 100%;font-size:18px}}
+
+/* pass 2 */
+.quoteband{padding:46px 0!important;background:var(--paper)}
+.quoteband::before{display:none!important}
+blockquote.pull{margin:0 auto;max-width:34ch;text-align:center;padding:62px 10px 30px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);position:relative}
+blockquote.pull::before{content:"\201C";font-family:Fraunces,Georgia,serif;font-size:90px;line-height:1;color:var(--gold);position:absolute;top:-30px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 14px;height:64px;overflow:hidden}
+blockquote.pull p{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(23px,3vw,33px);line-height:1.35;color:var(--navy);margin:0}
+#v-matching .hero{--hero:url(img/yard.jpg)}
+#v-sisters .hero{--hero:url(img/b/c7.jpg)}
+#v-help .hero{--hero:url(img/b/d10.jpg)}
+#v-about .hero{--hero:url(img/b/d7.jpg)}
+#v-contact .hero{--hero:url(img/pair.jpg)}
+.bph.big{border:1px solid var(--rule)!important;box-shadow:0 0 0 6px var(--paper),0 0 0 7px var(--gold),0 18px 40px rgba(27,31,75,.18)!important;border-radius:4px!important;overflow:hidden}
+.bph.big img{border-radius:0!important}
+.bpage .prof h1{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4.5vw,52px)}
+.bpage .prof{border-top:4px solid var(--gold)!important}
+.ptl li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:34px;padding-top:18px;border-top:6px double var(--gold)}
+.pn a{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:19px}
+@media(max-width:700px){blockquote.pull::before{font-size:70px;top:-28px}}
 </style>
 </head>
 <body>
@@ -203,6 +223,7 @@ nav a.on{border-color:var(--green)}
 <div class="callout"><div class="eyebrow">Ask yourself</div><p>When was the last time someone was simply happy to see you walk through the door?</p></div>
 </div></section>
 
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Unconditional love cannot be bought. It can only be found, and it is already waiting for you.</p></blockquote></div></section>
 <div class="photoband" style="background-image:url(img/pack.jpg);background-position:50% 50%" aria-hidden="true"></div>
 <section class="band alt"><div class="wrap">
 <div class="eyebrow" data-num="02">Chapter Two</div><h2>Why you need one</h2>
@@ -269,6 +290,7 @@ nav a.on{border-color:var(--green)}
 <div class="tabs" role="tablist" id="sp-tabs"></div>
 <div id="breeds" class="grid" style="margin-top:22px"></div>
 </div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Know the animal. Know yourself. Then match.</p></blockquote></div></section>
 <div class="photoband" style="background-image:url(img/b/d1.jpg);background-position:50% 30%" aria-hidden="true"></div>
 <section class="band" id="p2"><div class="wrap">
 <div class="eyebrow" data-num="02">Part Two</div><h2>The people and their personalities</h2>
@@ -430,6 +452,12 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 
 <!-- MATCHING -->
 <div class="view" id="v-matching">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">How matching works</div>
+<h1>Two personalities. One bond that lasts.</h1>
+<p>A short guide to how a person and an animal are matched by temperament, so the home is right from the first day.</p>
+<a class="btn" href="#learn">Take the course</a><a class="btn light" href="#find">Meet the animals</a>
+</div></div></header>
 <section class="band"><div class="wrap split">
 <div>
 <span class="tag">How matching works</span>
@@ -447,6 +475,7 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 <li><div><h3>Stay with them</h3><p>Guidance and follow-up so the bond lasts, and responsible companionship is learned.</p></div></li>
 </ol>
 </div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>A calm person and a high-energy dog can both be wonderful and still be wrong for each other.</p></blockquote></div></section>
 <section class="band"><div class="wrap split">
 <img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
 <div><h2>Mutual rescue</h2><p>The rescue goes both ways. The person gains companionship, comfort, healing and purpose. The animal gains a person who understands it and a home that does not give it back.</p></div>
@@ -455,6 +484,11 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 
 <!-- SISTERS -->
 <div class="view" id="v-sisters">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">The family of charities</div>
+<h1>Three charities. One aim.</h1>
+<p>Human - Animal Matching Mission and its two sister charities share one purpose: to bring love and companionship to those who need it most.</p>
+</div></div></header>
 <section class="band"><div class="wrap">
 <span class="tag">Sister charity</span>
 <h2>Unconditional Universal Love</h2>
@@ -475,6 +509,12 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 
 <!-- HELP -->
 <div class="view" id="v-help">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">How to help</div>
+<h1>The greatest gift is a home.</h1>
+<p>Adopt first. Link and share second. Give last. Every way of helping brings an animal closer to the right person.</p>
+<a class="btn" href="#find">See the animals</a><a class="btn light" href="#network">Link your website</a>
+</div></div></header>
 <section class="band"><div class="wrap">
 <div class="eyebrow">How to help</div><h2>Five ways to help, in order of impact</h2>
 <p>The greatest help is not money. It is a life matched with a home, and a message carried further. Here is how you can help, starting with what matters most.</p>
@@ -496,15 +536,42 @@ https://www.hammission.org</pre>
 
 <!-- ABOUT -->
 <div class="view" id="v-about">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">About the mission</div>
+<h1>An education mission for people and animals.</h1>
+<p>A Texas nonprofit and 501(c)(3) public charity that teaches people to choose a companion by personality, theirs and the animal's.</p>
+</div></div></header>
 <section class="band"><div class="wrap split" style="align-items:start">
 <div><h2>About</h2><p>Human - Animal Matching Mission is a Texas nonprofit corporation, formed in November 2024 and recognized by the IRS as a 501(c)(3) public charity. Its two sister charities were formed in Texas in August 2025. All three share one aim: to bring love and companionship to those who need it most.</p></div>
 <ul class="facts"><li><b>Human - Animal Matching Mission:</b> EIN 33-2104876, 501(c)(3) public charity, exempt since November 25, 2024</li><li><b>Unconditional Universal Love:</b> EIN 39-4040864, 501(c)(3) public charity, exempt since August 28, 2025</li><li><b>Unconditional Love Foundation:</b> Texas nonprofit corporation, federal application in preparation</li></ul>
 </div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">What we believe</div><h2>Three principles</h2>
+<div class="cards">
+<div class="card"><span class="tag">First</span><h3>Education first</h3><p>An informed choice is the match that lasts. Everything here begins with learning about the animal and about yourself.</p></div>
+<div class="card"><span class="tag">Second</span><h3>A home before money</h3><p>The best help is an adoption. Links and shared messages come next. Funds are the last line item.</p></div>
+<div class="card"><span class="tag">Third</span><h3>Free for every rescue</h3><p>Rescues anywhere in the world can list their animals at no cost, so every animal can be seen.</p></div>
+</div>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>The right match rescues two lives: the person's and the animal's.</p></blockquote></div></section>
 </div>
 
 <!-- CONTACT -->
 <div class="view" id="v-contact">
-<section class="band dark"><div class="wrap">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Contact</div>
+<h1>We would love to hear from you.</h1>
+<p>One address for everything: adoptions, rescues, websites, volunteers and gifts.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="cards">
+<div class="card"><span class="tag">Adopt</span><h3>Looking for a companion</h3><p>Tell us about yourself and the kind of animal you hope to meet. Taking the course first helps you know your type.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Adoption">Write about adopting</a></div>
+<div class="card"><span class="tag">Rescues</span><h3>List your animals</h3><p>Rescues and shelters anywhere in the world can join the network and list their animals free of charge.</p><a href="#network">Join the network</a></div>
+<div class="card"><span class="tag">Websites</span><h3>Link to us</h3><p>Veterinarians, trainers, pet stores, schools and community pages: add our link and help the idea travel.</p><a href="#help">Get the link</a></div>
+<div class="card"><span class="tag">Give</span><h3>Volunteer or donate</h3><p>Time, goods and gifts all help. Gifts are tax-deductible as allowed by law.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Helping">Write about helping</a></div>
+</div>
+</div></section>
+<section class="band dark"><div class="wrap" style="text-align:center">
 <h2>Get in touch</h2>
 <p>To adopt, link your website, volunteer, partner, or give, write to <a href="mailto:HumanAnimalMatchingMission@yahoo.com">HumanAnimalMatchingMission@yahoo.com</a>.</p>
 <p style="color:#b7cbbf;font-size:15px">Human - Animal Matching Mission, Austin, Texas.</p>

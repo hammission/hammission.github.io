@@ -113,6 +113,26 @@ section.band+section.band::before,.photoband+section.band::before{font-size:34px
 #v-home .hero{--hero:url(img/bond.jpg)}#v-why .hero{--hero:url(img/pair.jpg)}
 #v-home .hero{background-position:65% 40%!important}#v-learn .hero{background-position:60% 25%!important}
 @media(max-width:700px){nav{position:relative!important}nav .wrap{gap:2px 14px!important;padding-block:8px!important}nav a{padding:5px 0!important;font-size:12px!important}nav b{flex:0 0 100%;font-size:18px}}
+
+/* pass 2 */
+.quoteband{padding:46px 0!important;background:var(--paper)}
+.quoteband::before{display:none!important}
+blockquote.pull{margin:0 auto;max-width:34ch;text-align:center;padding:62px 10px 30px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);position:relative}
+blockquote.pull::before{content:"\201C";font-family:Fraunces,Georgia,serif;font-size:90px;line-height:1;color:var(--gold);position:absolute;top:-30px;left:50%;transform:translateX(-50%);background:var(--paper);padding:0 14px;height:64px;overflow:hidden}
+blockquote.pull p{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:clamp(23px,3vw,33px);line-height:1.35;color:var(--navy);margin:0}
+#v-matching .hero{--hero:url(img/yard.jpg)}
+#v-sisters .hero{--hero:url(img/b/c7.jpg)}
+#v-help .hero{--hero:url(img/b/d10.jpg)}
+#v-about .hero{--hero:url(img/b/d7.jpg)}
+#v-contact .hero{--hero:url(img/pair.jpg)}
+.bph.big{border:1px solid var(--rule)!important;box-shadow:0 0 0 6px var(--paper),0 0 0 7px var(--gold),0 18px 40px rgba(27,31,75,.18)!important;border-radius:4px!important;overflow:hidden}
+.bph.big img{border-radius:0!important}
+.bpage .prof h1{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,4.5vw,52px)}
+.bpage .prof{border-top:4px solid var(--gold)!important}
+.ptl li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:34px;padding-top:18px;border-top:6px double var(--gold)}
+.pn a{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:19px}
+@media(max-width:700px){blockquote.pull::before{font-size:70px;top:-28px}}
 </style>
 </head>
 <body>
@@ -195,6 +215,7 @@ nav a.on{border-color:var(--green)}
 <p>È questo che desideri. Non un animale domestico. Qualcuno che sia felice che tu esista, ogni giorno, senza che tu lo chieda.</p></div>
 <div class="callout"><div class="eyebrow">Chiediti</div><p>Quand'è stata l'ultima volta che qualcuno è stato semplicemente felice di vederti entrare dalla porta?</p></div>
 </div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>L'amore incondizionato non si compra. Si può solo trovare, e ti sta già aspettando.</p></blockquote></div></section>
 <div aria-hidden="true" class="photoband" style="background-image:url(img/pack.jpg);background-position:50% 50%"></div>
 <section class="band alt"><div class="wrap">
 <div class="eyebrow" data-num="02">Capitolo due</div><h2>Perché ne hai bisogno</h2>
@@ -257,6 +278,7 @@ nav a.on{border-color:var(--green)}
 <div class="tabs" id="sp-tabs" role="tablist"></div>
 <div class="grid" id="breeds" style="margin-top:22px"></div>
 </div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Conosci l'animale. Conosci te stesso. Poi scegli.</p></blockquote></div></section>
 <div aria-hidden="true" class="photoband" style="background-image:url(img/b/d1.jpg);background-position:50% 30%"></div>
 <section class="band" id="p2"><div class="wrap">
 <div class="eyebrow" data-num="02">Parte seconda</div><h2>Le persone e la loro personalità</h2>
@@ -415,6 +437,12 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 </div>
 <!-- MATCHING -->
 <div class="view" id="v-matching">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Come funziona</div>
+<h1>Due personalità. Un legame che dura.</h1>
+<p>Una breve guida a come una persona e un animale vengono abbinati per temperamento, perché la casa sia quella giusta fin dal primo giorno.</p>
+<a class="btn" href="#learn">Segui il corso</a><a class="btn light" href="#find">Conosci gli animali</a>
+</div></div></header>
 <section class="band"><div class="wrap split">
 <div>
 <span class="tag">Come funziona</span>
@@ -432,6 +460,7 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 <li><div><h3>Restare accanto</h3><p>Guida e accompagnamento perché il legame duri e si impari una convivenza responsabile.</p></div></li>
 </ol>
 </div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Una persona calma e un cane molto energico possono essere entrambi meravigliosi e non essere comunque fatti l'uno per l'altro.</p></blockquote></div></section>
 <section class="band"><div class="wrap split">
 <img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/bond.jpg" style="aspect-ratio:4/3"/>
 <div><h2>Salvataggio reciproco</h2><p>Il salvataggio va in entrambe le direzioni. La persona trova compagnia, conforto, guarigione e uno scopo. L'animale trova qualcuno che lo capisce e una casa che non lo restituisce.</p></div>
@@ -439,6 +468,11 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 </div>
 <!-- SISTERS -->
 <div class="view" id="v-sisters">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">La famiglia di organizzazioni</div>
+<h1>Tre organizzazioni. Un solo scopo.</h1>
+<p>Human - Animal Matching Mission e le sue due organizzazioni sorelle condividono uno scopo: portare amore e compagnia a chi ne ha più bisogno.</p>
+</div></div></header>
 <section class="band"><div class="wrap">
 <span class="tag">Organizzazione sorella</span>
 <h2>Unconditional Universal Love</h2>
@@ -458,6 +492,12 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 </div>
 <!-- HELP -->
 <div class="view" id="v-help">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Come aiutare</div>
+<h1>Il dono più grande è una casa.</h1>
+<p>Prima adotta. Poi collega e condividi. Infine dona. Ogni modo di aiutare avvicina un animale alla persona giusta.</p>
+<a class="btn" href="#find">Vedi gli animali</a><a class="btn light" href="#network">Collega il tuo sito</a>
+</div></div></header>
 <section class="band"><div class="wrap">
 <div class="eyebrow">Come aiutare</div><h2>Cinque modi per aiutare, in ordine di impatto</h2>
 <p>L'aiuto più grande non è il denaro. È una vita unita a una casa, e un messaggio che arriva più lontano. Ecco come puoi aiutare, partendo da ciò che conta di più.</p>
@@ -478,14 +518,41 @@ https://www.hammission.org</pre>
 </div>
 <!-- ABOUT -->
 <div class="view" id="v-about">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">La missione</div>
+<h1>Una missione educativa per persone e animali.</h1>
+<p>Un'organizzazione non profit del Texas, ente di beneficenza pubblico 501(c)(3), che insegna a scegliere un compagno in base alla personalità, della persona e dell'animale.</p>
+</div></div></header>
 <section class="band"><div class="wrap split" style="align-items:start">
 <div><h2>Chi siamo</h2><p>Human - Animal Matching Mission è un ente non profit del Texas, costituito nel novembre 2024 e riconosciuto dall'IRS come ente di beneficenza pubblico 501(c)(3). Le sue due organizzazioni sorelle sono state costituite in Texas nell'agosto 2025. Tutte e tre condividono un unico scopo: portare amore e compagnia a chi ne ha più bisogno.</p></div>
 <ul class="facts"><li><b>Human - Animal Matching Mission:</b> EIN 33-2104876, ente di beneficenza pubblico 501(c)(3), esente dal 25 novembre 2024</li><li><b>Unconditional Universal Love:</b> EIN 39-4040864, ente di beneficenza pubblico 501(c)(3), esente dal 28 agosto 2025</li><li><b>Unconditional Love Foundation:</b> Ente non profit del Texas, domanda federale in preparazione</li></ul>
 </div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">In cosa crediamo</div><h2>Tre principi</h2>
+<div class="cards">
+<div class="card"><span class="tag">Primo</span><h3>Prima l'educazione</h3><p>Una scelta consapevole è l'abbinamento che dura. Qui tutto comincia dal conoscere l'animale e se stessi.</p></div>
+<div class="card"><span class="tag">Secondo</span><h3>Una casa prima del denaro</h3><p>L'aiuto migliore è un'adozione. Poi vengono i link e i messaggi condivisi. Il denaro è l'ultima voce.</p></div>
+<div class="card"><span class="tag">Terzo</span><h3>Gratis per ogni rifugio</h3><p>I rifugi di tutto il mondo possono pubblicare i loro animali gratuitamente, perché ogni animale possa essere visto.</p></div>
+</div>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>L'abbinamento giusto salva due vite: quella della persona e quella dell'animale.</p></blockquote></div></section>
 </div>
 <!-- CONTACT -->
 <div class="view" id="v-contact">
-<section class="band dark"><div class="wrap">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Contatti</div>
+<h1>Ci farebbe piacere sentirti.</h1>
+<p>Un solo indirizzo per tutto: adozioni, rifugi, siti web, volontari e donazioni.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="cards">
+<div class="card"><span class="tag">Adotta</span><h3>Cerchi un compagno</h3><p>Raccontaci di te e del tipo di animale che speri di incontrare. Seguire prima il corso ti aiuta a conoscere il tuo tipo.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Adoption">Scrivi per adottare</a></div>
+<div class="card"><span class="tag">Rifugi</span><h3>Pubblica i tuoi animali</h3><p>I rifugi di tutto il mondo possono entrare nella rete e pubblicare i loro animali gratuitamente.</p><a href="#network">Entra nella rete</a></div>
+<div class="card"><span class="tag">Siti web</span><h3>Collegati a noi</h3><p>Veterinari, addestratori, negozi di animali, scuole e pagine di comunità: aggiungete il nostro link e aiutate l'idea a viaggiare.</p><a href="#help">Prendi il link</a></div>
+<div class="card"><span class="tag">Dona</span><h3>Fai volontariato o dona</h3><p>Tempo, beni e donazioni sono tutti d'aiuto. Le donazioni sono deducibili nei limiti previsti dalla legge.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Helping">Scrivi per aiutare</a></div>
+</div>
+</div></section>
+<section class="band dark"><div class="wrap" style="text-align:center">
 <h2>Contattaci</h2>
 <p>Per adottare, collegare il tuo sito, fare volontariato, diventare partner o donare, scrivi a <a href="mailto:HumanAnimalMatchingMission@yahoo.com">HumanAnimalMatchingMission@yahoo.com</a>.</p>
 <p style="color:#b7cbbf;font-size:15px">Human - Animal Matching Mission, Austin, Texas.</p>
