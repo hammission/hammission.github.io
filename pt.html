@@ -70,6 +70,31 @@ nav b{font-family:Fraunces,Georgia,serif}
 .sh-wa{background:#1f8f4e}.sh-fb{background:#1d4fa8}.sh-x{background:#111}.sh-em{background:#a8641c}
 #shareMsg{display:none}
 </style>
+<style id="matchq-css">
+#mq-result,.mq-step{scroll-margin-top:140px}
+.matchq{background:linear-gradient(160deg,#fff7e6 0%,#fde3d6 100%)}
+.matchq h2{font-family:Fredoka,sans-serif;color:#1b1f4b}
+.mq-step h3{display:flex;align-items:center;gap:12px;font-family:Fredoka,sans-serif;font-size:26px;margin-top:26px}
+.mq-n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ef7d57;color:#fff;font-size:22px;box-shadow:0 3px 0 #1b1f4b}
+.mq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin-top:14px}
+.mq-opt{position:relative;padding:0;border:4px solid #f2b33d;border-radius:20px;overflow:hidden;cursor:pointer;background:#1b1f4b;aspect-ratio:1/1;box-shadow:0 10px 24px rgba(27,31,75,.18);transition:transform .2s,box-shadow .2s}
+.mq-opt:hover,.mq-opt:focus{transform:translateY(-4px) scale(1.02);box-shadow:0 16px 32px rgba(27,31,75,.28);outline:none}
+.mq-opt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.mq-opt span{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 14px;background:linear-gradient(transparent,rgba(27,31,75,.92));color:#fff7e6;font-family:Fredoka,sans-serif;font-size:19px;font-weight:600;line-height:1.15;text-align:left}
+.mq-opt.sel{border-color:#ef7d57;box-shadow:0 0 0 6px rgba(239,125,87,.35)}
+.mq-res{margin-top:30px;background:#1b1f4b;color:#fff7e6;border-radius:24px;padding:30px;border:4px solid #f2b33d;animation:mqin .5s ease}
+@keyframes mqin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.mq-res .k{font-family:Fredoka,sans-serif;color:#f2b33d;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.mq-res h3{font-family:Fredoka,sans-serif;font-size:clamp(28px,3.4vw,42px);color:#fff;margin:.2em 0}
+.mq-res p{color:#e9e4d6}
+.mq-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:18px 0 22px}
+.mq-cards a{display:block;text-decoration:none;background:#fff7e6;color:#1b1f4b;border-radius:16px;overflow:hidden;border:3px solid #f2b33d}
+.mq-cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.mq-cards b{display:block;padding:10px 14px 2px;font-family:Fredoka,sans-serif;font-size:19px}
+.mq-cards small{display:block;padding:0 14px 12px;font-size:14px;color:#5a5f7d}
+.mq-res .btn{margin-right:10px}
+.mq-again{background:none;border:2px solid #f2b33d;color:#f2b33d;border-radius:999px;padding:12px 20px;font-weight:600;cursor:pointer}
+</style>
 <style id="theme-layout">
 /* layout for newer sections, in the shield-and-rays theme */
 #v-home .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;align-items:center}
@@ -152,6 +177,31 @@ nav a.on{border-color:var(--green)}
 </div>
 <div class="herogrid"><img alt="Golden Retriever" src="img/b/d1.jpg"/><img alt="Siamese cat" src="img/b/c2.jpg"/><img alt="Arabian horse" src="img/b/h1.jpg"/><img alt="Two dachshunds asleep together" src="img/pair.jpg"/></div>
 </div></header>
+<section class="band matchq" id="matchq"><div class="wrap">
+<div class="eyebrow">Encontre seu companheiro em 60 segundos</div>
+<h2>Qual é o seu companheiro animal perfeito?</h2>
+<p class="lead">Três toques rápidos. Sem cadastro. Descubra seu tipo de personalidade e os animais feitos para você.</p>
+<div class="mq-step" data-step="1"><h3><span class="mq-n">1</span>Seus dias são principalmente...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="1" data-v="quiet" type="button"><img alt="" src="img/b/c4.jpg"/><span>Tranquilo, em casa</span></button>
+<button class="mq-opt" data-q="1" data-v="active" type="button"><img alt="" src="img/b/d8.jpg"/><span>Fora de casa e em movimento</span></button>
+<button class="mq-opt" data-q="1" data-v="work" type="button"><img alt="" src="img/b/c6.jpg"/><span>Muitas horas de trabalho</span></button>
+<button class="mq-opt" data-q="1" data-v="family" type="button"><img alt="" src="img/b/d1.jpg"/><span>Uma casa de família movimentada</span></button>
+<button class="mq-opt" data-q="1" data-v="retired" type="button"><img alt="" src="img/b/d9.jpg"/><span>Aposentado, num ritmo mais calmo</span></button>
+</div></div>
+<div class="mq-step" data-step="2" hidden=""><h3><span class="mq-n">2</span>Sua casa é...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="2" data-v="apt" type="button"><img alt="" src="img/b/d13.jpg"/><span>Um apartamento ou casa pequena</span></button>
+<button class="mq-opt" data-q="2" data-v="house" type="button"><img alt="" src="img/b/d0.jpg"/><span>Uma casa com quintal</span></button>
+<button class="mq-opt" data-q="2" data-v="farm" type="button"><img alt="" src="img/b/h0.jpg"/><span>Um sítio ou terreno</span></button>
+</div></div>
+<div class="mq-step" data-step="3" hidden=""><h3><span class="mq-n">3</span>Acima de tudo, você quer...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="3" data-v="comfort" type="button"><img alt="" src="img/rest.jpg"/><span>Companhia e conforto</span></button>
+<button class="mq-opt" data-q="3" data-v="adventure" type="button"><img alt="" src="img/b/d12.jpg"/><span>Aventura e exercício</span></button>
+<button class="mq-opt" data-q="3" data-v="healing" type="button"><img alt="" src="img/bond.jpg"/><span>Se curar num momento difícil</span></button>
+<button class="mq-opt" data-q="3" data-v="training" type="button"><img alt="" src="img/b/d2.jpg"/><span>Treinar e ensinar</span></button>
+</div></div>
+<div aria-live="polite" id="mq-result"></div>
+<span hidden="" id="mq-t"><b>Seu tipo</b><i>Estes animais combinam mais com você</i><u>Faça o curso completo</u><s>Recomeçar</s><em>Ver animais que esperam agora</em></span>
+</div></section>
 <section class="band statband" id="problem"><div class="wrap">
 <div class="eyebrow">Por que isso importa agora</div>
 <h2>O problema não é falta de amor. É a combinação errada.</h2>
@@ -860,6 +910,7 @@ views.forEach(v=>document.getElementById('v-'+v).classList.toggle('show',v===h))
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(h==='breed'||h==='sources'?'learn':h)));
 window.scrollTo(0,0);}
 addEventListener('hashchange',show);show();
+window.HAMMDATA={BREEDS,PEOPLE,MATCH,SPLETTER};
 }
 </script>
 <script id="upgrade-js">
@@ -869,6 +920,26 @@ document.querySelectorAll('.stat').forEach(function(el,i){el.style.transitionDel
 var m=document.getElementById('shareMsg');var msg=m?m.textContent.trim():'';var url=location.origin+location.pathname;
 var L={wa:'https://wa.me/?text='+encodeURIComponent(msg+' '+url),fb:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),x:'https://twitter.com/intent/tweet?text='+encodeURIComponent(msg)+'&url='+encodeURIComponent(url),em:'mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(msg+' '+url)};
 document.querySelectorAll('[data-share]').forEach(function(a){a.href=L[a.getAttribute('data-share')];if(a.getAttribute('data-share')!=='em'){a.target='_blank';a.rel='noopener'}});
+})();
+</script>
+<script id="matchq-js">
+(function(){
+var D=window.HAMMDATA;if(!D)return;var A={};var root=document.getElementById('matchq');if(!root)return;
+var T=document.getElementById('mq-t');var t=function(sel){var e=T.querySelector(sel);return e?e.textContent:''};
+function typeOf(){if(A[3]==='healing')return 5;if(A[1]==='retired')return 4;if(A[1]==='family')return 3;if(A[3]==='training')return 6;if(A[1]==='active'||A[3]==='adventure')return 1;if(A[1]==='work')return 2;if(A[2]==='apt')return 7;return 0}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function picks(i){var strong=(D.MATCH[i]||[])[1]||'';var keys=Object.keys(D.BREEDS),out=[];
+var seen={};var add=function(si,ix,r){var id=D.SPLETTER[si]+ix;if(out.length<4&&!seen[id]&&!/senior|mayores|anziani|idosos|maiores/i.test(r[0])){seen[id]=1;out.push({id:id,r:r})}};
+var GEN=/^(miniature|miniatura|miniatur|domestic|dom|senior|draft|british|russian|norwegian|scottish|german|siberian|cavalier|bernese|australian|border|golden|labrador)$/i;
+keys.forEach(function(k,si){D.BREEDS[k].forEach(function(r,ix){var full=r[0].split(' (')[0];if(strong.indexOf(full)>-1)add(si,ix,r)})});
+keys.forEach(function(k,si){D.BREEDS[k].forEach(function(r,ix){var first=r[0].split(/[ (]/)[0];if(first.length>4&&!GEN.test(first)&&strong.indexOf(first)>-1)add(si,ix,r)})});
+if(A[2]==='farm'&&out.length<4){var hk=keys[2];D.BREEDS[hk].some(function(r,ix){if(/Miniature|miniatura|Morgan|Quarter/i.test(r[0])){out.push({id:'h'+ix,r:r});return true}})}
+return out.slice(0,4)}
+function show(){var i=typeOf(),P=D.PEOPLE[i],L=String.fromCharCode(65+i),ps=picks(i);
+document.getElementById('mq-result').innerHTML='<div class="mq-res"><div class="k">'+esc(t('b'))+' '+L+'</div><h3>'+esc(P[0])+'</h3><p>'+esc(P[1])+' '+esc(P[2])+'</p><div class="k">'+esc(t('i'))+'</div><div class="mq-cards">'+ps.map(function(x){return '<a href="#b-'+x.id+'"><img src="img/b/'+x.id+'.jpg" alt="'+esc(x.r[0])+'" loading="lazy"><b>'+esc(x.r[0])+'</b><small>'+esc(x.r[2])+'</small></a>'}).join('')+'</div><a class="btn" href="#learn">'+esc(t('u'))+'</a><a class="btn" href="#find">'+esc(t('em'))+'</a><button type="button" class="mq-again">'+esc(t('s'))+'</button></div>';
+document.getElementById('mq-result').scrollIntoView({behavior:'smooth',block:'start'})}
+root.addEventListener('click',function(e){var b=e.target.closest('.mq-opt');if(b){var q=+b.dataset.q;A[q]=b.dataset.v;b.parentNode.querySelectorAll('.mq-opt').forEach(function(x){x.classList.toggle('sel',x===b)});var nx=root.querySelector('.mq-step[data-step="'+(q+1)+'"]');if(nx){nx.hidden=false;nx.scrollIntoView({behavior:'smooth',block:'center'})}else show();return}
+if(e.target.closest('.mq-again')){A={};root.querySelectorAll('.mq-step').forEach(function(s,ix){s.hidden=ix>0});root.querySelectorAll('.mq-opt').forEach(function(x){x.classList.remove('sel')});document.getElementById('mq-result').innerHTML='';root.scrollIntoView({behavior:'smooth'})}});
 })();
 </script>
 </body>
