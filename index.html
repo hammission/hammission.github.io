@@ -175,6 +175,34 @@ body{border-left:0!important;border-right:0!important}
 #listen[aria-pressed=true]{background:#1b1f4b;color:#fff7e6;border-color:var(--gold)}
 @media(max-width:800px){#v-home .hero>.wrap{grid-template-columns:1fr!important}.herogrid{transform:none;margin-top:10px}.herogrid img:nth-child(2),.herogrid img:nth-child(4){transform:none}}
 </style>
+<style id="upgrade-2026-12">
+.statband{background:#14183a;color:#f6f1e6}
+.statband h2{color:#f6f1e6}.statband .eyebrow{color:#e8b05a!important}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px;margin-top:30px}
+.stat{border-top:3px solid #e8b05a;padding-top:16px;opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.stat.on{opacity:1;transform:none}
+.stat .big{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(40px,5vw,62px);line-height:1;color:#ffcf7a;margin-bottom:10px}
+.stat p{margin:0;color:#e6e1d4}
+.src{font-size:13px;color:#b9b4a8;margin-top:26px;max-width:none}.src a{color:#e8b05a}
+.turn{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.35;margin-top:34px;max-width:46ch;color:#fff}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.story blockquote{margin:22px 0 0;padding-left:18px;border-left:4px solid var(--gold);font-family:Fraunces,Georgia,serif;font-size:22px;font-style:italic}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px;margin-top:26px}
+.nums div{background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;text-align:center}
+.nums b{display:block;font-family:Fraunces,Georgia,serif;font-size:48px;line-height:1;color:var(--coral)}
+.nums span{display:block;margin-top:8px;font-size:16px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:28px}
+.act{display:block;text-decoration:none;background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;transition:transform .2s,box-shadow .2s}
+.act:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.act .t{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.act h3{margin:.2em 0 .3em}.act p{margin:0;font-size:16px;color:#24273f}
+.sharebar{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sharebar a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;font-family:"Schibsted Grotesk",system-ui,sans-serif}
+.sh-wa{background:#1f8f4e}.sh-fb{background:#1d4fa8}.sh-x{background:#111}.sh-em{background:#a8641c}
+#shareMsg{display:none}
+</style>
 </head>
 <body>
 
@@ -227,6 +255,20 @@ nav a.on{border-color:var(--green)}
 <div class="herogrid"><img src="img/b/d1.jpg" alt="Golden Retriever"><img src="img/b/c2.jpg" alt="Siamese cat"><img src="img/b/h1.jpg" alt="Arabian horse"><img src="img/pair.jpg" alt="Two dachshunds asleep together"></div>
 </div></header>
 
+<section class="band statband" id="problem"><div class="wrap">
+<div class="eyebrow">Why this matters now</div>
+<h2>The problem is not a lack of love. It is the wrong match.</h2>
+<div class="stats">
+<div class="stat"><span class="big">5.8 million</span><p>dogs and cats entered U.S. shelters and rescues in 2025.</p></div>
+<div class="stat"><span class="big">597,000</span><p>animals were euthanized in U.S. shelters in 2025.</p></div>
+<div class="stat"><span class="big">7% to 20%</span><p>of adopted animals are returned within the first six months.</p></div>
+<div class="stat"><span class="big">No. 1</span><p>reason adopted dogs are brought back: behavior problems in the new home.</p></div>
+</div>
+<p class="turn">Every return is a broken promise to an animal and a lost chance for a person. A match made on personality, not looks, is how that changes.</p>
+<p class="src">Sources: ASPCA and Shelter Animals Count, national estimates for 2025 (<a href="https://www.aspca.org/helping-shelters-people-pets/us-animal-shelter-statistics">aspca.org</a>); Factors Informing the Return of Adopted Dogs and Cats to an Animal Shelter, Animals, 2020 (<a href="https://pubmed.ncbi.nlm.nih.gov/32899419/">PubMed</a>).</p>
+<a class="btn" href="#learn">Find your type in 2 minutes</a>
+</div></section>
+
 <section class="band mosaicband"><div class="wrap">
 <div class="eyebrow">The HAMM School</div>
 <h2>Meet them by personality</h2>
@@ -245,6 +287,30 @@ nav a.on{border-color:var(--green)}
 </div>
 </div></section>
 
+
+<section class="band"><div class="wrap story">
+<img src="img/rest.jpg" alt="A long-haired brown dachshund resting">
+<div><div class="eyebrow">Why HAMM exists</div>
+<h2>It started with one dog named Big Boy.</h2>
+<p>He was born breech, twice the size of his littermates, and he was not breathing. His person delivered him by hand and breathed for him until he took his first breath. From that night on, Big Boy never left his side: he sat behind him in his chair and slept on his arm.</p>
+<p>Years later, in the founder's own words, Big Boy saved his life. That bond, the one where each saves the other, is what Human - Animal Matching Mission exists to create for everyone, on purpose instead of by luck.</p>
+<blockquote>The right match rescues two lives: the person's and the animal's.</blockquote>
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Real work, honest numbers</div>
+<h2>What we have done so far</h2>
+<div class="nums">
+<div><b>10</b><span>animals placed in homes in 2025: 8 dogs and 2 cats</span></div>
+<div><b>100%</b><span>of them spayed or neutered before adoption</span></div>
+<div><b>48</b><span>breeds and species profiled by personality</span></div>
+<div><b>4</b><span>languages: English, Spanish, Portuguese and Italian</span></div>
+<div><b>$0</b><span>cost for any rescue to join and list its animals</span></div>
+</div>
+<p style="margin-top:22px">We are small and all volunteer. Every adoption, link and share counts.</p>
+</div></section>
+
 <section class="band" id="book"><div class="wrap split" style="align-items:center">
 <a href="https://animatch.gumroad.com/l/the-right-match" style="justify-self:center"><img src="book_en.jpg" alt="Cover of the book The Right Match" style="aspect-ratio:auto;width:100%;max-width:340px;border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.28)"></a>
 <div><div class="eyebrow">The HAMM book</div><h2>The Right Match</h2>
@@ -252,6 +318,27 @@ nav a.on{border-color:var(--green)}
 <ul class="facts"><li>The full-color book (PDF)</li><li>The e-book (EPUB)</li><li>The complete audiobook (MP3, about 68 minutes)</li></ul>
 <a class="btn" href="https://animatch.gumroad.com/l/the-right-match">Get the book: $9.99</a>
 <p style="font-size:15px;color:var(--muted)">Sales support the work of Human - Animal Matching Mission, a 501(c)(3) nonprofit.</p></div>
+</div></section>
+
+
+<section class="band" id="involved"><div class="wrap">
+<div class="eyebrow">Get involved today</div>
+<h2>Five ways to make a difference in the next five minutes</h2>
+<div class="acts">
+<a class="act" href="#find"><span class="t">Adopt</span><h3>Meet animals waiting now</h3><p>See rescue animals described by personality, and find the one that fits you.</p></a>
+<a class="act" href="#learn"><span class="t">Learn</span><h3>Take the free course</h3><p>Find your person type and the animals that suit you, before you adopt.</p></a>
+<a class="act" href="#network"><span class="t">Rescues</span><h3>List your animals free</h3><p>Shelters and rescues anywhere in the world can join at no cost.</p></a>
+<a class="act" href="https://animatch.gumroad.com/l/the-right-match"><span class="t">Read</span><h3>Get the book and audiobook</h3><p>The Right Match, in four languages. Sales support the mission.</p></a>
+<a class="act" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD"><span class="t">Give</span><h3>Support the mission</h3><p>Gifts are tax-deductible as allowed by law. Homes come first; funds keep the work going.</p></a>
+</div>
+<h3 style="margin-top:40px">Share it. One share can find an animal its home.</h3>
+<span id="shareMsg">The right match rescues two lives: the person's and the animal's. A free course in matching people and animals by personality:</span>
+<div class="sharebar">
+<a class="sh-wa" data-share="wa" href="#">WhatsApp</a>
+<a class="sh-fb" data-share="fb" href="#">Facebook</a>
+<a class="sh-x" data-share="x" href="#">X</a>
+<a class="sh-em" data-share="em" href="#">Email</a>
+</div>
 </div></section>
 
 <section class="fullquote"><div class="wrap"><blockquote><p>Unconditional love cannot be bought. It can only be found, and it is already waiting for you.</p></blockquote><a class="btn" href="#find">Find your match</a></div></section>
@@ -905,6 +992,15 @@ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttri
 window.scrollTo(0,0);}
 addEventListener('hashchange',show);show();
 }
+</script>
+<script id="upgrade-js">
+(function(){
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.2}):null;
+document.querySelectorAll('.stat').forEach(function(el,i){el.style.transitionDelay=(i*0.15)+'s';if(io)io.observe(el);else el.classList.add('on')});
+var m=document.getElementById('shareMsg');var msg=m?m.textContent.trim():'';var url=location.origin+location.pathname;
+var L={wa:'https://wa.me/?text='+encodeURIComponent(msg+' '+url),fb:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),x:'https://twitter.com/intent/tweet?text='+encodeURIComponent(msg)+'&url='+encodeURIComponent(url),em:'mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(msg+' '+url)};
+document.querySelectorAll('[data-share]').forEach(function(a){a.href=L[a.getAttribute('data-share')];if(a.getAttribute('data-share')!=='em'){a.target='_blank';a.rel='noopener'}});
+})();
 </script>
 </body>
 </html>

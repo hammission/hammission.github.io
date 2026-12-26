@@ -175,6 +175,34 @@ body{border-left:0!important;border-right:0!important}
 #listen[aria-pressed=true]{background:#1b1f4b;color:#fff7e6;border-color:var(--gold)}
 @media(max-width:800px){#v-home .hero>.wrap{grid-template-columns:1fr!important}.herogrid{transform:none;margin-top:10px}.herogrid img:nth-child(2),.herogrid img:nth-child(4){transform:none}}
 </style>
+<style id="upgrade-2026-12">
+.statband{background:#14183a;color:#f6f1e6}
+.statband h2{color:#f6f1e6}.statband .eyebrow{color:#e8b05a!important}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px;margin-top:30px}
+.stat{border-top:3px solid #e8b05a;padding-top:16px;opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.stat.on{opacity:1;transform:none}
+.stat .big{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(40px,5vw,62px);line-height:1;color:#ffcf7a;margin-bottom:10px}
+.stat p{margin:0;color:#e6e1d4}
+.src{font-size:13px;color:#b9b4a8;margin-top:26px;max-width:none}.src a{color:#e8b05a}
+.turn{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.35;margin-top:34px;max-width:46ch;color:#fff}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.story blockquote{margin:22px 0 0;padding-left:18px;border-left:4px solid var(--gold);font-family:Fraunces,Georgia,serif;font-size:22px;font-style:italic}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px;margin-top:26px}
+.nums div{background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;text-align:center}
+.nums b{display:block;font-family:Fraunces,Georgia,serif;font-size:48px;line-height:1;color:var(--coral)}
+.nums span{display:block;margin-top:8px;font-size:16px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:28px}
+.act{display:block;text-decoration:none;background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;transition:transform .2s,box-shadow .2s}
+.act:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.act .t{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.act h3{margin:.2em 0 .3em}.act p{margin:0;font-size:16px;color:#24273f}
+.sharebar{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sharebar a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;font-family:"Schibsted Grotesk",system-ui,sans-serif}
+.sh-wa{background:#1f8f4e}.sh-fb{background:#1d4fa8}.sh-x{background:#111}.sh-em{background:#a8641c}
+#shareMsg{display:none}
+</style>
 </head>
 <body>
 <style>
@@ -223,6 +251,19 @@ nav a.on{border-color:var(--green)}
 </div>
 <div class="herogrid"><img alt="Golden Retriever" src="img/b/d1.jpg"/><img alt="Siamese cat" src="img/b/c2.jpg"/><img alt="Arabian horse" src="img/b/h1.jpg"/><img alt="Two dachshunds asleep together" src="img/pair.jpg"/></div>
 </div></header>
+<section class="band statband" id="problem"><div class="wrap">
+<div class="eyebrow">Por que isso importa agora</div>
+<h2>O problema não é falta de amor. É a combinação errada.</h2>
+<div class="stats">
+<div class="stat"><span class="big">5,8 milhões</span><p>cães e gatos entraram em abrigos e resgates dos EUA em 2025.</p></div>
+<div class="stat"><span class="big">597,000</span><p>animais foram eutanasiados em abrigos dos EUA em 2025.</p></div>
+<div class="stat"><span class="big">De 7% a 20%</span><p>dos animais adotados são devolvidos nos primeiros seis meses.</p></div>
+<div class="stat"><span class="big">Nº 1</span><p>motivo pelo qual cães adotados são devolvidos: problemas de comportamento no novo lar.</p></div>
+</div>
+<p class="turn">Cada devolução é uma promessa quebrada a um animal e uma chance perdida para uma pessoa. Escolher pela personalidade, não pela aparência, é o que muda isso.</p>
+<p class="src">Fontes: ASPCA e Shelter Animals Count, estimativas nacionais dos EUA para 2025 (<a href="https://www.aspca.org/helping-shelters-people-pets/us-animal-shelter-statistics">aspca.org</a>); estudo Factors Informing the Return of Adopted Dogs and Cats to an Animal Shelter, revista Animals, 2020 (<a href="https://pubmed.ncbi.nlm.nih.gov/32899419/">PubMed</a>).</p>
+<a class="btn" href="#learn">Descubra seu tipo em 2 minutos</a>
+</div></section>
 <section class="band mosaicband"><div class="wrap">
 <div class="eyebrow">A Escola HAMM</div>
 <h2>Conheça-os pela personalidade</h2>
@@ -239,6 +280,27 @@ nav a.on{border-color:var(--green)}
 <a class="step3" href="#why"><img alt="Um dachshund apoiando a cabeça na perna do seu dono" src="img/bond.jpg"/><span class="sn">3</span><h3>Leve para casa uma combinação que dura</h3><p>Uma boa combinação significa menos devoluções e duas vidas resgatadas.</p></a>
 </div>
 </div></section>
+<section class="band"><div class="wrap story">
+<img alt="Um dachshund marrom de pelo longo descansando" src="img/rest.jpg"/>
+<div><div class="eyebrow">Por que a HAMM existe</div>
+<h2>Tudo começou com um cachorro chamado Big Boy.</h2>
+<p>Ele nasceu pélvico, com o dobro do tamanho dos irmãos, e não respirava. Seu dono fez o parto com as próprias mãos e respirou por ele até que desse o primeiro fôlego. Daquela noite em diante, Big Boy nunca saiu do seu lado: sentava atrás dele na cadeira e dormia sobre o seu braço.</p>
+<p>Anos depois, nas palavras do próprio fundador, Big Boy salvou a vida dele. Esse vínculo, em que um salva o outro, é o que a Human - Animal Matching Mission existe para criar para todos, de propósito e não por sorte.</p>
+<blockquote>O par certo resgata duas vidas: a da pessoa e a do animal.</blockquote>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Trabalho real, números honestos</div>
+<h2>O que já fizemos</h2>
+<div class="nums">
+<div><b>10</b><span>animais colocados em lares em 2025: 8 cães e 2 gatos</span></div>
+<div><b>100%</b><span>deles castrados antes da adoção</span></div>
+<div><b>48</b><span>raças e espécies descritas pela personalidade</span></div>
+<div><b>4</b><span>idiomas: inglês, espanhol, português e italiano</span></div>
+<div><b>$0</b><span>de custo para qualquer abrigo participar e cadastrar seus animais</span></div>
+</div>
+<p style="margin-top:22px">Somos pequenos e totalmente voluntários. Cada adoção, cada link e cada compartilhamento conta.</p>
+</div></section>
 <section class="band" id="book"><div class="wrap split" style="align-items:center">
 <a href="https://animatch.gumroad.com/l/o-par-perfeito" style="justify-self:center"><img alt="Capa do livro O Par Perfeito" src="book_pt.jpg" style="aspect-ratio:auto;width:100%;max-width:340px;border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.28)"/></a>
 <div><div class="eyebrow">O livro da HAMM</div><h2>O Par Perfeito</h2>
@@ -246,6 +308,25 @@ nav a.on{border-color:var(--green)}
 <ul class="facts"><li>O livro todo colorido (PDF)</li><li>O livro digital (EPUB)</li><li>O audiolivro completo (MP3, cerca de 68 minutos)</li></ul>
 <a class="btn" href="https://animatch.gumroad.com/l/o-par-perfeito">Compre o livro: US$ 9,99</a>
 <p style="font-size:15px;color:var(--muted)">As vendas apoiam o trabalho da Human - Animal Matching Mission, organização sem fins lucrativos 501(c)(3).</p></div>
+</div></section>
+<section class="band" id="involved"><div class="wrap">
+<div class="eyebrow">Participe hoje</div>
+<h2>Cinco maneiras de fazer a diferença nos próximos cinco minutos</h2>
+<div class="acts">
+<a class="act" href="#find"><span class="t">Adote</span><h3>Conheça os animais que esperam agora</h3><p>Veja animais resgatados descritos pela personalidade e encontre o que combina com você.</p></a>
+<a class="act" href="#learn"><span class="t">Aprenda</span><h3>Faça o curso gratuito</h3><p>Descubra seu tipo de pessoa e os animais que combinam com você, antes de adotar.</p></a>
+<a class="act" href="#network"><span class="t">Abrigos</span><h3>Cadastre seus animais de graça</h3><p>Abrigos e protetores de qualquer lugar do mundo podem participar sem custo.</p></a>
+<a class="act" href="https://animatch.gumroad.com/l/o-par-perfeito"><span class="t">Ler</span><h3>Adquira o livro e o audiolivro</h3><p>O Par Perfeito, em quatro idiomas. As vendas apoiam a missão.</p></a>
+<a class="act" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD"><span class="t">Doe</span><h3>Apoie a missão</h3><p>As doações são dedutíveis de impostos conforme a lei permitir. Primeiro os lares; os recursos mantêm o trabalho.</p></a>
+</div>
+<h3 style="margin-top:40px">Compartilhe. Um compartilhamento pode encontrar um lar para um animal.</h3>
+<span id="shareMsg">A combinação certa resgata duas vidas: a da pessoa e a do animal. Um curso gratuito para unir pessoas e animais pela personalidade:</span>
+<div class="sharebar">
+<a class="sh-wa" data-share="wa" href="#">WhatsApp</a>
+<a class="sh-fb" data-share="fb" href="#">Facebook</a>
+<a class="sh-x" data-share="x" href="#">X</a>
+<a class="sh-em" data-share="em" href="#">E-mail</a>
+</div>
 </div></section>
 <section class="fullquote"><div class="wrap"><blockquote><p>O amor incondicional não se compra. Ele só pode ser encontrado, e já está esperando por você.</p></blockquote><a class="btn" href="#find">Encontre seu par</a></div></section>
 <section class="band"><div class="wrap">
@@ -879,6 +960,15 @@ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttri
 window.scrollTo(0,0);}
 addEventListener('hashchange',show);show();
 }
+</script>
+<script id="upgrade-js">
+(function(){
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.2}):null;
+document.querySelectorAll('.stat').forEach(function(el,i){el.style.transitionDelay=(i*0.15)+'s';if(io)io.observe(el);else el.classList.add('on')});
+var m=document.getElementById('shareMsg');var msg=m?m.textContent.trim():'';var url=location.origin+location.pathname;
+var L={wa:'https://wa.me/?text='+encodeURIComponent(msg+' '+url),fb:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),x:'https://twitter.com/intent/tweet?text='+encodeURIComponent(msg)+'&url='+encodeURIComponent(url),em:'mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(msg+' '+url)};
+document.querySelectorAll('[data-share]').forEach(function(a){a.href=L[a.getAttribute('data-share')];if(a.getAttribute('data-share')!=='em'){a.target='_blank';a.rel='noopener'}});
+})();
 </script>
 </body>
 </html>
