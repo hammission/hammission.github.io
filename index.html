@@ -129,6 +129,94 @@ blockquote.pull p{font-family:Fredoka,sans-serif;font-size:clamp(23px,3vw,32px);
 .turn{font-family:Fredoka,sans-serif}
 .nums b{font-family:Fredoka,sans-serif}
 </style>
+<style id="jazz-css">
+/* nav: one slim row */
+nav .wrap{gap:2px 16px!important;padding-block:6px!important}
+nav a{font-size:12.5px!important;letter-spacing:.04em!important;padding:8px 0!important}
+nav b{font-size:17px!important}
+nav .lang a{padding:4px 10px!important;font-size:13px!important}
+.hero.cine .emblem{width:70px;height:auto}
+/* hero life */
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.herogrid img{animation:bob 6s ease-in-out infinite}
+.herogrid img:nth-child(2){animation-delay:-1.5s}.herogrid img:nth-child(3){animation-delay:-3s}.herogrid img:nth-child(4){animation-delay:-4.5s}
+@keyframes glow{0%,100%{box-shadow:0 6px 0 rgba(0,0,0,.18),0 0 0 0 rgba(239,125,87,.55)}50%{box-shadow:0 6px 0 rgba(0,0,0,.18),0 0 0 14px rgba(239,125,87,0)}}
+#v-home .hero .btn:not(.light),.btn.big{animation:glow 2.4s infinite}
+.btn.big{font-size:20px;padding:18px 34px}
+#v-home .hero h1{text-shadow:0 4px 0 rgba(0,0,0,.25)}
+/* trust strip */
+.trust{background:var(--gold);color:var(--navy);font-family:Fredoka,sans-serif}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:10px 24px;padding-block:14px;max-width:1200px}
+.trust span{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600}
+.trust i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);font-size:18px}
+.trust em{font-style:normal}
+/* photo ribbon */
+.ribbon{background:var(--navy);overflow:hidden;padding:18px 0;border-bottom:5px solid var(--coral)}
+.rib-track{display:flex;gap:14px;width:max-content;animation:rib 90s linear infinite}
+.ribbon:hover .rib-track{animation-play-state:paused}
+@keyframes rib{to{transform:translateX(-50%)}}
+.rib-track a{position:relative;flex:0 0 auto;width:170px;height:130px;border-radius:14px;overflow:hidden;border:3px solid var(--gold);text-decoration:none}
+.rib-track img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.rib-track a:hover img{transform:scale(1.12)}
+.rib-track b{position:absolute;left:0;right:0;bottom:0;padding:22px 8px 6px;font:600 14px Fredoka,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(27,31,75,.92))}
+/* paw infographic */
+.paw100{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:center;margin:46px 0 10px;max-width:none}
+.paw-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.paw-grid svg{width:100%;fill:rgba(255,247,230,.22);transition:fill .4s,transform .4s}
+.paw-grid svg.hit{fill:var(--coral);transform:scale(1.15)}
+.paw-big{font:600 clamp(34px,4.5vw,56px)/1.05 Fredoka,sans-serif;color:var(--coral);margin:0 0 10px}
+.paw-cap{font-size:22px;color:#fff7e6;margin:0 0 12px;max-width:30ch}
+.paw-sub{color:var(--gold);font-family:Fredoka,sans-serif;font-size:19px;margin:0}
+@media(max-width:780px){.paw100{grid-template-columns:1fr}}
+/* comparison */
+.vs{background:linear-gradient(180deg,#fff7e6,#fde8d9)}
+.vs-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:stretch;margin-top:30px;max-width:none}
+.vs-col{border-radius:24px;padding:28px 30px;box-shadow:0 18px 40px rgba(27,31,75,.15)}
+.vs-col.bad{background:#fff;border:4px solid #d9d4cc;color:#5b5f6e}
+.vs-col.good{background:linear-gradient(135deg,var(--teal),var(--navy));border:4px solid var(--gold);color:#fff7e6;transform:scale(1.03)}
+.vs-col h3{font-size:28px;margin:0 0 16px}.vs-col.good h3{color:var(--gold)}
+.vs-col ul{list-style:none;padding:0;margin:0 0 18px}
+.vs-col li{display:flex;gap:14px;align-items:center;font-size:19px;margin:0 0 14px}
+.ic{flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font-size:18px;color:#fff}
+.ic.no{background:#c9534f}.ic.yes{background:#3aa66b}
+.vs-end{font-family:Fredoka,sans-serif;font-size:20px;font-weight:600;margin:0;padding-top:14px;border-top:2px dashed currentColor}
+.vs-mid{align-self:center;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--coral);color:#fff;font:700 24px Fredoka,sans-serif;box-shadow:0 8px 0 rgba(0,0,0,.15)}
+@media(max-width:820px){.vs-grid{grid-template-columns:1fr}.vs-mid{justify-self:center}.vs-col.good{transform:none}}
+/* cards come alive */
+.act,.step3,.nums>div,.mq-opt,.stat{transition:transform .3s ease,box-shadow .3s ease}
+.act:hover,.step3:hover,.nums>div:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 24px 44px rgba(27,31,75,.22)}
+.mosaic a{transition:transform .35s ease}.mosaic a:hover{transform:translateY(-8px) rotate(1deg)}
+/* paw texture on light bands */
+.band.alt,.mosaicband{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 24 24'%3E%3Cg fill='%23ef7d57' fill-opacity='.07' transform='rotate(-20 12 12) scale(.5) translate(6 6)'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4.2'/%3E%3Ccircle cx='5.5' cy='10' r='2.3'/%3E%3Ccircle cx='9.5' cy='6' r='2.3'/%3E%3Ccircle cx='14.5' cy='6' r='2.3'/%3E%3Ccircle cx='18.5' cy='10' r='2.3'/%3E%3C/g%3E%3C/svg%3E")!important}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+/* floating button */
+.fab{position:fixed;right:22px;bottom:84px;z-index:20;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--coral);color:#fff;font:600 18px Fredoka,sans-serif;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.3);border:3px solid var(--gold);opacity:0;pointer-events:none;transform:translateY(20px);transition:.4s;animation:glow 2.4s infinite}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab svg{width:26px;height:26px;fill:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+
+/* cinematic hero */
+.hero.cine{position:relative;overflow:hidden;min-height:calc(100vh - 70px);display:flex;align-items:center;background:#0f1235!important}
+.hero.cine::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,18,53,.96) 0%,rgba(15,18,53,.82) 38%,rgba(15,18,53,.25) 70%,rgba(15,18,53,.05) 100%),linear-gradient(0deg,rgba(15,18,53,.7),transparent 40%)}
+.hero.cine::after{display:none}
+.cine-bg{position:absolute;inset:0;z-index:0}
+.cine-bg i{position:absolute;inset:0;background-size:cover;background-position:center 35%;opacity:0;animation:cine 24s infinite}
+.cine-bg i:nth-child(2){animation-delay:6s}.cine-bg i:nth-child(3){animation-delay:12s}.cine-bg i:nth-child(4){animation-delay:18s}
+@keyframes cine{0%{opacity:0;transform:scale(1.18)}5%{opacity:1}25%{opacity:1}31%{opacity:0;transform:scale(1)}100%{opacity:0}}
+#v-home .hero.cine .wrap{position:relative;z-index:2;width:100%;grid-template-columns:minmax(0,1fr)!important;max-width:1200px}
+.hero.cine .herogrid{display:none}
+#v-home .hero.cine h1{font-size:clamp(36px,4.6vw,64px)!important;line-height:1.04!important;max-width:19ch;color:#fff!important}
+.hero.cine h1::first-line{color:var(--gold)}
+#v-home .hero.cine p{font-size:21px!important;max-width:46ch;color:#f3efe6!important}
+.hero.cine .btn{font-size:20px;padding:18px 32px}
+.hero.cine .hero-chips{display:none}
+@media(max-width:700px){nav .wrap{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;scrollbar-width:none}nav b{font-size:14px!important}.hero.cine{min-height:88vh}.trust span{font-size:15px}.rib-track a{width:130px;height:100px}}
+.cine-down{position:absolute;z-index:2;left:50%;bottom:26px;translate:-50% 0;width:34px;height:56px;border:3px solid var(--gold);border-radius:20px}
+.cine-down span{position:absolute;left:50%;top:10px;width:6px;height:12px;margin-left:-3px;border-radius:3px;background:var(--gold);animation:dn 1.6s infinite}
+@keyframes dn{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(18px)}}
+</style>
 </head>
 <body>
 
@@ -172,14 +260,16 @@ nav a.on{border-color:var(--green)}
 
 <!-- HOME -->
 <div class="view" id="v-home">
-<header class="hero"><div class="wrap">
+<header class="hero cine"><div class="cine-bg" aria-hidden="true"><i style="background-image:url(img/bond.jpg)"></i><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
 <div>
 <svg class="emblem" viewBox="0 0 120 140" aria-hidden="true"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"/><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"/><g fill="#fff7e6"><circle cx="60" cy="74" r="7"/><circle cx="49" cy="64" r="3.6"/><circle cx="56" cy="59" r="3.6"/><circle cx="64" cy="59" r="3.6"/><circle cx="71" cy="64" r="3.6"/></g></svg><div class="eyebrow">A worldwide rescue and education network</div><h1>The right match rescues two lives: the person's and the animal's.</h1><div class="chips hero-chips"><span>Personality matching</span><span>Global rescue network</span><span>Education first</span><span>501(c)(3) nonprofit</span></div>
 <p>Human - Animal Matching Mission connects people and animals by personality, so each one finds the companion it truly needs. When the match is right, the person is rescued from loneliness and hardship, and the animal is rescued from being abandoned or returned.</p>
 <a class="btn" href="#find">Find your match</a><a class="btn light" href="#why">Why you need one</a>
 </div>
 <div class="herogrid"><img src="img/b/d1.jpg" alt="Golden Retriever"><img src="img/b/c2.jpg" alt="Siamese cat"><img src="img/b/h1.jpg" alt="Arabian horse"><img src="img/pair.jpg" alt="Two dachshunds asleep together"></div>
-</div></header>
+</div><a class="cine-down" href="#matchq" data-goq aria-label="Scroll"><span></span></a></header>
+<div class="trust"><div class="wrap"><span><i>&#10003;</i><em>501(c)(3) nonprofit</em></span><span><i>&#128062;</i><em>48 breeds and species</em></span><span><i>&#127758;</i><em>4 languages</em></span><span><i>&#10084;</i><em>$0 for rescues</em></span></div></div>
+<section class="ribbon" aria-hidden="true"><div class="rib-track" id="ribTrack"></div></section>
 
 <section class="band matchq" id="matchq"><div class="wrap">
 <div class="eyebrow">Find your match in 60 seconds</div>
@@ -216,10 +306,13 @@ nav a.on{border-color:var(--green)}
 <div class="stat"><span class="big">7% to 20%</span><p>of adopted animals are returned within the first six months.</p></div>
 <div class="stat"><span class="big">No. 1</span><p>reason adopted dogs are brought back: behavior problems in the new home.</p></div>
 </div>
+<div class="paw100"><div class="paw-grid" id="pawGrid"></div><div class="paw-txt"><p class="paw-big">Up to 20 of every 100</p><p class="paw-cap">adopted animals come back to the shelter within six months.</p><p class="paw-sub">Each return is an animal back in a cage and a person who lost a friend.</p></div></div>
 <p class="turn">Every return is a broken promise to an animal and a lost chance for a person. A match made on personality, not looks, is how that changes.</p>
 <p class="src">Sources: ASPCA and Shelter Animals Count, national estimates for 2025 (<a href="https://www.aspca.org/helping-shelters-people-pets/us-animal-shelter-statistics">aspca.org</a>); Factors Informing the Return of Adopted Dogs and Cats to an Animal Shelter, Animals, 2020 (<a href="https://pubmed.ncbi.nlm.nih.gov/32899419/">PubMed</a>).</p>
 <a class="btn" href="#learn">Find your type in 2 minutes</a>
 </div></section>
+
+<section class="band vs" id="vs"><div class="wrap"><div class="eyebrow">Two ways to adopt</div><h2>Chosen by looks, or matched by personality?</h2><div class="vs-grid"><div class="vs-col bad"><h3>Chosen by looks</h3><ul><li><b class="ic no">&#10007;</b><span>Picked from a photo in a few minutes</span></li><li><b class="ic no">&#10007;</b><span>Energy and needs do not fit the home</span></li><li><b class="ic no">&#10007;</b><span>Stress, behavior problems, a return</span></li></ul><p class="vs-end">The animal goes back. The person gives up.</p></div><div class="vs-mid">VS</div><div class="vs-col good"><h3>Matched by personality</h3><ul><li><b class="ic yes">&#10003;</b><span>Know the animal and yourself first</span></li><li><b class="ic yes">&#10003;</b><span>Energy, size and care fit your life</span></li><li><b class="ic yes">&#10003;</b><span>Trust, routine, a bond that lasts</span></li></ul><p class="vs-end">Two lives rescued, for good.</p></div></div><div style="text-align:center;margin-top:34px;max-width:none"><a class="btn big" href="#matchq" data-goq>Take the 60-second match</a></div></div></section>
 
 <section class="band mosaicband"><div class="wrap">
 <div class="eyebrow">The HAMM School</div>
@@ -955,6 +1048,7 @@ var L={wa:'https://wa.me/?text='+encodeURIComponent(msg+' '+url),fb:'https://www
 document.querySelectorAll('[data-share]').forEach(function(a){a.href=L[a.getAttribute('data-share')];if(a.getAttribute('data-share')!=='em'){a.target='_blank';a.rel='noopener'}});
 })();
 </script>
+<a class="fab" id="fab" href="#matchq" data-goq><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="14.5" cy="6" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/></svg><span>Find my match</span></a>
 <script id="matchq-js">
 (function(){
 var D=window.HAMMDATA;if(!D)return;var A={};var root=document.getElementById('matchq');if(!root)return;
@@ -973,6 +1067,38 @@ document.getElementById('mq-result').innerHTML='<div class="mq-res"><div class="
 document.getElementById('mq-result').scrollIntoView({behavior:'smooth',block:'start'})}
 root.addEventListener('click',function(e){var b=e.target.closest('.mq-opt');if(b){var q=+b.dataset.q;A[q]=b.dataset.v;b.parentNode.querySelectorAll('.mq-opt').forEach(function(x){x.classList.toggle('sel',x===b)});var nx=root.querySelector('.mq-step[data-step="'+(q+1)+'"]');if(nx){nx.hidden=false;nx.scrollIntoView({behavior:'smooth',block:'center'})}else show();return}
 if(e.target.closest('.mq-again')){A={};root.querySelectorAll('.mq-step').forEach(function(s,ix){s.hidden=ix>0});root.querySelectorAll('.mq-opt').forEach(function(x){x.classList.remove('sel')});document.getElementById('mq-result').innerHTML='';root.scrollIntoView({behavior:'smooth'})}});
+})();
+</script>
+<script id="jazz-js">
+(function(){
+const D=window.HAMMDATA||{};
+// ribbon of every breed photo
+const tr=document.getElementById('ribTrack');
+if(tr&&D.BREEDS&&D.SPLETTER){let h='';Object.keys(D.BREEDS).forEach((k,si)=>{D.BREEDS[k].forEach((r,ix)=>{const id=D.SPLETTER[si]+ix;if(r[0]&&!/senior/i.test(k))h+=`<a href="#b-${id}" tabindex="-1"><img src="img/b/${id}.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"><b>${r[0]}</b></a>`})});tr.innerHTML=h+h}
+// paw grid 100
+const pg=document.getElementById('pawGrid');
+if(pg){const P='<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="14.5" cy="6" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/></svg>';pg.innerHTML=P.repeat(100);
+const hits=[3,11,17,24,28,35,42,46,53,57,61,68,72,77,81,86,90,93,96,99];
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){const s=pg.children;hits.forEach((n,i)=>setTimeout(()=>s[n].classList.add('hit'),300+i*120));o.disconnect()}})},{threshold:.4}).observe(pg)}
+// count-up numbers
+function countUp(el){const t=el.textContent,m=t.match(/\d[\d.,]*/);if(!m)return;const raw=m[0];let val,fmt;
+ if(/^\d{1,3}([.,]\d{3})+$/.test(raw)){const sep=raw.replace(/\d/g,'')[0];val=+raw.replace(/[.,]/g,'');fmt=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,sep)}
+ else{const dm=raw.match(/[.,](\d+)$/);const dec=dm?dm[1].length:0,sep=dm?raw[raw.length-dec-1]:'.';val=parseFloat(raw.replace(',','.'));fmt=v=>v.toFixed(dec).replace('.',sep)}
+ if(!(val>1))return;const st=performance.now(),dur=1800;
+ (function f(n){const p=Math.min(1,(n-st)/dur),e=1-Math.pow(1-p,3);el.textContent=t.replace(raw,fmt(val*e));if(p<1)requestAnimationFrame(f);else el.textContent=t})(st)}
+const cu=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){countUp(e.target);o.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('#problem .big, .nums b, .nums strong').forEach(el=>cu.observe(el));
+// reveal on scroll
+const rv=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('#v-home .band h2, #v-home .band .lead, .mosaic a, .step3, .act, .vs-col, .vs-mid, .story img, .paw-txt').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*.08+'s';rv.observe(el)});
+// go to quiz from anywhere
+function goQ(ev){ev.preventDefault();if(location.hash!=='#home'&&location.hash!==''){location.hash='#home'}setTimeout(()=>{const q=document.getElementById('matchq');if(q)q.scrollIntoView({behavior:'smooth'})},120)}
+document.querySelectorAll('[data-goq]').forEach(a=>a.addEventListener('click',goQ));
+// floating button: show once past the quiz, hide when quiz visible
+const fab=document.getElementById('fab'),q=document.getElementById('matchq');
+if(fab&&q){let qv=true;new IntersectionObserver(es=>{qv=es[0].isIntersecting;upd()}).observe(q);
+ function upd(){const home=q.offsetParent!==null;fab.classList.toggle('show',home&&!qv&&window.scrollY>q.offsetTop)}
+ addEventListener('scroll',upd,{passive:true});addEventListener('hashchange',()=>setTimeout(upd,200))}
 })();
 </script>
 </body>
