@@ -230,7 +230,8 @@ nav .lang a{padding:4px 10px!important;font-size:13px!important}
 </style>
 <style id="p3-css">
 .life{background:linear-gradient(180deg,#fff7e6,#e8f3f1)!important}
-.life-pic{display:block;width:100%;max-width:900px;margin:22px auto 30px;border-radius:24px;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(27,31,75,.25)}
+.life-pics{display:grid;grid-template-columns:1fr 1.45fr;gap:22px;align-items:center;margin:22px 0 30px;max-width:none}@media(max-width:760px){.life-pics{grid-template-columns:1fr}}
+.life-pic{display:block;width:100%;margin:0;border-radius:24px;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(27,31,75,.25)}
 .life-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:none}
 .lf{background:#fff;border-radius:22px;padding:24px;border-top:8px solid var(--coral);box-shadow:0 14px 30px rgba(27,31,75,.12);transition:transform .3s}
 .lf:nth-child(2){border-color:var(--gold)}.lf:nth-child(3){border-color:var(--teal)}.lf:nth-child(4){border-color:var(--navy)}
@@ -332,7 +333,7 @@ nav a.on{border-color:var(--green)}
 </style>
 <!-- HOME -->
 <div class="view" id="v-home">
-<header class="hero cine"><div aria-hidden="true" class="cine-bg"><i style="background-image:url(img/bond.jpg)"></i><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
+<header class="hero cine"><div aria-hidden="true" class="cine-bg"><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/yard.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
 <div>
 <svg aria-hidden="true" class="emblem" viewbox="0 0 120 140"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"></path><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"></path><g fill="#fff7e6"><circle cx="60" cy="74" r="7"></circle><circle cx="49" cy="64" r="3.6"></circle><circle cx="56" cy="59" r="3.6"></circle><circle cx="64" cy="59" r="3.6"></circle><circle cx="71" cy="64" r="3.6"></circle></g></svg><div class="eyebrow">Una rete mondiale di soccorso ed educazione</div><h1>L'abbinamento giusto salva due vite: quella della persona e quella dell'animale.</h1><div class="chips hero-chips"><span>Abbinamento per personalità</span><span>Rete mondiale di soccorso</span><span>Prima l'educazione</span><span>Ente non profit 501(c)(3)</span></div>
 <p>Human - Animal Matching Mission unisce persone e animali in base alla personalità, perché ognuno trovi il compagno di cui ha davvero bisogno. Quando l'abbinamento è giusto, la persona viene salvata dalla solitudine e dalle difficoltà, e l'animale viene salvato dall'abbandono o dalla restituzione.</p>
@@ -385,7 +386,7 @@ nav a.on{border-color:var(--green)}
 <div class="mq-step" data-step="7" hidden=""><h3><span class="mq-n">7</span>Più di tutto, cerchi...</h3><div class="mq-grid">
 <button class="mq-opt" data-q="7" data-v="comfort" type="button"><img alt="" src="img/rest.jpg"/><span>Compagnia e conforto</span></button>
 <button class="mq-opt" data-q="7" data-v="adventure" type="button"><img alt="" src="img/b/d12.jpg"/><span>Avventura ed esercizio</span></button>
-<button class="mq-opt" data-q="7" data-v="healing" type="button"><img alt="" src="img/bond.jpg"/><span>Guarire in un momento difficile</span></button>
+<button class="mq-opt" data-q="7" data-v="healing" type="button"><img alt="" src="img/yard.jpg"/><span>Guarire in un momento difficile</span></button>
 <button class="mq-opt" data-q="7" data-v="training" type="button"><img alt="" src="img/b/d2.jpg"/><span>Addestrare e insegnare</span></button>
 </div></div>
 <div aria-live="polite" id="mq-result"></div>
@@ -419,7 +420,7 @@ nav a.on{border-color:var(--green)}
 <div class="steps3">
 <a class="step3" href="#learn"><img alt="A relaxed Ragdoll cat" src="img/b/c4.jpg"/><span class="sn">1</span><h3>Scopri il tuo tipo</h3><p>Fai il breve quiz e scopri la tua personalità, la tua energia e il tuo stile di vita.</p></a>
 <a class="step3" href="#find"><img alt="A Cavalier King Charles Spaniel" src="img/b/d9.jpg"/><span class="sn">2</span><h3>Incontra gli animali giusti</h3><p>Guarda razze e veri animali dei rifugi descritti per personalità, non solo per aspetto.</p></a>
-<a class="step3" href="#why"><img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/bond.jpg"/><span class="sn">3</span><h3>Porta a casa un abbinamento che dura</h3><p>Un buon abbinamento significa meno restituzioni e due vite salvate.</p></a>
+<a class="step3" href="#why"><img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/yard.jpg"/><span class="sn">3</span><h3>Porta a casa un abbinamento che dura</h3><p>Un buon abbinamento significa meno restituzioni e due vite salvate.</p></a>
 </div>
 </div></section>
 <section class="band bb"><div class="wrap story">
@@ -432,7 +433,7 @@ nav a.on{border-color:var(--green)}
 <blockquote>L'abbinamento giusto salva due vite: quella della persona e quella dell'animale.</blockquote>
 </div>
 </div></section>
-<section class="band life" id="life"><div class="wrap"><div class="eyebrow">Il fondatore</div><h2>Una vita con gli animali</h2><img alt="Eight dachshunds lined up together on a sofa" class="life-pic" src="family.jpg"/><div class="life-grid"><div class="lf"><i>🐕</i><h3>Una famiglia di bassotti</h3><p>Big Boy non era mai solo. Un intero branco di bassotti divideva la casa e il divano.</p></div><div class="lf"><i>🐹</i><h3>14 porcellini d'India</h3><p>Una casa piena di porcellini d'India, la prova che gli animali piccoli danno un amore grande.</p></div><div class="lf"><i>🐿</i><h3>Scoiattolini orfani</h3><p>Piccoli rimasti senza madre, nutriti a mano, cresciuti e rimessi in libertà.</p></div><div class="lf"><i>🦝</i><h3>Procioni alla porta</h3><p>Venivano ogni notte per il cibo del cane e, quando veniva dimenticato, guardavano dal vetro della porta per chiederlo.</p></div></div></div></section>
+<section class="band life" id="life"><div class="wrap"><div class="eyebrow">Il fondatore</div><h2>Una vita con gli animali</h2><div class="life-pics"><img alt="The founder on a sofa surrounded by ten dachshunds" class="life-pic" src="couch.jpg"/><img alt="Eight dachshunds lined up together on a sofa" class="life-pic" src="family.jpg"/></div><div class="life-grid"><div class="lf"><i>🐕</i><h3>Una famiglia di bassotti</h3><p>Big Boy non era mai solo. Un intero branco di bassotti divideva la casa e il divano.</p></div><div class="lf"><i>🐹</i><h3>14 porcellini d'India</h3><p>Una casa piena di porcellini d'India, la prova che gli animali piccoli danno un amore grande.</p></div><div class="lf"><i>🐿</i><h3>Scoiattolini orfani</h3><p>Piccoli rimasti senza madre, nutriti a mano, cresciuti e rimessi in libertà.</p></div><div class="lf"><i>🦝</i><h3>Procioni alla porta</h3><p>Venivano ogni notte per il cibo del cane e, quando veniva dimenticato, guardavano dal vetro della porta per chiederlo.</p></div></div></div></section>
 <section class="manifesto"><div class="wrap"><p id="manif">Ogni animale ha un carattere. Ogni persona ha un bisogno. Uniamo i due, perché entrambi siano salvati.</p></div></section>
 <section class="band alt"><div class="wrap">
 <div class="eyebrow">Lavoro vero, numeri onesti</div>
@@ -501,7 +502,7 @@ nav a.on{border-color:var(--green)}
 <h1>L'amore che stavi cercando ti sta aspettando.</h1>
 <p>Senza condizioni. Senza prezzo. Senza un passato da rinfacciarti. Chiede solo di essere trovato.</p>
 <a class="btn" href="#learn">Inizia il corso</a><a class="btn light" href="#find">Conosci gli animali</a>
-</div><img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" class="heroimg" src="img/bond.jpg"/></div></header>
+</div><img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" class="heroimg" src="img/yard.jpg"/></div></header>
 <section class="band"><div class="wrap split" style="align-items:start">
 <div class="dropcap"><div class="eyebrow" data-num="01">Capitolo uno</div><h2>Perché lo desideri</h2>
 <p>Conosci già quella sensazione. Il cane che ti è corso incontro come se fossi la persona più importante del mondo. Il gatto che ha scelto le tue ginocchia fra tutte quelle nella stanza. Per un momento, sei bastato, esattamente come sei.</p>
@@ -631,7 +632,7 @@ nav a.on{border-color:var(--green)}
 <li><b>Animali anziani e trascurati:</b> spesso tranquilli, già educati e i più riconoscenti di tutti.</li>
 </ul>
 <p style="margin-top:18px">Quando la persona non può occuparsi di un animale a tempo pieno, le visite sorvegliate di animali tranquilli e addestrati possono comunque portare gran parte dello stesso conforto.</p></div>
-<img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/bond.jpg" style="aspect-ratio:4/3"/>
+<img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/yard.jpg" style="aspect-ratio:4/3"/>
 </div></section>
 </div>
 <!-- FIND -->
@@ -755,7 +756,7 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 </div></section>
 <section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Una persona calma e un cane molto energico possono essere entrambi meravigliosi e non essere comunque fatti l'uno per l'altro.</p></blockquote></div></section>
 <section class="band"><div class="wrap split">
-<img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/bond.jpg" style="aspect-ratio:4/3"/>
+<img alt="Un bassotto che appoggia la testa sulla gamba della sua persona" src="img/yard.jpg" style="aspect-ratio:4/3"/>
 <div><h2>Salvataggio reciproco</h2><p>Il salvataggio va in entrambe le direzioni. La persona trova compagnia, conforto, guarigione e uno scopo. L'animale trova qualcuno che lo capisce e una casa che non lo restituisce.</p></div>
 </div></section>
 </div>

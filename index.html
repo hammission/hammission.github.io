@@ -230,7 +230,8 @@ nav .lang a{padding:4px 10px!important;font-size:13px!important}
 </style>
 <style id="p3-css">
 .life{background:linear-gradient(180deg,#fff7e6,#e8f3f1)!important}
-.life-pic{display:block;width:100%;max-width:900px;margin:22px auto 30px;border-radius:24px;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(27,31,75,.25)}
+.life-pics{display:grid;grid-template-columns:1fr 1.45fr;gap:22px;align-items:center;margin:22px 0 30px;max-width:none}@media(max-width:760px){.life-pics{grid-template-columns:1fr}}
+.life-pic{display:block;width:100%;margin:0;border-radius:24px;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(27,31,75,.25)}
 .life-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:none}
 .lf{background:#fff;border-radius:22px;padding:24px;border-top:8px solid var(--coral);box-shadow:0 14px 30px rgba(27,31,75,.12);transition:transform .3s}
 .lf:nth-child(2){border-color:var(--gold)}.lf:nth-child(3){border-color:var(--teal)}.lf:nth-child(4){border-color:var(--navy)}
@@ -335,7 +336,7 @@ nav a.on{border-color:var(--green)}
 
 <!-- HOME -->
 <div class="view" id="v-home">
-<header class="hero cine"><div class="cine-bg" aria-hidden="true"><i style="background-image:url(img/bond.jpg)"></i><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
+<header class="hero cine"><div class="cine-bg" aria-hidden="true"><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/yard.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
 <div>
 <svg class="emblem" viewBox="0 0 120 140" aria-hidden="true"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"/><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"/><g fill="#fff7e6"><circle cx="60" cy="74" r="7"/><circle cx="49" cy="64" r="3.6"/><circle cx="56" cy="59" r="3.6"/><circle cx="64" cy="59" r="3.6"/><circle cx="71" cy="64" r="3.6"/></g></svg><div class="eyebrow">A worldwide rescue and education network</div><h1>The right match rescues two lives: the person's and the animal's.</h1><div class="chips hero-chips"><span>Personality matching</span><span>Global rescue network</span><span>Education first</span><span>501(c)(3) nonprofit</span></div>
 <p>Human - Animal Matching Mission connects people and animals by personality, so each one finds the companion it truly needs. When the match is right, the person is rescued from loneliness and hardship, and the animal is rescued from being abandoned or returned.</p>
@@ -389,7 +390,7 @@ nav a.on{border-color:var(--green)}
 <div class="mq-step" data-step="7" hidden><h3><span class="mq-n">7</span>Most of all, you want...</h3><div class="mq-grid">
 <button type="button" class="mq-opt" data-q="7" data-v="comfort"><img src="img/rest.jpg" alt=""><span>Company and comfort</span></button>
 <button type="button" class="mq-opt" data-q="7" data-v="adventure"><img src="img/b/d12.jpg" alt=""><span>Adventure and exercise</span></button>
-<button type="button" class="mq-opt" data-q="7" data-v="healing"><img src="img/bond.jpg" alt=""><span>Healing through a hard time</span></button>
+<button type="button" class="mq-opt" data-q="7" data-v="healing"><img src="img/yard.jpg" alt=""><span>Healing through a hard time</span></button>
 <button type="button" class="mq-opt" data-q="7" data-v="training"><img src="img/b/d2.jpg" alt=""><span>Training and teaching</span></button>
 </div></div>
 <div id="mq-result" aria-live="polite"></div>
@@ -427,7 +428,7 @@ nav a.on{border-color:var(--green)}
 <div class="steps3">
 <a class="step3" href="#learn"><img src="img/b/c4.jpg" alt="A relaxed Ragdoll cat"><span class="sn">1</span><h3>Learn your type</h3><p>Take the short quiz and discover your personality, energy and lifestyle.</p></a>
 <a class="step3" href="#find"><img src="img/b/d9.jpg" alt="A Cavalier King Charles Spaniel"><span class="sn">2</span><h3>Meet the right animals</h3><p>See breeds and real rescue animals described by personality, not just looks.</p></a>
-<a class="step3" href="#why"><img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg"><span class="sn">3</span><h3>Bring home a lasting match</h3><p>A good fit means fewer returns, and two lives rescued.</p></a>
+<a class="step3" href="#why"><img src="img/yard.jpg" alt="A dachshund resting its head on its person's leg"><span class="sn">3</span><h3>Bring home a lasting match</h3><p>A good fit means fewer returns, and two lives rescued.</p></a>
 </div>
 </div></section>
 
@@ -442,7 +443,7 @@ nav a.on{border-color:var(--green)}
 <blockquote>The right match rescues two lives: the person's and the animal's.</blockquote>
 </div>
 </div></section>
-<section class="band life" id="life"><div class="wrap"><div class="eyebrow">The founder</div><h2>A lifetime with animals</h2><img class="life-pic" src="family.jpg" alt="Eight dachshunds lined up together on a sofa"><div class="life-grid"><div class="lf"><i>&#128021;</i><h3>A dachshund family</h3><p>Big Boy was never alone. A whole pack of dachshunds shared the home and the sofa.</p></div><div class="lf"><i>&#128057;</i><h3>14 guinea pigs</h3><p>A houseful of guinea pigs, proof that small animals give big love.</p></div><div class="lf"><i>&#128063;</i><h3>Orphaned baby squirrels</h3><p>Babies who lost their mother were fed by hand, raised and set free.</p></div><div class="lf"><i>&#129437;</i><h3>Raccoons at the door</h3><p>They came every night for the dog food, and when it was forgotten, they looked in through the glass to ask for it.</p></div></div></div></section>
+<section class="band life" id="life"><div class="wrap"><div class="eyebrow">The founder</div><h2>A lifetime with animals</h2><div class="life-pics"><img class="life-pic" src="couch.jpg" alt="The founder on a sofa surrounded by ten dachshunds"><img class="life-pic" src="family.jpg" alt="Eight dachshunds lined up together on a sofa"></div><div class="life-grid"><div class="lf"><i>&#128021;</i><h3>A dachshund family</h3><p>Big Boy was never alone. A whole pack of dachshunds shared the home and the sofa.</p></div><div class="lf"><i>&#128057;</i><h3>14 guinea pigs</h3><p>A houseful of guinea pigs, proof that small animals give big love.</p></div><div class="lf"><i>&#128063;</i><h3>Orphaned baby squirrels</h3><p>Babies who lost their mother were fed by hand, raised and set free.</p></div><div class="lf"><i>&#129437;</i><h3>Raccoons at the door</h3><p>They came every night for the dog food, and when it was forgotten, they looked in through the glass to ask for it.</p></div></div></div></section>
 
 <section class="manifesto"><div class="wrap"><p id="manif">Every animal has a personality. Every person has a need. We match the two, so both are rescued.</p></div></section>
 
@@ -522,7 +523,7 @@ nav a.on{border-color:var(--green)}
 <h1>The love you have been looking for is waiting for you.</h1>
 <p>No conditions. No price. No history it holds against you. It only asks to be found.</p>
 <a class="btn" href="#learn">Start the course</a><a class="btn light" href="#find">Meet the animals</a>
-</div><img class="heroimg" src="img/bond.jpg" alt="A dachshund resting its head on its person's leg"></div></header>
+</div><img class="heroimg" src="img/yard.jpg" alt="A dachshund resting its head on its person's leg"></div></header>
 
 <section class="band"><div class="wrap split" style="align-items:start">
 <div class="dropcap"><div class="eyebrow" data-num="01">Chapter One</div><h2>Why you want one</h2>
@@ -658,7 +659,7 @@ nav a.on{border-color:var(--green)}
 <li><b>Senior and overlooked animals:</b> often calm, already trained, and the most grateful of all.</li>
 </ul>
 <p style="margin-top:18px">Where the person cannot care for an animal full time, supervised visits from calm, trained animals can still bring much of the same comfort.</p></div>
-<img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
+<img src="img/yard.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
 </div></section>
 </div>
 
@@ -785,7 +786,7 @@ button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border
 </div></section>
 <section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>A calm person and a high-energy dog can both be wonderful and still be wrong for each other.</p></blockquote></div></section>
 <section class="band"><div class="wrap split">
-<img src="img/bond.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
+<img src="img/yard.jpg" alt="A dachshund resting its head on its person's leg" style="aspect-ratio:4/3">
 <div><h2>Mutual rescue</h2><p>The rescue goes both ways. The person gains companionship, comfort, healing and purpose. The animal gains a person who understands it and a home that does not give it back.</p></div>
 </div></section>
 </div>
