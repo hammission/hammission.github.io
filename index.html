@@ -1424,8 +1424,7 @@ if(res)new MutationObserver(function(){var box=res.querySelector('.mq-res');if(!
 const L=document.documentElement.lang||'en';
 const T={en:['Music','Stop music'],es:['Música','Parar música'],pt:['Música','Parar música'],it:['Musica','Ferma musica'],fr:['Musique','Arrêter la musique'],de:['Musik','Musik aus']}[L]||['Music','Stop music'];
 const P='https://cdn.pixabay.com/audio/';
-/* en: Sad Piano Emotional Rain Story (alex-morgan); es: Spanish Guitar Solo (Sonican); pt: Bossa Nova (The_Mountain); it: Italian Sweetness (Sonican); fr: French Paris Romantic Music (VibeHorn); de: Emotional Orchestral (AtlasAudio) */
-const SRC=P+({en:'2026/07/28/audio_d4cb72c217',es:'2024/06/12/audio_d5d0d7e898',pt:'2026/10/28/audio_4a23e359a8',it:'2025/06/08/audio_d0d5ce8abe',fr:'2026/01/11/audio_90c13b79e3',de:'2026/11/03/audio_c131156f19'}[L]||'2026/07/28/audio_d4cb72c217')+'.mp3';
+const SRC=P+'2025/08/30/audio_6c895f0819.mp3'; /* Sunsets, Full Moons and Rainbows (SteveKaldes), Pixabay; one song for every language until a licensed song replaces it */
 let au=null,on=false,fade=null;
 const btn=document.createElement('button');btn.id='music';btn.type='button';
 const set=v=>{btn.setAttribute('aria-pressed',v);btn.innerHTML='<span class="mbars" aria-hidden="true"><i></i><i></i><i></i></span>'+(v?T[1]:'&#9835; '+T[0])};
