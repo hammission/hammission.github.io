@@ -1444,19 +1444,19 @@ if(res)new MutationObserver(function(){var box=res.querySelector('.mq-res');if(!
 const L=document.documentElement.lang||'en';
 const T={en:['Music','Stop music'],es:['Música','Parar música'],pt:['Música','Parar música'],it:['Musica','Ferma musica'],fr:['Musique','Arrêter la musique'],de:['Musik','Musik aus']}[L]||['Music','Stop music'];
 const P='https://cdn.pixabay.com/audio/';
-const SRC=P+'2025/08/30/audio_6c895f0819.mp3'; /* Sunsets, Full Moons and Rainbows (SteveKaldes), Pixabay; one song for every language until a licensed song replaces it */
+const SRC='song.mp3', BACKUP=P+'2025/08/30/audio_6c895f0819.mp3'; /* Sunsets, Full Moons and Rainbows (SteveKaldes), Pixabay; one song for every language until a licensed song replaces it */
 let au=null,on=false,fade=null,off=false;
 const btn=document.createElement('button');btn.id='music';btn.type='button';
 const set=v=>{btn.setAttribute('aria-pressed',v);btn.innerHTML='<span class="mbars" aria-hidden="true"><i></i><i></i><i></i></span>'+(v?T[1]:'&#9835; '+T[0])};
 set(false);document.body.appendChild(btn);
 function ramp(to,ms,done){clearInterval(fade);const from=au.volume,st=performance.now();fade=setInterval(()=>{const k=Math.min(1,(performance.now()-st)/ms);au.volume=from+(to-from)*k;if(k>=1){clearInterval(fade);done&&done()}},40)}
-function start(){if(!au){au=new Audio(SRC);au.loop=true;au.preload='auto'}au.volume=0;au.play().then(()=>{on=true;set(true);ramp(.7,1500)}).catch(()=>{on=false;set(false)})}
+function start(){if(!au){au=new Audio(SRC);au.loop=true;au.preload='auto';au.addEventListener('error',()=>{if(au.src.indexOf('pixabay')<0){au.src=BACKUP;if(on)au.play().catch(()=>{})}},{once:true})}au.volume=0;au.play().then(()=>{on=true;set(true);ramp(.7,1500)}).catch(()=>{on=false;set(false)})}
 function stop(){if(!au||!on)return;on=false;set(false);ramp(0,700,()=>au.pause())}
 btn.addEventListener('click',()=>{on?stop():start()});
 /* Browsers forbid sound before the visitor touches the page, so the music starts with the first click or tap anywhere, unless the visitor turned it off. */
 try{off=localStorage.getItem('hamm_music_off')==='1'}catch(e){}
-const first=e=>{if(e.target.closest&&e.target.closest('#music,#listen'))return;removeEventListener('pointerdown',first,true);removeEventListener('keydown',first,true);if(!off&&!on)start()};
-addEventListener('pointerdown',first,true);addEventListener('keydown',first,true);
+const first=e=>{if(e.target.closest&&e.target.closest('#music,#listen'))return;EV.forEach(t=>removeEventListener(t,first,true));if(!off&&!on)start()};
+const EV=['pointerup','touchend','click','keydown'];EV.forEach(t=>addEventListener(t,first,true));
 btn.addEventListener('click',()=>{try{localStorage.setItem('hamm_music_off',on?'0':'1')}catch(e){}},true);
 addEventListener('pagehide',()=>{if(au)au.pause()});
 window.HAMMMUSIC={start,stop,SRC};
