@@ -17,7 +17,7 @@
 <link rel="alternate" hreflang="it" href="https://www.hammission.org/it.html">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&family=Nunito+Sans:wght@400;600;700;800;900&family=Fredoka:wght@500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b1a12,#eef6f1);--green:#1f7a55;--gold:#b8893b;--pink:light-dark(#ffd6e0,#4a2430);--soft:light-dark(#f1faf5,#0b2318);--muted:light-dark(#3d5247,#b7cbbf)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -378,7 +378,25 @@ canvas.confetti{position:fixed;inset:0;pointer-events:none;z-index:9999}
 .mq-world .mq-cards small.loc{display:block;padding:0 14px 4px;color:#1d6f86;font-weight:600}
 @media(max-width:900px){.w-grid{grid-template-columns:1fr}.w-side{flex-direction:row;flex-wrap:wrap}.w-count{flex:1 1 30%}.w-steps,.af-grid{grid-template-columns:1fr}.wmap{height:360px}}
 </style>
-</head>
+<style id="web-css">
+/* Website mode: modern sans type, no book frame, punchier sections */
+body{border-left:0!important;border-right:0!important;font-family:"Nunito Sans",system-ui,sans-serif!important;font-size:18px;line-height:1.6}
+p,li,blockquote,.lead,input,select,textarea,button{font-family:"Nunito Sans",system-ui,sans-serif!important}
+h2,h3,.cine h1,.hero h1{font-family:"Nunito Sans",system-ui,sans-serif!important;font-weight:900!important;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4.2vw,50px)!important;line-height:1.08!important}
+.eyebrow{font-family:"Nunito Sans",sans-serif!important;font-weight:800!important;letter-spacing:.14em}
+#v-home .home-hide{display:none!important}
+#v-home .addf:not(.open){display:none}
+#v-home .band{padding-top:clamp(48px,7vw,90px);padding-bottom:clamp(48px,7vw,90px)}
+#v-home .band p{max-width:62ch}
+#v-home .band.alt{background:linear-gradient(135deg,#1b1f4b 0%,#1d6f86 100%);color:#fff7e6}
+#v-home .band.alt h2,#v-home .band.alt h3{color:#f2b33d}
+#v-home .band.alt p,#v-home .band.alt li{color:#fff7e6}
+.btn,a.btn,button.btn{border-radius:999px!important;font-family:"Nunito Sans",sans-serif!important;font-weight:800!important;box-shadow:0 10px 24px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.card,.act,.lf{border-radius:20px!important;transition:transform .2s,box-shadow .2s}
+.card:hover,.act:hover,.lf:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+</style></head>
 <body>
 
 <style>
@@ -530,7 +548,7 @@ nav a.on{border-color:var(--green)}
 </div></section>
 <section class="band life" id="life"><div class="wrap"><div class="eyebrow">The founder</div><h2>A lifetime with animals</h2><div class="life-pics"><img class="life-pic" src="couch.jpg" alt="The founder on a sofa surrounded by ten dachshunds"><img class="life-pic" src="family.jpg" alt="Eight dachshunds lined up together on a sofa"></div><div class="life-cats"><h3>And the two orange cats</h3><p>Two cats who run the house: sunbathing on the bed, stretching on the tiles, and supervising everything.</p><div class="lc-grid"><img src="cat1.jpg" alt="An orange cat of the family" loading="lazy"><img src="cat2.jpg" alt="An orange cat of the family" loading="lazy"><img src="cat3.jpg" alt="An orange cat of the family" loading="lazy"><img src="cat4.jpg" alt="An orange cat of the family" loading="lazy"><img src="cat5.jpg" alt="An orange cat of the family" loading="lazy"><img src="cat6.jpg" alt="An orange cat of the family" loading="lazy"></div></div><div class="life-grid"><div class="lf"><i>&#128021;</i><h3>A dachshund family</h3><p>Big Boy was never alone. A whole pack of dachshunds shared the home and the sofa.</p></div><div class="lf"><i>&#128057;</i><h3>14 guinea pigs</h3><p>A houseful of guinea pigs, proof that small animals give big love.</p></div><div class="lf"><i>&#128063;</i><h3>Found a baby wild animal?</h3><p>Most are not orphans. In many places, including Texas, caring for wildlife takes a permit, so leave it where it is and call a licensed wildlife rehabilitator.</p></div><div class="lf"><i>&#129437;</i><h3>Raccoons at the door</h3><p>They came every night for the dog food, and when it was forgotten, they looked in through the glass to ask for it.</p></div></div></div></section>
 
-<section class="manifesto"><div class="wrap"><p id="manif">Every animal has a personality. Every person has a need. We match the two, so both are rescued.</p></div></section>
+<section class="manifesto home-hide"><div class="wrap"><p id="manif">Every animal has a personality. Every person has a need. We match the two, so both are rescued.</p></div></section>
 
 
 <section class="band alt"><div class="wrap">
@@ -580,13 +598,13 @@ nav a.on{border-color:var(--green)}
 
 <section class="band promise" id="promise"><div class="wrap"><div class="eyebrow">Be part of it</div><h2>The Right Match Promise</h2><p class="lead">Every lasting bond starts with a promise. Tick all three and make yours.</p><div class="pr-list"><label class="pr"><input type="checkbox"><span class="pr-box">&#10003;</span><span class="pr-t">I will learn my own personality first.</span></label><label class="pr"><input type="checkbox"><span class="pr-box">&#10003;</span><span class="pr-t">I will choose by personality, not only by looks.</span></label><label class="pr"><input type="checkbox"><span class="pr-box">&#10003;</span><span class="pr-t">I will give my animal time to settle in, and a home for life.</span></label></div><button type="button" class="btn big" id="prBtn" disabled>I make the promise</button><div id="prDone" hidden><p class="pr-thanks">Thank you. You just made two lives safer.</p><p>Pass it on: one share can change how a friend chooses.</p><div class="sharebar mini"><a class="sh-wa" data-pshare="wa" href="#">WhatsApp</a><a class="sh-fb" data-pshare="fb" href="#">Facebook</a><a class="sh-x" data-pshare="x" href="#">X</a></div></div><span id="prMsg" hidden>I just made the Right Match Promise: I will choose my animal companion by personality, not only by looks. Make yours:</span></div></section>
 
-<section class="netband" id="netband"><div class="wrap"><div class="nb-globe" aria-hidden="true">&#127758;</div><div><div class="eyebrow">For rescues, shelters and animal websites</div><h2>One worldwide network. Your animals, your name.</h2><p>Human - Animal Matching Mission invites dog, cat and animal rescues everywhere to list their animals by personality, free of charge. Every partner rescue reaches people searching for the right companion, and every match is built to last.</p><div class="nb-pts"><span>Free listing</span><span>Personality first</span><span>Your name, your link</span><span>Worldwide reach</span></div><a class="btn big gold" href="#join">Join the network</a><a class="btn light" id="nbTell" href="#">Tell a rescue you know</a><span id="nbMsg" hidden>A free worldwide network where rescues list their animals by personality, so every match lasts. Join here:</span></div></div></section>
+<section class="home-hide netband" id="netband"><div class="wrap"><div class="nb-globe" aria-hidden="true">&#127758;</div><div><div class="eyebrow">For rescues, shelters and animal websites</div><h2>One worldwide network. Your animals, your name.</h2><p>Human - Animal Matching Mission invites dog, cat and animal rescues everywhere to list their animals by personality, free of charge. Every partner rescue reaches people searching for the right companion, and every match is built to last.</p><div class="nb-pts"><span>Free listing</span><span>Personality first</span><span>Your name, your link</span><span>Worldwide reach</span></div><a class="btn big gold" href="#join">Join the network</a><a class="btn light" id="nbTell" href="#">Tell a rescue you know</a><span id="nbMsg" hidden>A free worldwide network where rescues list their animals by personality, so every match lasts. Join here:</span></div></div></section>
 
 <section class="band give" id="give"><div class="wrap"><div class="eyebrow">Make it happen</div><h2>Where your gift goes</h2><div class="give-grid"><div class="gv"><i>&#127891;</i><h3>Free education</h3><p>The matching course, open to anyone, in six languages.</p></div><div class="gv"><i>&#127968;</i><h3>The right homes</h3><p>Placing each animal where it fits, so it stays.</p></div><div class="gv"><i>&#129658;</i><h3>Healthy animals</h3><p>Spay or neuter before every adoption.</p></div><div class="gv"><i>&#127758;</i><h3>A free rescue network</h3><p>Shelters anywhere list their animals at no cost.</p></div></div><div class="give-box"><p class="give-q">Choose an amount</p><div class="amts"><button type="button" data-amt="10">$10</button><button type="button" data-amt="25" class="on">$25</button><button type="button" data-amt="50">$50</button><button type="button" data-amt="100">$100</button><button type="button" data-amt="">Other</button></div><a class="btn big gold" id="giveBtn" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD&amp;amount=25">Give now</a><p class="give-note">Human - Animal Matching Mission is a 501(c)(3) nonprofit. Gifts are tax-deductible as allowed by law.</p></div></div></section>
 
-<section class="fullquote"><div class="wrap"><blockquote><p>Unconditional love cannot be bought. It can only be found, and it is already waiting for you.</p></blockquote><a class="btn" href="#find">Find your match</a></div></section>
+<section class="fullquote home-hide"><div class="wrap"><blockquote><p>Unconditional love cannot be bought. It can only be found, and it is already waiting for you.</p></blockquote><a class="btn" href="#find">Find your match</a></div></section>
 
-<section class="band"><div class="wrap">
+<section class="band home-hide"><div class="wrap">
 <h2>One mission, three charities</h2>
 <div class="cards">
 <div class="card"><span class="tag">Main organization</span><h3>Human - Animal Matching Mission</h3><p>Matching people and animals by personality, for the mutual benefit and mutual rescue of both.</p><a href="#matching">Read more</a></div>
@@ -595,7 +613,7 @@ nav a.on{border-color:var(--green)}
 </div>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="home-hide band alt"><div class="wrap">
 <h2>Who the matches serve</h2>
 <p>The people who gain most from the right animal are often the most vulnerable: orphans, the elderly, the ill, and others living through hardship or isolation. The animals gain a home that fits them and stays.</p>
 <div class="strip" style="margin-top:24px">
@@ -1437,5 +1455,5 @@ addEventListener('pagehide',()=>{if(au)au.pause()});
 window.HAMMMUSIC={start,stop,SRC};
 })();
 </script>
-</body>
+<script id="web-js">document.querySelectorAll('[data-goadd]').forEach(function(a){a.addEventListener('click',function(){var f=document.getElementById('addanimal');if(f)f.classList.add('open')},true)});if(location.hash==='#addanimal'){var f=document.getElementById('addanimal');if(f)f.classList.add('open')}</script></body>
 </html>
