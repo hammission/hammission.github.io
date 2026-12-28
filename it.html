@@ -396,6 +396,21 @@ h2{font-size:clamp(30px,4.2vw,50px)!important;line-height:1.08!important}
 .btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.25)}
 .card,.act,.lf{border-radius:20px!important;transition:transform .2s,box-shadow .2s}
 .card:hover,.act:hover,.lf:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+</style><style id="stories-css">
+.feed{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.post{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.post .ph{aspect-ratio:4/3;background:#1b1f4b center/cover no-repeat;position:relative}
+.post .ph.noimg{display:flex;align-items:center;justify-content:center;font-size:84px;background:linear-gradient(135deg,#1b1f4b,#1d6f86)}
+.post .tagp{position:absolute;left:12px;top:12px;background:var(--gold);color:var(--navy);font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+.post .bd{padding:18px 20px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.post h3{margin:0;font-size:22px;line-height:1.2;color:var(--navy)}
+.post p{margin:0;color:#333;font-size:17px;line-height:1.5}
+.post .meta{font-size:14px;color:#777}
+.post .acts{display:flex;gap:10px;margin-top:auto;padding-top:10px;align-items:center}
+.post .acts button,.post .acts a{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:7px 14px;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none}
+.post .acts button[aria-pressed="true"]{background:var(--coral);border-color:var(--coral);color:#fff}
+.feed3 .post:nth-child(n+4){display:none}
 </style></head>
 <body>
 <style>
@@ -406,7 +421,7 @@ nav a{text-decoration:none;font-weight:600;padding:10px 0;border-bottom:3px soli
 nav a.on{border-color:var(--green)}
 </style>
 <nav><div class="wrap"><b>Human - Animal Matching Mission</b><span class="lang"><a href="index.html" onclick="location.href='index.html'+location.hash;return false">EN</a> <a href="es.html" onclick="location.href='es.html'+location.hash;return false">ES</a> <a href="pt.html" onclick="location.href='pt.html'+location.hash;return false">PT</a> <a href="it.html" class="cur" onclick="location.href='it.html'+location.hash;return false">IT</a> <a href="fr.html" onclick="location.href='fr.html'+location.hash;return false">FR</a> <a href="de.html" onclick="location.href='de.html'+location.hash;return false">DE</a></span>
-<a href="#home">Home</a><a href="#animals">I nostri animali</a><a href="#why">Perché ne hai bisogno</a><a href="#learn">Impara</a><a href="#find">Trova il tuo compagno</a><a href="#network">Rete di soccorso</a><a href="#matching">Come funziona</a><a href="#sisters">Organizzazioni sorelle</a><a href="#help">Come aiutare</a><a href="#about">Chi siamo</a><a href="#contact">Contatti</a></div></nav>
+<a href="#home">Home</a><a href="#stories">Storie</a><a href="#animals">I nostri animali</a><a href="#why">Perché ne hai bisogno</a><a href="#learn">Impara</a><a href="#find">Trova il tuo compagno</a><a href="#network">Rete di soccorso</a><a href="#matching">Come funziona</a><a href="#sisters">Organizzazioni sorelle</a><a href="#help">Come aiutare</a><a href="#about">Chi siamo</a><a href="#contact">Contatti</a></div></nav>
 <style>
 .view{display:none}.view.show{display:block}
 .hero{background:var(--green);color:#04140d}
@@ -494,6 +509,11 @@ nav a.on{border-color:var(--green)}
 </div></div>
 <div aria-live="polite" id="mq-result"></div>
 <span hidden="" id="mq-t"><b>Il tuo tipo</b><i>Questi animali sono i più adatti a te</i><u>Segui il corso completo</u><s>Ricomincia</s><em>Vedi gli animali che aspettano ora</em><small>Condividi il tuo risultato</small><ins>Il mio tipo di affinità è</ins><del>Il mio compagno migliore</del><kbd>Scopri il tuo gratis su</kbd><mark>Copia link</mark><samp>Copiato</samp><cite>Ideale per</cite><abbr>Da sapere</abbr><big>Conoscili</big><data>Ti aspettano nel mondo</data><time>Contatta il rifugio</time><q>di affinità</q><dfn>Considera anche un animale da salvare</dfn><var>I tuoi compagni migliori</var></span>
+</div></section><section class="band storyband" id="latest"><div class="wrap">
+<div class="eyebrow">Novità sul sito</div>
+<h2>Ultime storie</h2>
+<div class="feed feed3" id="homefeed"></div>
+<p style="margin-top:22px"><a class="btn big" href="#stories">Vedi tutte le storie</a> <a class="btn big gold" data-goshare="" href="#stories">Condividi la tua storia</a></p>
 </div></section>
 <section class="band statband" id="problem"><div class="wrap">
 <div class="eyebrow">Perché conta adesso</div>
@@ -937,6 +957,28 @@ https://www.hammission.org</pre>
 </div></section>
 <section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>L'abbinamento giusto salva due vite: quella della persona e quella dell'animale.</p></blockquote></div></section>
 </div>
+<!-- STORIES -->
+<div class="view" id="v-stories">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Storie</div>
+<h1>Storie nuove, sempre.</h1>
+<p>Salvataggi, lieti fini, i nostri animali e le storie che ci mandate. Torna spesso: c’è sempre qualcosa di nuovo.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="feed" id="feed"></div>
+</div></section>
+<section class="band alt" id="sharestory"><div class="wrap">
+<div class="eyebrow">Tocca a te</div>
+<h2>Condividi la tua storia</h2>
+<p>Un salvataggio, un’adozione, un momento buffo, una lezione che ti ha dato il tuo animale. Mandala con una foto e potrebbe apparire qui, con il tuo nome.</p>
+<form class="addf open" id="storyform">
+<div class="af-g"><label>Il tuo nome<input name="n" required=""/></label><label>La tua email<input name="e" required="" type="email"/></label><label>Paese<input name="c"/></label></div>
+<label>La tua storia<textarea name="t" placeholder="Raccontaci cosa è successo" required="" rows="5"></textarea></label>
+<p class="af-note">Il tuo programma di posta si apre già compilato. Allega lì le foto e premi Invia.</p>
+<button class="btn big gold" type="submit">Invia la mia storia</button>
+</form>
+</div></section>
+</div>
 <!-- CONTACT -->
 <div class="view" id="v-contact">
 <header class="hero"><div class="wrap"><div>
@@ -1059,7 +1101,7 @@ a{color:var(--teal)}
 </style>
 <script>
 {
-const views=['home','why','learn','find','network','matching','sisters','help','about','contact','breed','sources'];
+const views=['home','stories','why','learn','find','network','matching','sisters','help','about','contact','breed','sources'];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const okUrl=u=>/^https:\/\//.test(u||'')?u:'';
@@ -1388,7 +1430,7 @@ if(res)new MutationObserver(function(){var box=res.querySelector('.mq-res');if(!
 <style id="listen-css">
 #listen{position:fixed;left:18px;bottom:84px;z-index:21;display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:var(--gold);color:var(--navy);font:700 18px Fredoka,sans-serif;border:3px solid var(--navy);box-shadow:0 10px 26px rgba(0,0,0,.3);cursor:pointer}
 #listen[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--gold)}
-@media(max-width:600px){#listen,#music{font-size:16px;padding:10px 16px}#listen{bottom:76px}}
+@media(max-width:600px){#listen,#music{font-size:22px!important;padding:14px 24px!important;background:var(--gold)!important;color:var(--navy)!important;border-color:var(--navy)!important;font-weight:800!important}#listen{bottom:76px}}
 </style><style id="music-css">
 #music{position:fixed;left:18px;bottom:18px;z-index:21;display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:var(--navy);color:#fff;font:600 18px Fredoka,sans-serif;border:3px solid var(--gold);box-shadow:0 10px 26px rgba(0,0,0,.3);cursor:pointer}
 #music[aria-pressed="true"]{background:var(--gold);color:var(--navy)}
@@ -1403,17 +1445,64 @@ const L=document.documentElement.lang||'en';
 const T={en:['Music','Stop music'],es:['Música','Parar música'],pt:['Música','Parar música'],it:['Musica','Ferma musica'],fr:['Musique','Arrêter la musique'],de:['Musik','Musik aus']}[L]||['Music','Stop music'];
 const P='https://cdn.pixabay.com/audio/';
 const SRC=P+'2025/08/30/audio_6c895f0819.mp3'; /* Sunsets, Full Moons and Rainbows (SteveKaldes), Pixabay; one song for every language until a licensed song replaces it */
-let au=null,on=false,fade=null;
+let au=null,on=false,fade=null,off=false;
 const btn=document.createElement('button');btn.id='music';btn.type='button';
 const set=v=>{btn.setAttribute('aria-pressed',v);btn.innerHTML='<span class="mbars" aria-hidden="true"><i></i><i></i><i></i></span>'+(v?T[1]:'&#9835; '+T[0])};
 set(false);document.body.appendChild(btn);
 function ramp(to,ms,done){clearInterval(fade);const from=au.volume,st=performance.now();fade=setInterval(()=>{const k=Math.min(1,(performance.now()-st)/ms);au.volume=from+(to-from)*k;if(k>=1){clearInterval(fade);done&&done()}},40)}
 function start(){if(!au){au=new Audio(SRC);au.loop=true;au.preload='auto'}au.volume=0;au.play().then(()=>{on=true;set(true);ramp(.7,1500)}).catch(()=>{on=false;set(false)})}
 function stop(){if(!au||!on)return;on=false;set(false);ramp(0,700,()=>au.pause())}
-btn.addEventListener('click',()=>on?stop():start());
+btn.addEventListener('click',()=>{on?stop():start()});
+/* Browsers forbid sound before the visitor touches the page, so the music starts with the first click or tap anywhere, unless the visitor turned it off. */
+try{off=localStorage.getItem('hamm_music_off')==='1'}catch(e){}
+const first=e=>{if(e.target.closest&&e.target.closest('#music,#listen'))return;removeEventListener('pointerdown',first,true);removeEventListener('keydown',first,true);if(!off&&!on)start()};
+addEventListener('pointerdown',first,true);addEventListener('keydown',first,true);
+btn.addEventListener('click',()=>{try{localStorage.setItem('hamm_music_off',on?'0':'1')}catch(e){}},true);
 addEventListener('pagehide',()=>{if(au)au.pause()});
 window.HAMMMUSIC={start,stop,SRC};
 })();
 </script>
-<script id="web-js">document.querySelectorAll('[data-goadd]').forEach(function(a){a.addEventListener('click',function(){var f=document.getElementById('addanimal');if(f)f.classList.add('open')},true)});if(location.hash==='#addanimal'){var f=document.getElementById('addanimal');if(f)f.classList.add('open')}</script></body>
+<script id="web-js">document.querySelectorAll('[data-goadd]').forEach(function(a){a.addEventListener('click',function(){var f=document.getElementById('addanimal');if(f)f.classList.add('open')},true)});if(location.hash==='#addanimal'){var f=document.getElementById('addanimal');if(f)f.classList.add('open')}</script><script id="stories-js">
+(function(){
+const L=document.documentElement.lang||'en';
+const UI={en:{love:'Love it',share:'Share',tags:{ours:'Our animals',happy:'Happy ending',tip:'Good to know',you:'From you'}},
+es:{love:'Me encanta',share:'Compartir',tags:{ours:'Nuestros animales',happy:'Final feliz',tip:'Bueno saber',you:'De ustedes'}},
+pt:{love:'Amei',share:'Compartilhar',tags:{ours:'Nossos animais',happy:'Final feliz',tip:'Bom saber',you:'De vocês'}},
+it:{love:'Mi piace',share:'Condividi',tags:{ours:'I nostri animali',happy:'Lieto fine',tip:'Buono a sapersi',you:'Da voi'}},
+fr:{love:"J'adore",share:'Partager',tags:{ours:'Nos animaux',happy:'Fin heureuse',tip:'Bon à savoir',you:'De vous'}},
+de:{love:'Gefällt mir',share:'Teilen',tags:{ours:'Unsere Tiere',happy:'Happy End',tip:'Gut zu wissen',you:'Von euch'}}}[L]||null;
+const U=UI||{love:'Love it',share:'Share',tags:{ours:'Our animals',happy:'Happy ending',tip:'Good to know',you:'From you'}};
+/* Newest first. To add a story: put a new entry at the top. */
+const S=[
+{id:'cats',tag:'ours',img:'cat1.jpg',
+ t:{en:'Meet the two orange cats',es:'Conozcan a los dos gatos naranjas',pt:'Conheçam os dois gatos laranja',it:'Ecco i due gatti rossi',fr:'Voici les deux chats roux',de:'Das sind die zwei roten Katzen'},
+ x:{en:'They run the house: sunbathing on the bed, stretching on the tiles, and supervising everything.',es:'Ellos mandan en la casa: toman el sol en la cama, se estiran en el piso y lo supervisan todo.',pt:'Eles mandam na casa: tomam sol na cama, se espreguiçam no piso e supervisionam tudo.',it:'Comandano loro in casa: prendono il sole sul letto, si stiracchiano sulle piastrelle e controllano tutto.',fr:'Ce sont eux qui commandent : bain de soleil sur le lit, étirements sur le carrelage et surveillance de tout.',de:'Sie regieren das Haus: Sonnenbaden auf dem Bett, Strecken auf den Fliesen und alles im Blick behalten.'}},
+{id:'placed',tag:'happy',emo:'🏡',
+ t:{en:'Ten animals, ten new homes',es:'Diez animales, diez hogares nuevos',pt:'Dez animais, dez lares novos',it:'Dieci animali, dieci nuove case',fr:'Dix animaux, dix nouveaux foyers',de:'Zehn Tiere, zehn neue Zuhause'},
+ x:{en:'In 2025 Human - Animal Matching Mission placed 8 dogs and 2 cats, every one of them spayed or neutered before adoption.',es:'En 2025 Human - Animal Matching Mission colocó 8 perros y 2 gatos, todos esterilizados antes de la adopción.',pt:'Em 2025 a Human - Animal Matching Mission encaminhou 8 cães e 2 gatos, todos castrados antes da adoção.',it:'Nel 2025 Human - Animal Matching Mission ha affidato 8 cani e 2 gatti, tutti sterilizzati prima dell’adozione.',fr:'En 2025, Human - Animal Matching Mission a placé 8 chiens et 2 chats, tous stérilisés avant l’adoption.',de:'2025 hat Human - Animal Matching Mission 8 Hunde und 2 Katzen vermittelt, alle vor der Adoption kastriert.'}},
+{id:'bigboy',tag:'ours',img:'bigboy.jpg',
+ t:{en:'Big Boy: the dog who started it all',es:'Big Boy: el perro que lo empezó todo',pt:'Big Boy: o cão que começou tudo',it:'Big Boy: il cane da cui è nato tutto',fr:'Big Boy : le chien à l’origine de tout',de:'Big Boy: der Hund, mit dem alles begann'},
+ x:{en:'He was born not breathing. His person breathed for him until he took his first breath, and years later Big Boy saved his life.',es:'Nació sin respirar. Su persona respiró por él hasta su primer aliento, y años después Big Boy le salvó la vida.',pt:'Ele nasceu sem respirar. Seu dono respirou por ele até o primeiro fôlego, e anos depois Big Boy salvou a vida dele.',it:'È nato senza respirare. La sua persona ha respirato per lui fino al primo respiro, e anni dopo Big Boy le ha salvato la vita.',fr:'Il est né sans respirer. Son humain a respiré pour lui jusqu’à son premier souffle, et des années plus tard Big Boy lui a sauvé la vie.',de:'Er kam ohne zu atmen zur Welt. Sein Mensch atmete für ihn bis zum ersten Atemzug, und Jahre später rettete Big Boy ihm das Leben.'}},
+{id:'couch',tag:'ours',img:'couch.jpg',
+ t:{en:'Ten dachshunds, one couch',es:'Diez dachshunds, un sillón',pt:'Dez dachshunds, um sofá',it:'Dieci bassotti, un divano',fr:'Dix teckels, un canapé',de:'Zehn Dackel, ein Sofa'},
+ x:{en:'A whole pack of dachshunds shared the home and the sofa. There was always room for one more.',es:'Una manada entera de dachshunds compartía la casa y el sillón. Siempre había lugar para uno más.',pt:'Uma matilha inteira de dachshunds dividia a casa e o sofá. Sempre cabia mais um.',it:'Un intero branco di bassotti divideva la casa e il divano. C’era sempre posto per uno in più.',fr:'Toute une meute de teckels partageait la maison et le canapé. Il y avait toujours de la place pour un de plus.',de:'Ein ganzes Rudel Dackel teilte sich Haus und Sofa. Für einen mehr war immer Platz.'}},
+{id:'raccoons',tag:'ours',emo:'🦝',
+ t:{en:'The raccoons at the glass door',es:'Los mapaches de la puerta de vidrio',pt:'Os guaxinins da porta de vidro',it:'I procioni alla porta a vetri',fr:'Les ratons laveurs à la porte vitrée',de:'Die Waschbären an der Glastür'},
+ x:{en:'They came every night for the dog food. When it was forgotten, they looked in through the glass to ask for it.',es:'Venían cada noche por la comida de los perros. Cuando se olvidaba, miraban por el vidrio para pedirla.',pt:'Vinham toda noite pela ração dos cães. Quando era esquecida, olhavam pelo vidro para pedir.',it:'Venivano ogni sera per il cibo dei cani. Quando ce lo si dimenticava, guardavano attraverso il vetro per chiederlo.',fr:'Ils venaient chaque soir pour les croquettes des chiens. Quand on les oubliait, ils regardaient à travers la vitre pour les réclamer.',de:'Sie kamen jede Nacht wegen des Hundefutters. Wurde es vergessen, schauten sie durch die Scheibe und baten darum.'}},
+{id:'wild',tag:'tip',emo:'🐿️',
+ t:{en:'Found a baby wild animal?',es:'¿Encontraste una cría silvestre?',pt:'Encontrou um filhote silvestre?',it:'Hai trovato un cucciolo selvatico?',fr:'Vous avez trouvé un bébé sauvage ?',de:'Ein Wildtierbaby gefunden?'},
+ x:{en:'Most are not orphans. In many places, including Texas, caring for wildlife takes a permit: leave it where it is and call a licensed wildlife rehabilitator.',es:'La mayoría no son huérfanas. En muchos lugares, incluido Texas, cuidar fauna silvestre requiere permiso: déjala donde está y llama a un rehabilitador con licencia.',pt:'A maioria não é órfã. Em muitos lugares, incluindo o Texas, cuidar de animais silvestres exige licença: deixe onde está e ligue para um reabilitador licenciado.',it:'La maggior parte non è orfana. In molti luoghi, Texas compreso, serve un permesso: lascialo dov’è e chiama un centro di recupero autorizzato.',fr:'La plupart ne sont pas orphelins. Dans de nombreux endroits, dont le Texas, il faut un permis : laissez-le où il est et appelez un soigneur agréé.',de:'Die meisten sind keine Waisen. An vielen Orten, auch in Texas, braucht man eine Genehmigung: Lassen Sie es, wo es ist, und rufen Sie eine Wildtierstation an.'}}
+];
+const g=(o)=>o[L]||o.en;
+let liked={};try{liked=JSON.parse(localStorage.getItem('hamm_likes')||'{}')}catch(e){}
+function fmt(d){try{return new Date(d+'T12:00:00').toLocaleDateString(L,{year:'numeric',month:'long',day:'numeric'})}catch(e){return d}}
+function card(p){const url=encodeURIComponent('https://hammission.org/'+(L==='en'?'':L+'.html')+'#stories');const title=g(p.t);
+ return '<article class="post"><div class="ph'+(p.img?'':' noimg')+'"'+(p.img?' style="background-image:url('+p.img+')"':'')+'>'+(p.img?'':p.emo||'🐾')+'<span class="tagp">'+U.tags[p.tag]+'</span></div><div class="bd"><h3>'+title+'</h3><p>'+g(p.x)+'</p><div class="acts"><button type="button" data-like="'+p.id+'" aria-pressed="'+(!!liked[p.id])+'">♥ '+U.love+'</button><a href="https://wa.me/?text='+encodeURIComponent(title)+'%20'+url+'" target="_blank" rel="noopener">'+U.share+'</a></div></div></article>'}
+function render(){const h=S.map(card).join('');['feed','homefeed'].forEach(id=>{const el=document.getElementById(id);if(el)el.innerHTML=h})}
+render();
+document.addEventListener('click',e=>{const b=e.target.closest('[data-like]');if(!b)return;const id=b.getAttribute('data-like');liked[id]=!liked[id];try{localStorage.setItem('hamm_likes',JSON.stringify(liked))}catch(x){}document.querySelectorAll('[data-like="'+id+'"]').forEach(x=>x.setAttribute('aria-pressed',!!liked[id]))});
+document.querySelectorAll('[data-goshare]').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>{const f=document.getElementById('sharestory');if(f)f.scrollIntoView()},120)));
+const f=document.getElementById('storyform');if(f)f.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(f);const body='Name: '+d.get('n')+'\nEmail: '+d.get('e')+'\nCountry: '+(d.get('c')||'')+'\n\n'+d.get('t')+'\n\n(Photos attached)';location.href='mailto:HumanAnimalMatchingMission@yahoo.com?subject='+encodeURIComponent('My story for hammission.org')+'&body='+encodeURIComponent(body)});
+})();
+</script></body>
 </html>
