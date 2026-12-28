@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Human - Animal Matching Mission</title>
+<meta content="Human - Animal Matching Mission (HAMM), a Texas 501(c)(3) charity: a free course on matching people and animals by personality. 48 breeds, 8 person types, 6 languages. The right match rescues two lives." name="description"/>
+<link href="img/icon.png" rel="icon"/>
+<meta content="website" property="og:type"/>
+<meta content="https://www.hammission.org/" property="og:url"/>
+<meta content="Human - Animal Matching Mission" property="og:title"/>
+<meta content="The right match rescues two lives. A free course on matching people and animals by personality, in 6 languages." property="og:description"/>
+<meta content="https://www.hammission.org/img/og.jpg" property="og:image"/>
+<link href="https://www.hammission.org/" hreflang="en" rel="alternate"/>
+<link href="https://www.hammission.org/es.html" hreflang="es" rel="alternate"/>
+<link href="https://www.hammission.org/pt.html" hreflang="pt" rel="alternate"/>
+<link href="https://www.hammission.org/it.html" hreflang="it" rel="alternate"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&amp;family=Fredoka:wght@500;600;700&amp;family=Lora:ital,wght@0,400;0,600;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b1a12,#eef6f1);--green:#1f7a55;--gold:#b8893b;--pink:light-dark(#ffd6e0,#4a2430);--soft:light-dark(#f1faf5,#0b2318);--muted:light-dark(#3d5247,#b7cbbf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:22px}
+a{color:inherit}p{max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section.band{padding-block:56px}.alt{background:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+.hero{background:linear-gradient(135deg,#0d2a1e,#1f5a40);color:#f6f1e6}.hero .btn{background:#b8893b;color:#0d1a12}.hero .btn.light{background:transparent;color:#f6f1e6;border:2px solid #f6f1e6}
+.eyebrow{font-size:14px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+nav b{font-family:Fraunces,Georgia,serif}
+.card{box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 34px rgba(0,0,0,.07)}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.benefits div{border-top:3px solid var(--gold);padding-top:14px}
+.bph{margin:-4px -4px 14px;border-radius:14px;overflow:hidden;background:#f3e7cc}.bph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.bph figcaption{font-size:11px;color:#5b5f7a;padding:4px 8px;line-height:1.3}.bph figcaption a{color:#5b5f7a}.blink{color:inherit;text-decoration:none}.blink:hover{color:var(--teal);text-decoration:underline}.prof .more{display:inline-block;margin-top:14px;font-family:Fredoka,sans-serif;font-weight:600;color:var(--teal)}
+.bpage{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}.bph.big{margin:0;border:2px solid #f3dcae;box-shadow:0 8px 0 #f3dcae;border-radius:20px}.bph.big img{aspect-ratio:auto;max-height:520px}.bph.big figcaption{font-size:13px}
+.ptl{padding-left:20px}.ptl li{margin:8px 0}.ptl span{color:#4a4e6a}.pn{max-width:none!important;display:flex;justify-content:space-between;gap:14px;margin-top:30px;font-family:Fredoka,sans-serif;font-weight:600}.srcs li{margin:8px 0}
+@media(max-width:800px){.bpage{grid-template-columns:1fr}}
+</style>
+<style id="upgrade-2026-12">
+:root{--paper:#fffdf7;--rule:#f3dcae}
+.statband{background:#14183a;color:#f6f1e6}
+.statband h2{color:#f6f1e6}.statband .eyebrow{color:#e8b05a!important}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:26px;margin-top:30px}
+.stat{border-top:3px solid #e8b05a;padding-top:16px;opacity:0;transform:translateY(14px);transition:opacity .7s,transform .7s}
+.stat.on{opacity:1;transform:none}
+.stat .big{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(40px,5vw,62px);line-height:1;color:#ffcf7a;margin-bottom:10px}
+.stat p{margin:0;color:#e6e1d4}
+.src{font-size:13px;color:#b9b4a8;margin-top:26px;max-width:none}.src a{color:#e8b05a}
+.turn{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.35;margin-top:34px;max-width:46ch;color:#fff}
+.story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.story img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.story blockquote{margin:22px 0 0;padding-left:18px;border-left:4px solid var(--gold);font-family:Fraunces,Georgia,serif;font-size:22px;font-style:italic}
+@media(max-width:800px){.story{grid-template-columns:1fr}}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:18px;margin-top:26px}
+.nums div{background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;text-align:center}
+.nums b{display:block;font-family:Fraunces,Georgia,serif;font-size:48px;line-height:1;color:var(--coral)}
+.nums span{display:block;margin-top:8px;font-size:16px}
+.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin-top:28px}
+.act{display:block;text-decoration:none;background:var(--paper);border:2px solid var(--rule);border-radius:18px;padding:22px;transition:transform .2s,box-shadow .2s}
+.act:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.act .t{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--teal);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.act h3{margin:.2em 0 .3em}.act p{margin:0;font-size:16px;color:#24273f}
+.sharebar{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.sharebar a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;font-family:"Schibsted Grotesk",system-ui,sans-serif}
+.sh-wa{background:#1f8f4e}.sh-fb{background:#1d4fa8}.sh-x{background:#111}.sh-em{background:#a8641c}
+#shareMsg{display:none}
+</style>
+<style id="matchq-css">
+.mq-prog{position:sticky;top:96px;z-index:3;height:12px;border-radius:999px;background:rgba(27,31,75,.12);margin:22px 0 6px;overflow:hidden;max-width:none}
+.mq-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ef7d57,#f2b33d);border-radius:999px;transition:width .5s ease}
+.mq-opt.ico{background:linear-gradient(145deg,#1d6f86,#1b1f4b);display:flex;flex-direction:column;align-items:center;justify-content:center;aspect-ratio:auto;min-height:170px}
+.mq-opt.ico i{font-style:normal;font-size:56px;line-height:1;margin-bottom:46px;transition:transform .3s}
+.mq-opt.ico:hover i{transform:scale(1.2) rotate(-6deg)}
+.mq-opt.ico span{background:none;text-align:center}
+.mq-cards a{position:relative}
+.pct{position:absolute;top:10px;right:10px;z-index:1;font:700 15px Fredoka,sans-serif;font-style:normal;background:#ef7d57;color:#fff;padding:6px 12px;border-radius:999px;border:2px solid #f2b33d;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.mq-cards a:first-child{box-shadow:0 0 0 5px rgba(242,179,61,.6)}
+.mq-res .mq-cards{grid-template-columns:repeat(3,1fr)}@media(max-width:760px){.mq-res .mq-cards{grid-template-columns:repeat(2,1fr)}}
+.mq-res .mq-cards.sm{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),240px))}
+#mq-result,.mq-step{scroll-margin-top:140px}
+.matchq{background:linear-gradient(160deg,#fff7e6 0%,#fde3d6 100%)}
+.matchq h2{font-family:Fredoka,sans-serif;color:#1b1f4b}
+.mq-step h3{display:flex;align-items:center;gap:12px;font-family:Fredoka,sans-serif;font-size:26px;margin-top:26px}
+.mq-n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#ef7d57;color:#fff;font-size:22px;box-shadow:0 3px 0 #1b1f4b}
+.mq-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;margin-top:14px}
+.mq-opt{position:relative;padding:0;border:4px solid #f2b33d;border-radius:20px;overflow:hidden;cursor:pointer;background:#1b1f4b;aspect-ratio:1/1;box-shadow:0 10px 24px rgba(27,31,75,.18);transition:transform .2s,box-shadow .2s}
+.mq-opt:hover,.mq-opt:focus{transform:translateY(-4px) scale(1.02);box-shadow:0 16px 32px rgba(27,31,75,.28);outline:none}
+.mq-opt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.mq-opt span{position:absolute;left:0;right:0;bottom:0;padding:40px 12px 14px;background:linear-gradient(transparent,rgba(27,31,75,.92));color:#fff7e6;font-family:Fredoka,sans-serif;font-size:19px;font-weight:600;line-height:1.15;text-align:left}
+.mq-opt.sel{border-color:#ef7d57;box-shadow:0 0 0 6px rgba(239,125,87,.35)}
+.mq-res{margin-top:30px;background:#1b1f4b;color:#fff7e6;border-radius:24px;padding:30px;border:4px solid #f2b33d;animation:mqin .5s ease}
+@keyframes mqin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.mq-res .k{font-family:Fredoka,sans-serif;color:#f2b33d;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.mq-res h3{font-family:Fredoka,sans-serif;font-size:clamp(28px,3.4vw,42px);color:#fff;margin:.2em 0}
+.mq-res p{color:#e9e4d6}
+.mq-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:18px 0 22px}
+.mq-cards a{display:block;text-decoration:none;background:#fff7e6;color:#1b1f4b;border-radius:16px;overflow:hidden;border:3px solid #f2b33d}
+.mq-cards img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.mq-cards b{display:block;padding:10px 14px 2px;font-family:Fredoka,sans-serif;font-size:19px}
+.mq-cards small{display:block;padding:0 14px 12px;font-size:14px;color:#5a5f7d}
+.mq-res .btn{margin-right:10px}
+.mq-again{background:none;border:2px solid #f2b33d;color:#f2b33d;border-radius:999px;padding:12px 20px;font-weight:600;cursor:pointer}
+</style>
+<style id="theme-layout">
+/* layout for newer sections, in the shield-and-rays theme */
+#v-home .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)!important;align-items:center}
+.herogrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:520px;justify-self:end}
+.herogrid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px;border:4px solid #f2b33d;box-shadow:0 18px 36px rgba(0,0,0,.35)}
+.herogrid img:nth-child(2),.herogrid img:nth-child(4){transform:translateY(22px)}
+@media(max-width:780px){#v-home .hero .wrap{grid-template-columns:1fr!important}.herogrid{justify-self:stretch;max-width:none}}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+.mosaic a{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:16px;border:3px solid #f2b33d;box-shadow:0 12px 28px rgba(27,31,75,.18);text-decoration:none}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;display:block}
+.mosaic a:hover img{transform:scale(1.07)}
+.mosaic span{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 16px;background:linear-gradient(transparent,rgba(27,31,75,.9));color:#fff7e6}
+.mosaic b{display:block;font-family:Fredoka,sans-serif;font-size:22px;font-weight:600;line-height:1.1}
+.mosaic i{display:block;font-size:14px;opacity:.9;margin-top:4px;font-style:normal}
+@media(max-width:800px){.mosaic{grid-template-columns:repeat(2,1fr)}}
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
+@media(max-width:800px){.steps3{grid-template-columns:1fr}}
+.step3{position:relative;display:block;background:#fff;border-radius:18px;overflow:hidden;border:3px solid #f2b33d;box-shadow:0 12px 28px rgba(27,31,75,.14);color:inherit;text-decoration:none}
+.step3 img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.step3 .sn{position:absolute;top:14px;left:14px;width:52px;height:52px;border-radius:50%;background:#ef7d57;color:#fff;font-family:Fredoka,sans-serif;font-size:26px;font-weight:700;display:grid;place-items:center;box-shadow:0 4px 0 #1b1f4b}
+.step3 h3{margin:18px 20px 6px;font-family:Fredoka,sans-serif;font-size:24px}
+.step3 p{margin:0 20px 22px}
+.fullquote{background:linear-gradient(rgba(27,31,75,.6),rgba(29,111,134,.6)),url(img/pack.jpg) center/cover no-repeat;padding:16vh 0;text-align:center;color:#fff7e6}
+.fullquote blockquote{margin:0 auto 30px;max-width:30ch}
+.fullquote p{font-family:Fredoka,sans-serif;font-size:clamp(28px,4vw,50px);line-height:1.2;margin:0;color:#f2b33d;text-shadow:0 3px 0 rgba(0,0,0,.25)}
+.quoteband{padding:46px 0!important}
+blockquote.pull{margin:0 auto;max-width:34ch;text-align:center;padding:40px 10px 26px;border-top:3px solid #f2b33d;border-bottom:3px solid #f2b33d}
+blockquote.pull p{font-family:Fredoka,sans-serif;font-size:clamp(23px,3vw,32px);line-height:1.3;color:#1d6f86;margin:0}
+.statband{background:radial-gradient(ellipse at 20% 10%,#22608a 0%,#1b1f4b 60%,#141838 100%)}
+.statband h2{color:#f2b33d;font-family:Fredoka,sans-serif;text-transform:uppercase}
+.stat .big{font-family:Fredoka,sans-serif;color:#f2b33d}
+.turn{font-family:Fredoka,sans-serif}
+.nums b{font-family:Fredoka,sans-serif}
+</style>
+<style id="jazz-css">
+/* nav: one slim row */
+nav .wrap{gap:2px 16px!important;padding-block:6px!important}
+nav a{font-size:12.5px!important;letter-spacing:.04em!important;padding:8px 0!important}
+nav b{font-size:17px!important}
+nav .lang a{padding:4px 10px!important;font-size:13px!important}
+.hero.cine .emblem{width:70px;height:auto}
+/* hero life */
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.herogrid img{animation:bob 6s ease-in-out infinite}
+.herogrid img:nth-child(2){animation-delay:-1.5s}.herogrid img:nth-child(3){animation-delay:-3s}.herogrid img:nth-child(4){animation-delay:-4.5s}
+@keyframes glow{0%,100%{box-shadow:0 6px 0 rgba(0,0,0,.18),0 0 0 0 rgba(239,125,87,.55)}50%{box-shadow:0 6px 0 rgba(0,0,0,.18),0 0 0 14px rgba(239,125,87,0)}}
+#v-home .hero .btn:not(.light),.btn.big{animation:glow 2.4s infinite}
+.btn.big{font-size:20px;padding:18px 34px}
+#v-home .hero h1{text-shadow:0 4px 0 rgba(0,0,0,.25)}
+/* trust strip */
+.trust{background:var(--gold);color:var(--navy);font-family:Fredoka,sans-serif}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:10px 24px;padding-block:14px;max-width:1200px}
+.trust span{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600}
+.trust i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--navy);color:var(--gold);font-size:18px}
+.trust em{font-style:normal}
+/* photo ribbon */
+.ribbon{background:var(--navy);overflow:hidden;padding:18px 0;border-bottom:5px solid var(--coral)}
+.rib-track{display:flex;gap:14px;width:max-content;animation:rib 90s linear infinite}
+.ribbon:hover .rib-track{animation-play-state:paused}
+@keyframes rib{to{transform:translateX(-50%)}}
+.rib-track a{position:relative;flex:0 0 auto;width:170px;height:130px;border-radius:14px;overflow:hidden;border:3px solid var(--gold);text-decoration:none}
+.rib-track img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.rib-track a:hover img{transform:scale(1.12)}
+.rib-track b{position:absolute;left:0;right:0;bottom:0;padding:22px 8px 6px;font:600 14px Fredoka,sans-serif;color:#fff;background:linear-gradient(transparent,rgba(27,31,75,.92))}
+/* paw infographic */
+.paw100{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:40px;align-items:center;margin:46px 0 10px;max-width:none}
+.paw-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.paw-grid svg{width:100%;fill:rgba(255,247,230,.22);transition:fill .4s,transform .4s}
+.paw-grid svg.hit{fill:var(--coral);transform:scale(1.15)}
+.paw-big{font:600 clamp(34px,4.5vw,56px)/1.05 Fredoka,sans-serif;color:var(--coral);margin:0 0 10px}
+.paw-cap{font-size:22px;color:#fff7e6;margin:0 0 12px;max-width:30ch}
+.paw-sub{color:var(--gold);font-family:Fredoka,sans-serif;font-size:19px;margin:0}
+@media(max-width:780px){.paw100{grid-template-columns:1fr}}
+/* comparison */
+.vs{background:linear-gradient(180deg,#fff7e6,#fde8d9)}
+.vs-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:stretch;margin-top:30px;max-width:none}
+.vs-col{border-radius:24px;padding:28px 30px;box-shadow:0 18px 40px rgba(27,31,75,.15)}
+.vs-col.bad{background:#fff;border:4px solid #d9d4cc;color:#5b5f6e}
+.vs-col.good{background:linear-gradient(135deg,var(--teal),var(--navy));border:4px solid var(--gold);color:#fff7e6;transform:scale(1.03)}
+.vs-col h3{font-size:28px;margin:0 0 16px}.vs-col.good h3{color:var(--gold)}
+.vs-col ul{list-style:none;padding:0;margin:0 0 18px}
+.vs-col li{display:flex;gap:14px;align-items:center;font-size:19px;margin:0 0 14px}
+.ic{flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font-size:18px;color:#fff}
+.ic.no{background:#c9534f}.ic.yes{background:#3aa66b}
+.vs-end{font-family:Fredoka,sans-serif;font-size:20px;font-weight:600;margin:0;padding-top:14px;border-top:2px dashed currentColor}
+.vs-mid{align-self:center;display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--coral);color:#fff;font:700 24px Fredoka,sans-serif;box-shadow:0 8px 0 rgba(0,0,0,.15)}
+@media(max-width:820px){.vs-grid{grid-template-columns:1fr}.vs-mid{justify-self:center}.vs-col.good{transform:none}}
+/* cards come alive */
+.act,.step3,.nums>div,.mq-opt,.stat{transition:transform .3s ease,box-shadow .3s ease}
+.act:hover,.step3:hover,.nums>div:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 24px 44px rgba(27,31,75,.22)}
+.mosaic a{transition:transform .35s ease}.mosaic a:hover{transform:translateY(-8px) rotate(1deg)}
+/* paw texture on light bands */
+.band.alt,.mosaicband{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 24 24'%3E%3Cg fill='%23ef7d57' fill-opacity='.07' transform='rotate(-20 12 12) scale(.5) translate(6 6)'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4.2'/%3E%3Ccircle cx='5.5' cy='10' r='2.3'/%3E%3Ccircle cx='9.5' cy='6' r='2.3'/%3E%3Ccircle cx='14.5' cy='6' r='2.3'/%3E%3Ccircle cx='18.5' cy='10' r='2.3'/%3E%3C/g%3E%3C/svg%3E")!important}
+/* reveal on scroll */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+/* floating button */
+.fab{position:fixed;right:22px;bottom:84px;z-index:20;display:flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;background:var(--coral);color:#fff;font:600 18px Fredoka,sans-serif;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.3);border:3px solid var(--gold);opacity:0;pointer-events:none;transform:translateY(20px);transition:.4s;animation:glow 2.4s infinite}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab svg{width:26px;height:26px;fill:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+
+/* cinematic hero */
+.hero.cine{position:relative;overflow:hidden;min-height:calc(100vh - 70px);display:flex;align-items:center;background:#0f1235!important}
+.hero.cine::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,18,53,.96) 0%,rgba(15,18,53,.82) 38%,rgba(15,18,53,.25) 70%,rgba(15,18,53,.05) 100%),linear-gradient(0deg,rgba(15,18,53,.7),transparent 40%)}
+.hero.cine::after{display:none}
+.cine-bg{position:absolute;inset:0;z-index:0}
+.cine-bg i{position:absolute;inset:0;background-size:cover;background-position:center 35%;opacity:0;animation:cine 24s infinite}
+.cine-bg i:nth-child(2){animation-delay:6s}.cine-bg i:nth-child(3){animation-delay:12s}.cine-bg i:nth-child(4){animation-delay:18s}
+@keyframes cine{0%{opacity:0;transform:scale(1.18)}5%{opacity:1}25%{opacity:1}31%{opacity:0;transform:scale(1)}100%{opacity:0}}
+#v-home .hero.cine .wrap{position:relative;z-index:2;width:100%;grid-template-columns:minmax(0,1fr)!important;max-width:1200px}
+.hero.cine .herogrid{display:none}
+#v-home .hero.cine h1{font-size:clamp(36px,4.6vw,64px)!important;line-height:1.04!important;max-width:19ch;color:#fff!important}
+.hero.cine h1::first-line{color:var(--gold)}
+#v-home .hero.cine p{font-size:21px!important;max-width:46ch;color:#f3efe6!important}
+.hero.cine .btn{font-size:20px;padding:18px 32px}
+.hero.cine .hero-chips{display:none}
+@media(max-width:700px){nav .wrap{flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;scrollbar-width:none}nav b{font-size:14px!important}.hero.cine{min-height:88vh}.trust span{font-size:15px}.rib-track a{width:130px;height:100px}}
+.cine-down{position:absolute;z-index:2;left:50%;bottom:26px;translate:-50% 0;width:34px;height:56px;border:3px solid var(--gold);border-radius:20px}
+.cine-down span{position:absolute;left:50%;top:10px;width:6px;height:12px;margin-left:-3px;border-radius:3px;background:var(--gold);animation:dn 1.6s infinite}
+@keyframes dn{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(18px)}}
+</style>
+<style id="p3-css">
+.life-cats{margin:6px 0 34px;max-width:none}.life-cats h3{font-size:28px;color:var(--navy);margin:0 0 6px}.life-cats p{margin:0 0 16px}.lc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.lc-grid img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:4px solid var(--gold);box-shadow:0 12px 26px rgba(27,31,75,.18);transition:transform .35s}.lc-grid img:nth-child(odd){transform:rotate(-2deg)}.lc-grid img:nth-child(even){transform:rotate(2deg)}.lc-grid img:hover{transform:scale(1.08) rotate(0)}@media(max-width:760px){.lc-grid{grid-template-columns:repeat(3,1fr)}}
+.life{background:linear-gradient(180deg,#fff7e6,#e8f3f1)!important}
+.life-pics{display:grid;grid-template-columns:1fr 1.45fr;gap:22px;align-items:center;margin:22px 0 30px;max-width:none}@media(max-width:760px){.life-pics{grid-template-columns:1fr}}
+.life-pic{display:block;width:100%;margin:0;border-radius:24px;border:6px solid var(--gold);box-shadow:0 24px 50px rgba(27,31,75,.25)}
+.life-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:none}
+.lf{background:#fff;border-radius:22px;padding:24px;border-top:8px solid var(--coral);box-shadow:0 14px 30px rgba(27,31,75,.12);transition:transform .3s}
+.lf:nth-child(2){border-color:var(--gold)}.lf:nth-child(3){border-color:var(--teal)}.lf:nth-child(4){border-color:var(--navy)}
+.lf:hover{transform:translateY(-8px) rotate(-.8deg)}
+.lf i{font-style:normal;font-size:46px;display:block}
+.lf h3{margin:8px 0 6px;font-size:22px;color:var(--navy)}.lf p{margin:0;font-size:16px}
+@media(max-width:860px){.life-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* Big Boy story, cinematic */
+.bb{background:linear-gradient(120deg,#0f1235,#1b1f4b 55%,#1d6f86)!important;color:#fff7e6;position:relative;overflow:hidden}
+.bb .story{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;gap:56px;align-items:center;max-width:1200px}
+.bb .story img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:28px;border:6px solid var(--gold);box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(-2.5deg)}
+.bb h2{color:var(--gold)!important;font-size:clamp(34px,4vw,54px)!important}
+.bb p{color:#f3efe6!important;font-size:20px}
+.bb .eyebrow{color:var(--coral)!important}
+.bb blockquote{font-family:Fredoka,sans-serif;font-size:26px;color:var(--gold);border-left:6px solid var(--coral);padding-left:20px;margin:26px 0 0}
+.bbtl{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:0;margin:28px 0 0;counter-reset:x;position:relative}
+.bbtl::before{content:"";position:absolute;top:24px;left:12%;right:12%;height:4px;background:linear-gradient(90deg,var(--coral),var(--gold))}
+.bbtl li{position:relative;text-align:center;font:600 16px/1.25 Fredoka,sans-serif;color:#fff}
+.bbtl b{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 10px;border-radius:50%;background:var(--coral);border:4px solid var(--gold);font-size:22px;position:relative;z-index:1}
+.bbtl li:last-child b{background:var(--gold);color:var(--navy);animation:glow 2.4s infinite}
+@media(max-width:820px){.bb .story{grid-template-columns:1fr!important}.bb .story img{height:420px}.bbtl{grid-template-columns:repeat(2,1fr)}.bbtl::before{display:none}}
+/* manifesto, lights up word by word */
+.manifesto{background:var(--cream,#fff7e6);padding:14vh 0}
+.manifesto p{font:600 clamp(32px,4.6vw,64px)/1.15 Fredoka,sans-serif;max-width:22ch;margin:0 auto;text-align:center;color:var(--navy)}
+.manifesto p span{color:rgba(27,31,75,.16);transition:color .35s}
+.manifesto p span.lit{color:var(--navy)}
+.manifesto p span.lit.hot{color:var(--coral)}
+/* book in 3D */
+.book3d{position:relative;perspective:1200px;display:block}
+.book3d img{transform:rotateY(-20deg) rotateX(4deg);transition:transform .7s ease,box-shadow .7s;box-shadow:-24px 30px 50px rgba(0,0,0,.35),0 0 0 1px rgba(0,0,0,.1)!important}
+.book3d:hover img{transform:rotateY(0) rotateX(0) scale(1.04)}
+.book3d::before{content:"";position:absolute;inset:-10%;background:radial-gradient(circle,rgba(242,179,61,.55),transparent 65%);z-index:-1}
+.burst{position:absolute;right:-10px;top:-14px;z-index:2;display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:var(--coral);color:#fff;font:700 24px Fredoka,sans-serif;border:4px solid var(--gold);transform:rotate(12deg);box-shadow:0 10px 20px rgba(0,0,0,.25);animation:glow 2.4s infinite}
+#book{background:radial-gradient(circle at 25% 50%,#fde8d9,#fff7e6 60%)}
+/* five ways: icons */
+.act{position:relative;padding-top:64px!important;overflow:hidden}
+.act::before{position:absolute;top:16px;left:20px;font-size:34px;line-height:1}
+.act:nth-child(1)::before{content:"\1F43E"}.act:nth-child(2)::before{content:"\1F393"}.act:nth-child(3)::before{content:"\1F3E0"}.act:nth-child(4)::before{content:"\1F4D6"}.act:nth-child(5)::before{content:"\2764\FE0F"}
+.act::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--coral),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.act:hover::after{transform:scaleX(1)}
+/* give panel */
+.give{background:linear-gradient(135deg,var(--coral),#f2a24d)!important;color:#fff}
+.give h2{color:#fff!important}.give .eyebrow{color:var(--navy)!important}
+.give-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px;max-width:none}
+.gv{background:rgba(255,255,255,.95);color:var(--navy);border-radius:22px;padding:24px;box-shadow:0 16px 34px rgba(0,0,0,.15);transition:transform .3s}
+.gv:hover{transform:translateY(-8px)}
+.gv i{font-style:normal;font-size:40px;display:block;margin-bottom:8px}
+.gv h3{margin:0 0 6px;font-size:22px}.gv p{margin:0;font-size:16px;color:#444}
+.give-box{margin:34px auto 0;max-width:720px;background:var(--navy);border:5px solid var(--gold);border-radius:28px;padding:30px;text-align:center;box-shadow:0 24px 50px rgba(0,0,0,.3)}
+.give-q{font:600 22px Fredoka,sans-serif;color:var(--gold);margin:0 0 14px}
+.amts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:22px}
+.amts button{font:600 22px Fredoka,sans-serif;padding:12px 24px;border-radius:999px;border:3px solid var(--gold);background:transparent;color:#fff;cursor:pointer;transition:.2s}
+.amts button.on,.amts button:hover{background:var(--gold);color:var(--navy)}
+.btn.gold{background:var(--gold)!important;color:var(--navy)!important}
+.give-note{color:#d8dbe8;font-size:15px;margin:16px 0 0}
+@media(max-width:860px){.give-grid{grid-template-columns:repeat(2,1fr)}}
+/* closing quote moves too */
+.fullquote{background-size:115%!important;animation:fqz 30s ease-in-out infinite alternate}
+@keyframes fqz{to{background-size:135%}}
+</style>
+<style id="p4-css">
+/* flip cards */
+.mosaic a.flip{perspective:1000px;background:none;border:none;box-shadow:none;overflow:visible}
+.flip-in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d}
+.mosaic a.flip:hover .flip-in,.mosaic a.flip.on .flip-in{transform:rotateY(180deg)}
+.flip-f,.flip-b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;overflow:hidden;border:3px solid #f2b33d;box-shadow:0 12px 28px rgba(27,31,75,.18)}
+.flip-b{transform:rotateY(180deg);background:linear-gradient(150deg,#1d6f86,#1b1f4b);color:#fff7e6;padding:20px;display:flex;flex-direction:column;justify-content:center;gap:6px;text-align:left}
+.flip-b h4{margin:0 0 6px;font:600 22px Fredoka,sans-serif;color:#f2b33d}
+.flip-b dt{font:600 13px Fredoka,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ef7d57}
+.flip-b dd{margin:0 0 8px;font-size:15px;line-height:1.35}
+.flip-b .go{margin-top:auto;font:600 16px Fredoka,sans-serif;color:#f2b33d}
+.mosaic a.flip:hover{transform:none}
+/* share your match */
+.mq-share{margin:6px 0 22px;padding:18px;border:2px dashed #f2b33d;border-radius:18px;text-align:center}
+.mq-share .k{margin-bottom:10px}
+.sharebar.mini{justify-content:center;display:flex;flex-wrap:wrap;gap:10px}
+.sharebar.mini a,.sharebar.mini button{font:600 16px Fredoka,sans-serif;padding:10px 18px;border-radius:999px;text-decoration:none;color:#fff;border:0;cursor:pointer}
+.sh-cp{background:#f2b33d!important;color:#1b1f4b!important}
+canvas.confetti{position:fixed;inset:0;pointer-events:none;z-index:9999}
+/* promise */
+.promise{background:radial-gradient(circle at 80% 20%,#fde8d9,#fff7e6 55%)!important;text-align:center}
+.promise .wrap>*{margin-left:auto;margin-right:auto}
+.pr-list{display:grid;gap:14px;max-width:720px;margin:26px auto}
+.pr{position:relative;display:flex;align-items:center;gap:16px;background:#fff;border:3px solid #e8dcc6;border-radius:20px;padding:18px 22px;cursor:pointer;text-align:left;transition:.25s;box-shadow:0 10px 22px rgba(27,31,75,.08)}
+.pr:hover{border-color:#f2b33d;transform:translateY(-3px)}
+.pr input{position:absolute;opacity:0;pointer-events:none}
+.pr-box{flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;border:3px solid #1d6f86;color:transparent;font-size:24px;font-weight:700;transition:.25s}
+.pr input:checked~.pr-box{background:#3aa66b;border-color:#3aa66b;color:#fff;transform:scale(1.1) rotate(-6deg)}
+.pr input:checked~.pr-t{color:#1b1f4b;font-weight:600}
+.pr input:focus-visible~.pr-box{outline:3px solid #ef7d57;outline-offset:3px}
+.pr-t{font-size:19px}
+#prBtn[disabled]{opacity:.45;animation:none;cursor:not-allowed}
+#prDone p{margin-left:auto;margin-right:auto;text-align:center}
+.pr-thanks{font:600 clamp(26px,3vw,38px) Fredoka,sans-serif;color:#ef7d57;margin:24px 0 6px}
+/* rescue network band */
+.netband{background:linear-gradient(120deg,#1b1f4b,#1d6f86);color:#fff7e6;padding:12vh 0;position:relative;overflow:hidden}
+.netband::before{content:"";position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 15% 50%,rgba(255,255,255,.05) 0 6deg,transparent 6deg 14deg)}
+.netband .wrap{position:relative;display:grid;grid-template-columns:auto 1fr;gap:50px;align-items:center;max-width:1200px}
+.nb-globe{font-size:clamp(120px,16vw,220px);line-height:1;animation:spin 30s linear infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.4))}
+@keyframes spin{50%{transform:rotate(12deg) scale(1.05)}}
+.netband h2{color:#f2b33d!important;font-size:clamp(32px,3.8vw,52px)!important}
+.netband p{color:#e9e4d6;font-size:19px;max-width:60ch}
+.netband .eyebrow{color:#ef7d57!important}
+.nb-pts{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 26px}
+.nb-pts span{background:rgba(255,255,255,.12);border:2px solid #f2b33d;border-radius:999px;padding:8px 16px;font:600 16px Fredoka,sans-serif}
+.nb-pts span::before{content:"\2713  ";color:#f2b33d}
+@media(max-width:820px){.netband .wrap{grid-template-columns:1fr;text-align:center}.nb-pts{justify-content:center}}
+</style>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet"/>
+<style id="world-css">
+.world{background:linear-gradient(180deg,#0f1235,#1b1f4b 60%,#1d6f86);color:#fff7e6;padding:12vh 0}
+.world h2{color:#f2b33d!important;font-size:clamp(32px,4vw,54px)!important;max-width:24ch}
+.world .lead{color:#e9e4d6!important;max-width:60ch}
+.world .eyebrow{color:#ef7d57!important}
+.w-grid{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;margin-top:30px;max-width:none}
+.wmap{height:480px;border-radius:24px;border:5px solid #f2b33d;box-shadow:0 30px 60px rgba(0,0,0,.45);overflow:hidden;background:#aad3df}
+.w-side{display:flex;flex-direction:column;gap:14px;justify-content:center}
+.w-count{background:rgba(255,255,255,.08);border:2px solid rgba(242,179,61,.6);border-radius:20px;padding:16px 20px}
+.w-count b{display:block;font:600 44px/1 Fredoka,sans-serif;color:#f2b33d}
+.w-count span{font-size:16px;color:#e9e4d6}
+.w-first{font:600 clamp(24px,2.4vw,32px)/1.2 Fredoka,sans-serif;color:#fff;margin:6px 0}
+.w-count{display:none}
+.w-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:40px 0;max-width:none}
+.ws{background:rgba(255,255,255,.07);border-radius:22px;padding:24px;border-top:6px solid #ef7d57}
+.ws b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#f2b33d;color:#1b1f4b;font:700 22px Fredoka,sans-serif}
+.ws h3{color:#fff;margin:10px 0 6px;font-size:24px}.ws p{color:#e0dccf;margin:0;font-size:16px}
+.addf{background:#fff7e6;color:#1b1f4b;border-radius:28px;padding:32px;border:5px solid #f2b33d;box-shadow:0 24px 50px rgba(0,0,0,.35);max-width:none}
+.af-h{margin:0 0 18px;font-size:28px;color:#1b1f4b}
+.af-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 18px;margin-bottom:20px}
+.af-grid label{display:flex;flex-direction:column;gap:6px;font:600 15px Fredoka,sans-serif}
+.af-grid .wide{grid-column:1/-1}
+.af-grid input,.af-grid select,.af-grid textarea{font:16px inherit;padding:11px 12px;border:2px solid #d9cdb6;border-radius:12px;background:#fff;color:#1b1f4b}
+.af-grid textarea{min-height:110px}
+.af-grid input:focus,.af-grid select:focus,.af-grid textarea:focus{outline:none;border-color:#ef7d57;box-shadow:0 0 0 4px rgba(239,125,87,.2)}
+.af-note{font-size:15px;color:#555;margin:12px 0 0}
+.leaflet-popup-content{font:15px/1.4 Lora,Georgia,serif;color:#1b1f4b}
+.leaflet-popup-content b{font-family:Fredoka,sans-serif;font-size:17px}
+.leaflet-popup-content img{width:100%;border-radius:10px;margin-bottom:6px}
+.hpin{background:#ef7d57;border:3px solid #f2b33d;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 10px rgba(0,0,0,.4)}
+.hpin.hq{background:#1d6f86}
+.mq-world{margin:4px 0 22px}
+.mq-world .mq-cards small.loc{display:block;padding:0 14px 4px;color:#1d6f86;font-weight:600}
+@media(max-width:900px){.w-grid{grid-template-columns:1fr}.w-side{flex-direction:row;flex-wrap:wrap}.w-count{flex:1 1 30%}.w-steps,.af-grid{grid-template-columns:1fr}.wmap{height:360px}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--green)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding-block:10px}
+nav b{font-weight:800;margin-right:auto;font-size:18px}
+nav a{text-decoration:none;font-weight:600;padding:10px 0;border-bottom:3px solid transparent}
+nav a.on{border-color:var(--green)}
+</style>
+<nav><div class="wrap"><b>Human - Animal Matching Mission</b><span class="lang"><a href="index.html" onclick="location.href='index.html'+location.hash;return false">EN</a> <a href="es.html" onclick="location.href='es.html'+location.hash;return false">ES</a> <a href="pt.html" onclick="location.href='pt.html'+location.hash;return false">PT</a> <a href="it.html" onclick="location.href='it.html'+location.hash;return false">IT</a> <a href="fr.html" onclick="location.href='fr.html'+location.hash;return false">FR</a> <a href="de.html" class="cur" onclick="location.href='de.html'+location.hash;return false">DE</a></span>
+<a href="#home">Startseite</a><a href="#why">Warum Sie eines brauchen</a><a href="#learn">Lernen</a><a href="#find">Ihren Partner finden</a><a href="#network">Tierschutz-Netzwerk</a><a href="#matching">So funktioniert die Vermittlung</a><a href="#sisters">Schwesterorganisationen</a><a href="#help">So helfen Sie</a><a href="#about">Über uns</a><a href="#contact">Kontakt</a></div></nav>
+<style>
+.view{display:none}.view.show{display:block}
+.hero{background:var(--green);color:#04140d}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding-block:56px}
+.hero h1{font-size:clamp(36px,5.2vw,56px)}
+.hero p{font-size:20px}
+.heroimg{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;box-shadow:0 14px 44px rgba(0,0,0,.28)}
+.btn{display:inline-block;background:#04140d;color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:999px;margin:8px 10px 0 0}
+.btn.light{background:#fff;color:#04140d}
+@media(max-width:780px){.hero .wrap{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.card{background:var(--bg);border-radius:18px;padding:24px;box-shadow:0 2px 0 var(--green) inset,0 6px 24px rgba(0,0,0,.06)}
+.alt .card{background:var(--bg)}
+.card .n{font-size:40px;font-weight:800;color:var(--green);line-height:1}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.strip img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.split img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+@media(max-width:780px){.split{grid-template-columns:1fr}}
+.tag{display:inline-block;background:var(--pink);padding:4px 12px;border-radius:999px;font-weight:600;font-size:15px;margin-bottom:12px}
+.facts{margin:0;padding:0 0 0 16px;list-style:none;border-left:4px solid var(--green)}
+.facts li{margin:6px 0;color:var(--muted)}.facts b{color:var(--ink)}
+.steps{counter-reset:s;display:grid;gap:18px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--green);color:#04140d;font-weight:800;font-size:24px}
+.dark{background:#0b1a12;color:#eef6f1}.dark a{color:#7ff0c0}
+</style>
+<!-- HOME -->
+<div class="view" id="v-home">
+<header class="hero cine"><div aria-hidden="true" class="cine-bg"><i style="background-image:url(img/pack.jpg)"></i><i style="background-image:url(img/pair.jpg)"></i><i style="background-image:url(img/yard.jpg)"></i><i style="background-image:url(img/rest.jpg)"></i></div><div class="wrap">
+<div>
+<svg aria-hidden="true" class="emblem" viewbox="0 0 120 140"><path d="M60 4 112 22v44c0 34-22 56-52 70C30 122 8 100 8 66V22Z" fill="#1d6f86" stroke="#f2b33d" stroke-width="7"></path><path d="M60 104s-30-18-30-38c0-10 8-17 16-17 6 0 11 3 14 8 3-5 8-8 14-8 8 0 16 7 16 17 0 20-30 38-30 38Z" fill="#ef7d57"></path><g fill="#fff7e6"><circle cx="60" cy="74" r="7"></circle><circle cx="49" cy="64" r="3.6"></circle><circle cx="56" cy="59" r="3.6"></circle><circle cx="64" cy="59" r="3.6"></circle><circle cx="71" cy="64" r="3.6"></circle></g></svg><div class="eyebrow">Ein weltweites Netzwerk für Rettung und Bildung</div><h1>Die richtige Wahl rettet zwei Leben: das des Menschen und das des Tieres.</h1><div class="chips hero-chips"><span>Vermittlung nach Persönlichkeit</span><span>Weltweites Tierschutz-Netzwerk</span><span>Bildung zuerst</span><span>Gemeinnützige Organisation 501(c)(3)</span></div>
+<p>Human - Animal Matching Mission bringt Menschen und Tiere nach Persönlichkeit zusammen, damit jeder den Gefährten findet, den er wirklich braucht. Wenn es passt, wird der Mensch aus Einsamkeit und Not gerettet und das Tier davor, ausgesetzt oder zurückgegeben zu werden.</p>
+<a class="btn" href="#find">Ihren Partner finden</a><a class="btn light" href="#why">Warum Sie eines brauchen</a>
+</div>
+<div class="herogrid"><img alt="Golden Retriever" src="img/b/d1.jpg"/><img alt="Siamese cat" src="img/b/c2.jpg"/><img alt="Arabian horse" src="img/b/h1.jpg"/><img alt="Two dachshunds asleep together" src="img/pair.jpg"/></div>
+</div><a aria-label="Scroll" class="cine-down" data-goq="" href="#matchq"><span></span></a></header>
+<div class="trust"><div class="wrap"><span><i>✓</i><em>Gemeinnützige Organisation 501(c)(3)</em></span><span><i>🐾</i><em>48 Rassen und Arten</em></span><span><i>🌎</i><em>6 Sprachen</em></span><span><i>❤</i><em>0 $ für Tierheime</em></span></div></div>
+<section aria-hidden="true" class="ribbon"><div class="rib-track" id="ribTrack"></div></section>
+<section class="band matchq" id="matchq"><div class="wrap">
+<div class="eyebrow">Finden Sie Ihren Partner in 60 Sekunden</div>
+<h2>Welcher tierische Gefährte passt perfekt zu Ihnen?</h2>
+<p class="lead">Sieben schnelle Klicks zu Ihnen, Ihrem Zuhause und Ihrem Leben. Ohne Anmeldung. Wir übernehmen die Vermittlung und zeigen die passenden Tiere mit einem Übereinstimmungswert für jedes.</p>
+<div class="mq-prog"><i id="mqBar"></i></div>
+<div class="mq-step" data-step="1"><h3><span class="mq-n">1</span>Ihre Tage sind meistens...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="1" data-v="quiet" type="button"><img alt="" src="img/b/c4.jpg"/><span>Ruhig, zu Hause</span></button>
+<button class="mq-opt" data-q="1" data-v="active" type="button"><img alt="" src="img/b/d8.jpg"/><span>Draußen und aktiv</span></button>
+<button class="mq-opt" data-q="1" data-v="work" type="button"><img alt="" src="img/b/c6.jpg"/><span>Lange Arbeitstage</span></button>
+<button class="mq-opt" data-q="1" data-v="family" type="button"><img alt="" src="img/b/d1.jpg"/><span>Ein lebhaftes Familienzuhause</span></button>
+<button class="mq-opt" data-q="1" data-v="retired" type="button"><img alt="" src="img/b/d9.jpg"/><span>Im Ruhestand, ein ruhigeres Tempo</span></button>
+</div></div>
+<div class="mq-step" data-step="2" hidden=""><h3><span class="mq-n">2</span>Ihr Zuhause ist...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="2" data-v="apt" type="button"><img alt="" src="img/b/d13.jpg"/><span>Eine Wohnung oder ein kleines Zuhause</span></button>
+<button class="mq-opt" data-q="2" data-v="house" type="button"><img alt="" src="img/b/d0.jpg"/><span>Ein Haus mit Garten</span></button>
+<button class="mq-opt" data-q="2" data-v="farm" type="button"><img alt="" src="img/b/h0.jpg"/><span>Ein Bauernhof oder Land</span></button>
+</div></div>
+<div class="mq-step" data-step="3" hidden=""><h3><span class="mq-n">3</span>Welche Tiere interessieren Sie?</h3><div class="mq-grid">
+<button class="mq-opt" data-q="3" data-v="d" type="button"><img alt="" src="img/b/d1.jpg"/><span>Hunde</span></button>
+<button class="mq-opt" data-q="3" data-v="c" type="button"><img alt="" src="img/b/c2.jpg"/><span>Katzen</span></button>
+<button class="mq-opt" data-q="3" data-v="h" type="button"><img alt="" src="img/b/h1.jpg"/><span>Pferde</span></button>
+<button class="mq-opt" data-q="3" data-v="any" type="button"><img alt="" src="img/b/o0.jpg"/><span>Offen für jedes Tier</span></button>
+</div></div>
+<div class="mq-step" data-step="4" hidden=""><h3><span class="mq-n">4</span>Ihr eigenes Temperament ist...</h3><div class="mq-grid">
+<button class="mq-opt ico" data-q="4" data-v="calm" type="button"><i>😌</i><span>Ruhig und still</span></button>
+<button class="mq-opt ico" data-q="4" data-v="easy" type="button"><i>🙂</i><span>Gelassen</span></button>
+<button class="mq-opt ico" data-q="4" data-v="lively" type="button"><i>⚡</i><span>Lebhaft und voller Energie</span></button>
+<button class="mq-opt ico" data-q="4" data-v="org" type="button"><i>🎯</i><span>Organisiert, ich bringe gern etwas bei</span></button>
+</div></div>
+<div class="mq-step" data-step="5" hidden=""><h3><span class="mq-n">5</span>Wer lebt mit Ihnen?</h3><div class="mq-grid">
+<button class="mq-opt ico" data-q="5" data-v="solo" type="button"><i>👤</i><span>Nur ich</span></button>
+<button class="mq-opt ico" data-q="5" data-v="pair" type="button"><i>💑</i><span>Ich und mein Partner</span></button>
+<button class="mq-opt ico" data-q="5" data-v="kids" type="button"><i>👪</i><span>Kinder im Haushalt</span></button>
+<button class="mq-opt ico" data-q="5" data-v="pets" type="button"><i>🐾</i><span>Auch andere Tiere</span></button>
+</div></div>
+<div class="mq-step" data-step="6" hidden=""><h3><span class="mq-n">6</span>Wie lange sind Sie täglich weg?</h3><div class="mq-grid">
+<button class="mq-opt ico" data-q="6" data-v="home" type="button"><i>🏠</i><span>Fast den ganzen Tag zu Hause</span></button>
+<button class="mq-opt ico" data-q="6" data-v="few" type="button"><i>⏱</i><span>Ein paar Stunden</span></button>
+<button class="mq-opt ico" data-q="6" data-v="all" type="button"><i>💼</i><span>Den ganzen Tag weg</span></button>
+</div></div>
+<div class="mq-step" data-step="7" hidden=""><h3><span class="mq-n">7</span>Vor allem möchten Sie...</h3><div class="mq-grid">
+<button class="mq-opt" data-q="7" data-v="comfort" type="button"><img alt="" src="img/rest.jpg"/><span>Gesellschaft und Trost</span></button>
+<button class="mq-opt" data-q="7" data-v="adventure" type="button"><img alt="" src="img/b/d12.jpg"/><span>Abenteuer und Bewegung</span></button>
+<button class="mq-opt" data-q="7" data-v="healing" type="button"><img alt="" src="img/yard.jpg"/><span>Heilung in einer schweren Zeit</span></button>
+<button class="mq-opt" data-q="7" data-v="training" type="button"><img alt="" src="img/b/d2.jpg"/><span>Training und Erziehung</span></button>
+</div></div>
+<div aria-live="polite" id="mq-result"></div>
+<span hidden="" id="mq-t"><b>Ihr Typ</b><i>Diese Tiere passen am besten zu Ihnen</i><u>Den ganzen Kurs machen</u><s>Neu starten</s><em>Wartende Tiere ansehen</em><small>Teilen Sie Ihr Ergebnis</small><ins>Mein Typ ist</ins><del>Mein bester Treffer</del><kbd>Finden Sie Ihren, kostenlos, auf</kbd><mark>Link kopieren</mark><samp>Kopiert</samp><cite>Ideal für</cite><abbr>Gut zu wissen</abbr><big>Kennenlernen</big><data>Sie warten auf der ganzen Welt auf Sie</data><time>Tierheim kontaktieren</time><q>Übereinstimmung</q><dfn>Denken Sie auch an ein Tier aus dem Tierheim</dfn><var>Ihre besten Treffer</var></span>
+</div></section>
+<section class="band statband" id="problem"><div class="wrap">
+<div class="eyebrow">Warum das jetzt wichtig ist</div>
+<h2>Das Problem ist nicht fehlende Liebe. Es ist die falsche Wahl.</h2>
+<div class="stats">
+<div class="stat"><span class="big">5,8 Millionen</span><p>Hunde und Katzen kamen 2025 in US-Tierheime.</p></div>
+<div class="stat"><span class="big">597,000</span><p>Tiere wurden 2025 in US-Tierheimen eingeschläfert.</p></div>
+<div class="stat"><span class="big">7 % bis 20 %</span><p>der adoptierten Tiere werden in den ersten sechs Monaten zurückgegeben.</p></div>
+<div class="stat"><span class="big">Nr. 1</span><p>Grund, warum adoptierte Hunde zurückgebracht werden: Verhaltensprobleme im neuen Zuhause.</p></div>
+</div>
+<div class="paw100"><div class="paw-grid" id="pawGrid"></div><div class="paw-txt"><p class="paw-big">Bis zu 20 von 100</p><p class="paw-cap">adoptierten Tieren kommen innerhalb von sechs Monaten ins Tierheim zurück.</p><p class="paw-sub">Jede Rückgabe ist ein Tier zurück im Zwinger und ein Mensch, der einen Freund verloren hat.</p></div></div>
+<p class="turn">Jede Rückgabe ist ein gebrochenes Versprechen an ein Tier und eine verlorene Chance für einen Menschen. Eine Wahl nach Persönlichkeit statt nach Aussehen ändert das.</p>
+<p class="src">Quellen: ASPCA und Shelter Animals Count, nationale Schätzungen für 2025 (<a href="https://www.aspca.org/helping-shelters-people-pets/us-animal-shelter-statistics">aspca.org</a>); Factors Informing the Return of Adopted Dogs and Cats to an Animal Shelter, Animals, 2020 (<a href="https://pubmed.ncbi.nlm.nih.gov/32899419/">PubMed</a>).</p>
+<a class="btn" href="#learn">Finden Sie Ihren Typ in 2 Minuten</a>
+</div></section>
+<section class="band vs" id="vs"><div class="wrap"><div class="eyebrow">Zwei Arten zu adoptieren</div><h2>Nach Aussehen gewählt oder nach Persönlichkeit vermittelt?</h2><div class="vs-grid"><div class="vs-col bad"><h3>Nach Aussehen gewählt</h3><ul><li><b class="ic no">✗</b><span>In wenigen Minuten nach einem Foto ausgesucht</span></li><li><b class="ic no">✗</b><span>Energie und Bedürfnisse passen nicht zum Zuhause</span></li><li><b class="ic no">✗</b><span>Stress, Verhaltensprobleme, eine Rückgabe</span></li></ul><p class="vs-end">Das Tier geht zurück. Der Mensch gibt auf.</p></div><div class="vs-mid">VS</div><div class="vs-col good"><h3>Nach Persönlichkeit vermittelt</h3><ul><li><b class="ic yes">✓</b><span>Erst das Tier und sich selbst kennen</span></li><li><b class="ic yes">✓</b><span>Energie, Größe und Pflege passen zu Ihrem Leben</span></li><li><b class="ic yes">✓</b><span>Vertrauen, Routine, eine Bindung, die hält</span></li></ul><p class="vs-end">Zwei Leben gerettet, für immer.</p></div></div><div style="text-align:center;margin-top:34px;max-width:none"><a class="btn big" data-goq="" href="#matchq">Den 60-Sekunden-Test machen</a></div></div></section>
+<section class="band mosaicband"><div class="wrap">
+<div class="eyebrow">Die HAMM-Schule</div>
+<h2>Lernen Sie sie nach Persönlichkeit kennen</h2>
+<p class="lead">48 Rassen und Arten, jede mit Temperament, Energie und den Menschen, zu denen sie am besten passt.</p>
+<div class="mosaic" id="mosaic"></div>
+<div style="text-align:center;margin-top:30px;max-width:none"><a class="btn" href="#learn">Alle Rassen ansehen</a></div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">So funktioniert es</div>
+<h2>Drei Schritte zu einer dauerhaften Verbindung</h2>
+<div class="steps3">
+<a class="step3" href="#learn"><img alt="A relaxed Ragdoll cat" src="img/b/c4.jpg"/><span class="sn">1</span><h3>Lernen Sie Ihren Typ kennen</h3><p>Machen Sie den kurzen Test und entdecken Sie Ihre Persönlichkeit, Energie und Lebensweise.</p></a>
+<a class="step3" href="#find"><img alt="A Cavalier King Charles Spaniel" src="img/b/d9.jpg"/><span class="sn">2</span><h3>Treffen Sie die richtigen Tiere</h3><p>Sehen Sie Rassen und echte Tierheimtiere, beschrieben nach Persönlichkeit, nicht nur nach Aussehen.</p></a>
+<a class="step3" href="#why"><img alt="Ein Dackel, der den Kopf auf das Bein seines Menschen legt" src="img/yard.jpg"/><span class="sn">3</span><h3>Holen Sie einen Gefährten für immer nach Hause</h3><p>Gutes Zusammenpassen bedeutet weniger Rückgaben und zwei gerettete Leben.</p></a>
+</div>
+</div></section>
+<section class="band bb"><div class="wrap story">
+<img alt="Big Boy, a long-haired brown dachshund" src="bigboy.jpg"/>
+<div><div class="eyebrow">Warum es HAMM gibt</div>
+<h2>Alles begann mit einem Hund namens Big Boy.</h2>
+<p>Er kam in Steißlage zur Welt, doppelt so groß wie seine Geschwister, und atmete nicht. Sein Mensch holte ihn mit den eigenen Händen auf die Welt und beatmete ihn, bis er seinen ersten Atemzug tat. Von dieser Nacht an wich Big Boy nie von seiner Seite: Er saß hinter ihm auf dem Stuhl und schlief auf seinem Arm.</p>
+<p>Jahre später, so sagt es der Gründer, rettete Big Boy ihm das Leben. Diese Bindung, in der jeder den anderen rettet, will Human - Animal Matching Mission für alle schaffen, mit Absicht statt durch Zufall.</p>
+<ol class="bbtl"><li><b>1</b><span>Ohne Atem geboren</span></li><li><b>2</b><span>Mit den Händen beatmet</span></li><li><b>3</b><span>Wich nie von seiner Seite</span></li><li><b>4</b><span>Rettete ihm das Leben</span></li></ol>
+<blockquote>Die richtige Wahl rettet zwei Leben: das des Menschen und das des Tieres.</blockquote>
+</div>
+</div></section>
+<section class="band life" id="life"><div class="wrap"><div class="eyebrow">Der Gründer</div><h2>Ein Leben mit Tieren</h2><div class="life-pics"><img alt="The founder on a sofa surrounded by ten dachshunds" class="life-pic" src="couch.jpg"/><img alt="Eight dachshunds lined up together on a sofa" class="life-pic" src="family.jpg"/></div><div class="life-cats"><h3>Und die beiden roten Katzen</h3><p>Zwei Katzen, die das Haus regieren: Sonnenbaden auf dem Bett, Strecken auf den Fliesen und alles beaufsichtigen.</p><div class="lc-grid"><img alt="An orange cat of the family" loading="lazy" src="cat1.jpg"/><img alt="An orange cat of the family" loading="lazy" src="cat2.jpg"/><img alt="An orange cat of the family" loading="lazy" src="cat3.jpg"/><img alt="An orange cat of the family" loading="lazy" src="cat4.jpg"/><img alt="An orange cat of the family" loading="lazy" src="cat5.jpg"/><img alt="An orange cat of the family" loading="lazy" src="cat6.jpg"/></div></div><div class="life-grid"><div class="lf"><i>🐕</i><h3>Eine Dackelfamilie</h3><p>Big Boy war nie allein. Ein ganzes Dackelrudel teilte sich das Haus und das Sofa.</p></div><div class="lf"><i>🐹</i><h3>14 Meerschweinchen</h3><p>Ein Haus voller Meerschweinchen, der Beweis, dass kleine Tiere große Liebe schenken.</p></div><div class="lf"><i>🐿</i><h3>Verwaiste Eichhörnchenbabys</h3><p>Junge, die ihre Mutter verloren hatten, wurden von Hand gefüttert, aufgezogen und freigelassen.</p></div><div class="lf"><i>🦝</i><h3>Waschbären an der Tür</h3><p>Sie kamen jeden Abend wegen des Hundefutters, und wenn es vergessen wurde, schauten sie durch die Glastür, um danach zu fragen.</p></div></div></div></section>
+<section class="manifesto"><div class="wrap"><p id="manif">Jedes Tier hat eine Persönlichkeit. Jeder Mensch hat ein Bedürfnis. Wir bringen beide zusammen, damit beide gerettet werden.</p></div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Echte Arbeit, ehrliche Zahlen</div>
+<h2>Was wir bisher erreicht haben</h2>
+<div class="nums">
+<div><b>10</b><span>Tiere 2025 in ein Zuhause vermittelt: 8 Hunde und 2 Katzen</span></div>
+<div><b>100%</b><span>davon vor der Adoption kastriert</span></div>
+<div><b>48</b><span>Rassen und Arten nach Persönlichkeit beschrieben</span></div>
+<div><b>6</b><span>Sprachen: Englisch, Spanisch, Portugiesisch, Italienisch, Französisch und Deutsch</span></div>
+<div><b>$0</b><span>Kosten für jedes Tierheim, das beitritt und seine Tiere einträgt</span></div>
+</div>
+<p style="margin-top:22px">Wir sind klein und arbeiten ehrenamtlich. Jede Adoption, jeder Link und jedes Teilen zählt.</p>
+</div></section>
+<section class="band" id="book"><div class="wrap split" style="align-items:center">
+<a class="book3d" href="https://animatch.gumroad.com/l/the-right-match" style="justify-self:center"><span class="burst">$9.99</span><img alt="Umschlag des Buches The Right Match" src="book_en.jpg" style="aspect-ratio:auto;width:100%;max-width:340px;border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.28)"/></a>
+<div><div class="eyebrow">Das HAMM-Buch</div><h2>The Right Match</h2>
+<p class="lead">Erfahren Sie, welcher der acht Menschentypen Sie sind, lernen Sie 48 Tiere in Farbfotos mit klaren Bewertungen kennen und adoptieren Sie mit Zuversicht. (Buch auf Englisch, Spanisch, Portugiesisch und Italienisch erhältlich.)</p>
+<ul class="facts"><li>Das vollfarbige Buch (PDF)</li><li>Das E-Book (EPUB)</li><li>Das vollständige Hörbuch (MP3, etwa 68 Minuten)</li></ul>
+<a class="btn" href="https://animatch.gumroad.com/l/the-right-match">Buch holen: 9,99 $</a>
+<p style="font-size:15px;color:var(--muted)">Die Verkäufe unterstützen die Arbeit von Human - Animal Matching Mission, einer gemeinnützigen 501(c)(3)-Organisation.</p></div>
+</div></section>
+<section class="band" id="involved"><div class="wrap">
+<div class="eyebrow">Machen Sie heute mit</div>
+<h2>Fünf Wege, in den nächsten fünf Minuten etwas zu bewirken</h2>
+<div class="acts">
+<a class="act" href="#find"><span class="t">Adoptieren</span><h3>Wartende Tiere kennenlernen</h3><p>Sehen Sie Tierheimtiere, beschrieben nach Persönlichkeit, und finden Sie das passende.</p></a>
+<a class="act" href="#learn"><span class="t">Lernen</span><h3>Den kostenlosen Kurs machen</h3><p>Finden Sie Ihren Menschentyp und die passenden Tiere, bevor Sie adoptieren.</p></a>
+<a class="act" href="#network"><span class="t">Tierheime</span><h3>Tiere kostenlos eintragen</h3><p>Tierheime auf der ganzen Welt können kostenlos mitmachen.</p></a>
+<a class="act" href="https://animatch.gumroad.com/l/the-right-match"><span class="t">Lesen</span><h3>Buch und Hörbuch holen</h3><p>The Right Match, in vier Sprachen. Die Verkäufe unterstützen die Mission.</p></a>
+<a class="act" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD"><span class="t">Spenden</span><h3>Die Mission unterstützen</h3><p>Spenden sind im gesetzlichen Rahmen steuerlich absetzbar. Das Zuhause zuerst; Geld hält die Arbeit am Laufen.</p></a>
+</div>
+<h3 style="margin-top:40px">Teilen Sie es. Ein Teilen kann einem Tier ein Zuhause finden.</h3>
+<span id="shareMsg">Die richtige Wahl rettet zwei Leben: das des Menschen und das des Tieres. Ein kostenloser Kurs, um Menschen und Tiere nach Persönlichkeit zusammenzubringen:</span>
+<div class="sharebar">
+<a class="sh-wa" data-share="wa" href="#">WhatsApp</a>
+<a class="sh-fb" data-share="fb" href="#">Facebook</a>
+<a class="sh-x" data-share="x" href="#">X</a>
+<a class="sh-em" data-share="em" href="#">E-Mail</a>
+</div>
+</div></section>
+<section class="world" id="world"><div class="wrap"><div class="eyebrow">Das weltweite Netz der Tiere</div><h2>Eine Karte. Jedes Tierheim. Jedes Tier, das auf seinen Menschen wartet.</h2><p class="lead">Statt tausend getrennter Websites ein Ort, an dem Tierheime überall ihre Tiere nach Persönlichkeit zeigen und Menschen überall das passende finden.</p><div class="w-grid"><div aria-label="World map of partner rescues and animals" class="wmap" id="wmap" role="img"></div><div class="w-side"><div class="w-count"><b id="wAnimals">0</b><span>eingetragene Tiere</span></div><div class="w-count"><b id="wRescues">0</b><span>Partnertierheime</span></div><div class="w-count"><b id="wCountries">0</b><span>Länder</span></div><p class="w-first">Ihr Tierheim kann der erste Punkt in Ihrem Land sein.</p><a class="btn big gold" data-goadd="" href="#addanimal">Tragen Sie Ihre Tiere ein</a></div></div><div class="w-steps"><div class="ws"><b>1</b><h3>Senden</h3><p>Füllen Sie das Formular unten für jedes Tier aus und hängen Sie die Fotos an die E-Mail an.</p></div><div class="ws"><b>2</b><h3>Wir prüfen</h3><p>Human - Animal Matching Mission prüft jedes Tierheim vor der Aufnahme, damit das Netzwerk vertrauenswürdig bleibt.</p></div><div class="ws"><b>3</b><h3>Weltweit online</h3><p>Das Tier erscheint auf der Karte und im 60-Sekunden-Test, mit Name, Ort und Link Ihres Tierheims.</p></div></div><form autocomplete="on" class="addf" id="addanimal"><h3 class="af-h">Ein Tier zur Weltkarte hinzufügen</h3><div class="af-grid"><label>Name des Tierheims<input maxlength="100" name="rescue" required=""/></label><label>Website oder Social-Media-Seite des Tierheims<input maxlength="200" name="site" placeholder="https://"/></label><label>Land<input maxlength="60" name="country" required=""/></label><label>Stadt<input maxlength="60" name="city" required=""/></label><label>E-Mail der Kontaktperson<input maxlength="120" name="email" required="" type="email"/></label><label>Name des Tieres<input maxlength="60" name="animal" required=""/></label><label>Tierart<select name="species"><option>Hund</option><option>Katze</option><option>Pferd</option><option>Andere</option></select></label><label>Rasse oder Mischung<select id="afBreed" name="breed"></select></label><label>Alter<input maxlength="30" name="age" placeholder="z. B. 2 Jahre"/></label><label>Energie<select name="energy"><option>Ruhe</option><option selected="">Mittel</option><option>Hoch</option></select></label><label>Kinderlieb<select name="kids"><option>Ja</option><option>Nein</option><option>Unbekannt</option></select></label><label>Verträgt sich mit anderen Tieren<select name="pets"><option>Ja</option><option>Nein</option><option>Unbekannt</option></select></label><label class="wide">Persönlichkeit in Ihren eigenen Worten<textarea maxlength="900" name="about" placeholder="What is this animal like? Who would it be happiest with?"></textarea></label></div><button class="btn big" type="submit">An Human - Animal Matching Mission senden</button><p class="af-note" id="afNote">Ihr E-Mail-Programm öffnet sich mit allem ausgefüllt. Hängen Sie dort die Fotos des Tieres an und klicken Sie auf Senden.</p><span hidden="" id="afT"><b>Neues Tier für die Weltkarte</b><i>Bitte hängen Sie die Fotos an diese E-Mail an.</i></span></form></div></section>
+<section class="band promise" id="promise"><div class="wrap"><div class="eyebrow">Machen Sie mit</div><h2>Das Versprechen der richtigen Wahl</h2><p class="lead">Jede dauerhafte Bindung beginnt mit einem Versprechen. Haken Sie alle drei ab und geben Sie Ihres.</p><div class="pr-list"><label class="pr"><input type="checkbox"/><span class="pr-box">✓</span><span class="pr-t">Ich lerne zuerst meine eigene Persönlichkeit kennen.</span></label><label class="pr"><input type="checkbox"/><span class="pr-box">✓</span><span class="pr-t">Ich wähle nach Persönlichkeit, nicht nur nach Aussehen.</span></label><label class="pr"><input type="checkbox"/><span class="pr-box">✓</span><span class="pr-t">Ich gebe meinem Tier Zeit zum Eingewöhnen und ein Zuhause fürs Leben.</span></label></div><button class="btn big" disabled="" id="prBtn" type="button">Ich verspreche es</button><div hidden="" id="prDone"><p class="pr-thanks">Danke. Sie haben gerade zwei Leben sicherer gemacht.</p><p>Geben Sie es weiter: Ein Teilen kann verändern, wie ein Freund wählt.</p><div class="sharebar mini"><a class="sh-wa" data-pshare="wa" href="#">WhatsApp</a><a class="sh-fb" data-pshare="fb" href="#">Facebook</a><a class="sh-x" data-pshare="x" href="#">X</a></div></div><span hidden="" id="prMsg">Ich habe gerade das Versprechen der richtigen Wahl gegeben: Ich wähle meinen tierischen Gefährten nach Persönlichkeit, nicht nur nach Aussehen. Geben Sie Ihres:</span></div></section>
+<section class="netband" id="netband"><div class="wrap"><div aria-hidden="true" class="nb-globe">🌎</div><div><div class="eyebrow">Für Tierheime, Tierschutzvereine und Tier-Websites</div><h2>Ein weltweites Netzwerk. Ihre Tiere, Ihr Name.</h2><p>Human - Animal Matching Mission lädt Hunde-, Katzen- und Tierheime überall ein, ihre Tiere kostenlos nach Persönlichkeit vorzustellen. Jedes Partnertierheim erreicht Menschen, die den richtigen Gefährten suchen, und jede Vermittlung ist auf Dauer angelegt.</p><div class="nb-pts"><span>Kostenloser Eintrag</span><span>Persönlichkeit zuerst</span><span>Ihr Name, Ihr Link</span><span>Weltweite Reichweite</span></div><a class="btn big gold" href="#join">Dem Netzwerk beitreten</a><a class="btn light" href="#" id="nbTell">Sagen Sie es einem Tierheim, das Sie kennen</a><span hidden="" id="nbMsg">Ein kostenloses weltweites Netzwerk, in dem Tierheime ihre Tiere nach Persönlichkeit vorstellen, damit jede Vermittlung hält. Hier beitreten:</span></div></div></section>
+<section class="band give" id="give"><div class="wrap"><div class="eyebrow">Machen Sie es möglich</div><h2>Wohin Ihre Spende geht</h2><div class="give-grid"><div class="gv"><i>🎓</i><h3>Kostenlose Bildung</h3><p>Der Vermittlungskurs, offen für alle, in sechs Sprachen.</p></div><div class="gv"><i>🏠</i><h3>Das richtige Zuhause</h3><p>Jedes Tier dort unterbringen, wo es passt, damit es bleibt.</p></div><div class="gv"><i>🩺</i><h3>Gesunde Tiere</h3><p>Kastration vor jeder Adoption.</p></div><div class="gv"><i>🌎</i><h3>Ein kostenloses Tierschutz-Netzwerk</h3><p>Tierheime überall tragen ihre Tiere kostenlos ein.</p></div></div><div class="give-box"><p class="give-q">Betrag wählen</p><div class="amts"><button data-amt="10" type="button">$10</button><button class="on" data-amt="25" type="button">$25</button><button data-amt="50" type="button">$50</button><button data-amt="100" type="button">$100</button><button data-amt="" type="button">Andere</button></div><a class="btn big gold" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD&amp;amount=25" id="giveBtn">Jetzt spenden</a><p class="give-note">Human - Animal Matching Mission ist eine gemeinnützige 501(c)(3)-Organisation. Spenden sind im gesetzlichen Rahmen steuerlich absetzbar.</p></div></div></section>
+<section class="fullquote"><div class="wrap"><blockquote><p>Bedingungslose Liebe kann man nicht kaufen. Man kann sie nur finden, und sie wartet schon auf Sie.</p></blockquote><a class="btn" href="#find">Ihren Partner finden</a></div></section>
+<section class="band"><div class="wrap">
+<h2>Eine Mission, drei Organisationen</h2>
+<div class="cards">
+<div class="card"><span class="tag">Hauptorganisation</span><h3>Human - Animal Matching Mission</h3><p>Menschen und Tiere nach Persönlichkeit zusammenbringen, zum gegenseitigen Nutzen und zur gegenseitigen Rettung beider.</p><a href="#matching">Mehr erfahren</a></div>
+<div class="card"><span class="tag">Schwesterorganisation</span><h3>Unconditional Universal Love</h3><p>Fürsorge und Unterstützung für Menschen in größter Not, etwa Kinder in Waisenhäusern und Patienten in Krankenhäusern und Hospizen.</p><a href="#sisters">Mehr erfahren</a></div>
+<div class="card"><span class="tag">Schwesterorganisation</span><h3>Unconditional Love Foundation</h3><p>Bedingungslose Liebe für die, die sie am meisten brauchen.</p><a href="#sisters">Mehr erfahren</a></div>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Wem die Vermittlung dient</h2>
+<p>Wer am meisten vom richtigen Tier profitiert, ist oft am verletzlichsten: Waisen, ältere Menschen, Kranke und alle, die Not oder Einsamkeit erleben. Die Tiere gewinnen ein Zuhause, das zu ihnen passt und bleibt.</p>
+<div class="strip" style="margin-top:24px">
+<img alt="Ein langhaariger brauner Dackel ruht sich aus" src="img/rest.jpg"/>
+<img alt="Ein Dackel sitzt in einem sonnigen Garten" src="img/yard.jpg"/>
+<img alt="Zwei Dackel zusammen auf einem Stuhl" src="img/pair.jpg"/>
+<img alt="Mehrere Dackel schlafen zusammen auf einer Decke" src="img/pack.jpg"/>
+</div>
+</div></section>
+</div>
+<!-- WHY -->
+<div class="view" id="v-why">
+<header class="hero"><div class="wrap" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)"><div>
+<div class="eyebrow">Bevor Sie beginnen</div>
+<h1>Die Liebe, nach der Sie gesucht haben, wartet auf Sie.</h1>
+<p>Keine Bedingungen. Kein Preis. Keine Vergangenheit, die gegen Sie zählt. Sie will nur gefunden werden.</p>
+<a class="btn" href="#learn">Kurs beginnen</a><a class="btn light" href="#find">Die Tiere kennenlernen</a>
+</div><img alt="Ein Dackel, der den Kopf auf das Bein seines Menschen legt" class="heroimg" src="img/yard.jpg"/></div></header>
+<section class="band"><div class="wrap split" style="align-items:start">
+<div class="dropcap"><div class="eyebrow" data-num="01">Kapitel eins</div><h2>Warum Sie eines wollen</h2>
+<p>Sie kennen das Gefühl schon. Der Hund, der auf Sie zulief, als wären Sie der wichtigste Mensch der Welt. Die Katze, die von allen Schößen im Raum Ihren wählte. Für einen Moment genügten Sie, genau so, wie Sie sind.</p>
+<p>Das ist es, was Sie wollen. Kein Haustier. Jemanden, der sich jeden Tag freut, dass es Sie gibt, ohne dass man ihn darum bitten muss.</p></div>
+<div class="callout"><div class="eyebrow">Fragen Sie sich</div><p>Wann hat sich zuletzt jemand einfach gefreut, Sie zur Tür hereinkommen zu sehen?</p></div>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Bedingungslose Liebe kann man nicht kaufen. Man kann sie nur finden, und sie wartet schon auf Sie.</p></blockquote></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/pack.jpg);background-position:50% 50%"></div>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow" data-num="02">Kapitel zwei</div><h2>Warum Sie eines brauchen</h2>
+<p>Menschen sind für Verbindung gemacht. Fehlt sie, wird das Leben langsam grau, so langsam, dass man es nicht mehr bemerkt. Ein Tier bringt zurück, was still verloren ging:</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>Ein Grund aufzustehen</h3><p>Jemand wartet auf sein Frühstück. Jemand braucht einen Spaziergang. Der Tag hat einen Sinn, bevor Sie selbst einen gefunden haben.</p></div>
+<div><h3>Ein Grund hinauszugehen</h3><p>Der Spaziergang, den Sie ausgelassen hätten, findet trotzdem statt, und mit ihm die Sonne, die Luft und der Nachbar, der stehen bleibt und grüßt.</p></div>
+<div><h3>Berührung</h3><p>Ein warmer Kopf auf Ihrem Knie, ein Schnurren an Ihrer Brust. Viele Menschen erleben tagelang keine liebevolle Berührung. Ein Tier schenkt sie bereitwillig.</p></div>
+<div><h3>Jemand, für den man sorgt</h3><p>Gebraucht zu werden ist eine Medizin für sich. Für ein anderes Leben zu sorgen erinnert Sie daran, dass auch Ihr Leben zählt.</p></div>
+<div><h3>Ruhe</h3><p>Ein Tier zu streicheln beruhigt. Die Sorgen des Tages werden kleiner, während es leise neben Ihnen atmet.</p></div>
+<div><h3>Routine</h3><p>Mahlzeiten, Spaziergänge und Ruhe jeden Tag zur selben Zeit geben Wochen Struktur, die sonst verschwimmen würden.</p></div>
+</div></div></section>
+<section class="band"><div class="wrap split" style="align-items:start">
+<div class="dropcap"><div class="eyebrow" data-num="03">Kapitel drei</div><h2>Warum Sie eines brauchen, ohne es zu merken</h2>
+<p>Die meisten Menschen sagen nie: „Ich bin einsam.“ Sie sagen, sie seien beschäftigt, müde oder es gehe ihnen gut. Sie füllen die Stille mit dem Fernseher und den Abend mit dem Handy. Sie reden weniger als früher und lachen weniger.</p>
+<p>Wer am dringendsten ein Tier braucht, merkt es oft zuletzt: die Witwe im stillen Haus, das Kind, das gelernt hat, nicht viel zu verlangen, der Mann, der den ganzen Tag arbeitet und zu niemandem nach Hause kommt, der Patient, der im Krankenhausbett die Stunden zählt.</p>
+<p>Wenn Sie sich oder jemanden, den Sie lieben, darin wiedererkennen, wurde diese Mission für Sie gemacht.</p></div>
+<div class="callout"><div class="eyebrow">Leise Zeichen</div><ul><li>Das Haus wirkt abends zu still</li><li>Tage vergehen ohne ein echtes Gespräch</li><li>Sie haben aufgehört, Dinge zu tun, die Ihnen früher Freude machten</li><li>Niemand würde merken, wenn Sie eine Mahlzeit auslassen</li><li>Sie kümmern sich um alle, aber niemand kümmert sich um Sie</li></ul></div>
+</div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/yard.jpg);background-position:50% 40%"></div>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow" data-num="04">Kapitel vier</div><h2>Wie sie Ihnen helfen werden</h2>
+<ol class="steps">
+<li><div><h3>Sie bringen Sie in Bewegung</h3><p>Spaziergänge, Spiel und Pflege halten Körper und Geist aktiv.</p></div></li>
+<li><div><h3>Sie bringen Sie ins Gespräch</h3><p>Ein Tier ist der einfachste Gesprächsanlass der Welt, mit Nachbarn, Kindern und Fremden gleichermaßen.</p></div></li>
+<li><div><h3>Sie bringen Sie zum Lachen</h3><p>Jedes Tier ist ein kleiner Komiker. Das Lachen kehrt in ein Zuhause zurück, das es vergessen hatte.</p></div></li>
+<li><div><h3>Sie bleiben</h3><p>Durch schlechte Nachrichten, schwere Nächte und lange Genesungen hindurch gehen sie nicht weg und urteilen nicht.</p></div></li>
+</ol></div></section>
+<section class="band dark"><div class="wrap" style="text-align:center">
+<div class="eyebrow" data-num="05" style="color:#ffd9a8">Kapitel fünf</div><h2 style="display:inline-block">Bedingungslose Liebe</h2>
+<p style="margin:0 auto 14px;font-size:21px">Einem Tier ist egal, was Sie besitzen, wie Sie aussehen oder was Sie gestern falsch gemacht haben. Es liebt den Menschen vor sich, heute, ganz und gar.</p>
+<p style="margin:0 auto 14px;font-size:21px">Diese Liebe kann man nicht kaufen. Sie ist umsonst. Sie wartet in Tierheimen auf der ganzen Welt, in einem Hund, der seit Monaten wartet, in einer Katze, die immer wieder übersehen wurde.</p>
+<p style="margin:0 auto 26px;font-size:24px;font-family:Fredoka,sans-serif;color:#ffd9a8">Sie retten sie. Sie retten Sie.</p>
+<a class="btn" href="#learn">Finden Sie das Tier, das zu Ihnen passt</a>
+</div></section>
+</div>
+<!-- LEARN -->
+<div class="view" id="v-learn">
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
+<div class="eyebrow">Die HAMM-Schule</div>
+<h1>Das Tier kennen. Sich selbst kennen. Dann wählen.</h1>
+<p>Ein vollständiger Kurs zur Wahl eines Gefährten: die wichtigsten Hunde-, Katzen- und Pferderassen und ihre Persönlichkeit, die wichtigsten menschlichen Persönlichkeiten und welche zueinander passen. Bildung zuerst, denn eine informierte Wahl ist die Verbindung, die hält.</p>
+<div class="chips hero-chips"><span>Teil eins: Die Tiere</span><span>Teil zwei: Die Menschen</span><span>Teil drei: Die Paare</span></div>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Inhalt</div><h2>Was dieser Kurs behandelt</h2>
+<ol class="toc">
+<li><a href="#why">Bevor Sie beginnen · Warum Sie eines brauchen</a></li>
+<li><a data-go="p1" href="#learn">Teil eins · Die Tiere und ihre Persönlichkeit</a></li>
+<li><a data-go="p2" href="#learn">Teil zwei · Die Menschen und ihre Persönlichkeit</a></li>
+<li><a data-go="p2b" href="#learn">Wie man die Persönlichkeit eines Tieres liest</a></li>
+<li><a data-go="p3" href="#learn">Teil drei · Die Paare</a></li>
+<li><a data-go="p4" href="#learn">Teil vier · Bevor Sie es nach Hause holen</a></li>
+<li><a data-go="p5" href="#learn">Teil fünf · Gegenseitige Rettung für die, die es am meisten brauchen</a></li>
+<li><a href="#sources">Quellen und Bildnachweise</a></li>
+</ol></div></section>
+<section class="band alt" id="p1"><div class="wrap">
+<div class="eyebrow" data-num="01">Teil eins</div><h2>Die Tiere und ihre Persönlichkeit</h2>
+<p>Die Rasse zeigt Neigungen, keine Gewissheiten. Jedes Tier ist ein Individuum, und Mischlinge vereinen oft die Eigenschaften ihrer Eltern. Nutzen Sie diese Profile als Ausgangspunkt und lernen Sie dann das Tier selbst kennen.</p>
+<div class="tabs" id="sp-tabs" role="tablist"></div>
+<div class="grid" id="breeds" style="margin-top:22px"></div>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Das Tier kennen. Sich selbst kennen. Dann wählen.</p></blockquote></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/d1.jpg);background-position:50% 30%"></div>
+<section class="band" id="p2"><div class="wrap">
+<div class="eyebrow" data-num="02">Teil zwei</div><h2>Die Menschen und ihre Persönlichkeit</h2>
+<p>Finden Sie sich unten wieder. Die meisten Menschen sind eine Mischung aus zwei Typen; beginnen Sie mit dem, der Ihren Alltag beschreibt, nicht Ihren besten Tag.</p>
+<div class="quizbox">
+<div class="eyebrow">Ein-Minuten-Test</div><h3>Welcher Typ Mensch sind Sie?</h3>
+<form class="form" id="ptype">
+<label>Ein normaler Tag ist für Sie...<select name="q1"><option value="0">Ruhig, zu Hause</option><option value="1">Draußen und in Bewegung</option><option value="2">Lange Arbeitstage</option><option value="3">Viel los mit der Familie</option></select></label>
+<label>Ihr Zuhause ist...<select name="q2"><option value="0">Ein Haus mit Garten</option><option value="1">Eine Wohnung oder ein kleines Zuhause</option><option value="2">Ein Bauernhof oder Land</option></select></label>
+<label>Ihre Altersgruppe<select name="q3"><option value="0">Unter 60</option><option value="1">60 oder älter</option></select></label>
+<label>Kinder im Haushalt<select name="q4"><option value="0">Nein</option><option value="1">Ja</option></select></label>
+<label>Sie möchten ein Tier vor allem für...<select name="q5"><option value="0">Gesellschaft und Trost</option><option value="1">Abenteuer und Bewegung</option><option value="2">Training und Erziehung</option><option value="3">Heilung in einer schweren Zeit</option></select></label>
+<label>Stunden, die das Tier täglich allein wäre<select name="q6"><option value="0">0 bis 4</option><option value="1">5 bis 8</option><option value="2">Mehr als 8</option></select></label>
+<div class="wide"><button type="submit">Meinen Typ zeigen</button></div>
+</form>
+<div aria-live="polite" id="ptres"></div>
+</div>
+<div class="grid" id="people" style="margin-top:22px"></div>
+</div></section>
+<section class="band alt" id="p2b"><div class="wrap">
+<div class="eyebrow">Das Tier lesen</div><h2>Wie man die Persönlichkeit eines Tieres liest</h2>
+<p>Ein Profil ist ein Versprechen; das Kennenlernen ist der Beweis. Verbringen Sie vor der Entscheidung Zeit mit dem Tier und achten Sie auf diese Zeichen.</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>Körpersprache</h3><p>Ein lockerer, wackelnder Körper und sanfte Augen bedeuten Entspannung. Ein steifer Körper, eingezogener Schwanz, angelegte Ohren oder ein starrer Blick bedeuten Sorge oder Warnung. Katzen zeigen Vertrauen durch langsames Blinzeln und einen hoch getragenen Schwanz.</p></div>
+<div><h3>Energie</h3><p>Beobachten Sie das Tier, wenn die erste Aufregung vorbei ist. Die Ruhe, in die es findet, ist seine alltägliche Energie, mit der Sie leben werden.</p></div>
+<div><h3>Menschen</h3><p>Kommt es zu Ihnen, wartet es auf Sie oder hält es Abstand? Berühren Sie sanft Pfoten, Ohren und Rücken. Leichte Akzeptanz ist ein gutes Zeichen für Familien und Besuchsdienste.</p></div>
+<div><h3>Andere Tiere</h3><p>Fragen Sie das Tierheim, wie es mit Hunden, Katzen und Kleintieren zurechtkommt, und arrangieren Sie ein langsames, beaufsichtigtes Treffen mit jedem Tier, das Sie bereits haben.</p></div>
+<div><h3>Seine Geschichte</h3><p>Fragen Sie, warum es abgegeben wurde, wie lange es schon betreut wird und was die Pflegefamilie über seine Gewohnheiten zu Hause sagt. Pflegefamilien kennen das Tier am besten.</p></div>
+<div><h3>Geben Sie ihm Zeit</h3><p>Eine gängige Faustregel für gerettete Tiere: etwa drei Tage zum Ankommen, drei Wochen, um die Routine zu lernen, und drei Monate, um sich zu Hause zu fühlen. Planen Sie das ein.</p></div>
+</div></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/c4.jpg);background-position:50% 35%"></div>
+<section class="band" id="p3"><div class="wrap">
+<div class="eyebrow" data-num="03">Teil drei</div><h2>Die Paare</h2>
+<p>Jeder Menschentyp mit den Tieren, die meist zu ihm passen, und denen, bei denen man zweimal überlegen sollte.</p>
+<div class="cards" id="matches" style="margin-top:22px"></div>
+<p style="margin-top:28px"><a class="btn" href="#find">Jetzt Ihren Partner finden</a></p>
+</div></section>
+<section class="band alt" id="p4"><div class="wrap">
+<div class="eyebrow" data-num="04">Teil vier</div><h2>Bevor Sie es nach Hause holen</h2>
+<p>Liebe ist der Anfang; Vorbereitung hält die Verbindung zusammen. Gehen Sie diese Liste durch, bevor das Tier ankommt.</p>
+<div class="benefits" style="margin-top:22px">
+<div><h3>Das ehrliche Budget</h3><p>Futter, ein jährlicher Tierarztbesuch, Impfungen, Parasitenschutz, Fellpflege und eine Rücklage für Notfälle. Große und Riesenrassen kosten mehr an Futter und Pflege. Fragen Sie einen Tierarzt vor Ort nach den echten Preisen.</p></div>
+<div><h3>Der Wohnungs-Check</h3><p>Sichere Zäune und Tore, Kabel und Chemikalien außer Reichweite, giftige Pflanzen entfernt, eine ruhige Ecke nur für das Tier. Für Katzen: erhöhte Plätze, Kratzbäume, ein Katzenklo weit weg vom Futter.</p></div>
+<div><h3>Die Einkaufsliste</h3><p>Halsband oder Geschirr mit Namensschild, Leine, Näpfe, Bett, gegebenenfalls Box, Spielzeug, Pflegeutensilien und in den ersten Wochen dasselbe Futter, das das Tierheim gegeben hat.</p></div>
+<div><h3>Wer macht was</h3><p>Legen Sie fest, wer füttert, Gassi geht, putzt und zum Tierarzt fährt. Einigen Sie sich vor dem ersten Tag auf Hausregeln, damit das Tier eine Stimme hört.</p></div>
+<div><h3>Die erste Woche</h3><p>Halten Sie es ruhig. Kurze Besuche neuer Menschen, eine feste Routine für Mahlzeiten, Spaziergänge und Schlaf und Geduld bei Missgeschicken und Schüchternheit.</p></div>
+<div><h3>Fürs ganze Leben planen</h3><p>Hunde und Katzen leben oft 10 bis 20 Jahre, Pferde 25 bis 30. Entscheiden Sie jetzt, wer sich um das Tier kümmern würde, wenn sich Ihr Leben ändert.</p></div>
+</div></div></section>
+<div aria-hidden="true" class="photoband" style="background-image:url(img/b/h4.jpg);background-position:50% 45%"></div>
+<section class="band" id="p5"><div class="wrap split" style="align-items:start">
+<div><div class="eyebrow" data-num="05">Teil fünf</div><h2>Gegenseitige Rettung für die, die es am meisten brauchen</h2>
+<p>Das Herz dieser Mission: Wer am meisten vom richtigen Tier profitiert, ist oft am verletzlichsten, und viele der am häufigsten übersehenen Tiere, etwa ruhige ältere Tiere, passen sehr gut zu ihnen.</p>
+<ul class="facts">
+<li><b>Waisen und Kinder in Obhut:</b> ein sanftes, geduldiges Tier lehrt Vertrauen, Verantwortung und beständige Zuneigung.</li>
+<li><b>Ältere Menschen:</b> ein ruhiger Gefährte gibt Routine, Gründe für Bewegung und Gesellschaft in den langen Stunden.</li>
+<li><b>Kranke und Genesende:</b> ein ruhiges, treues Tier schenkt Trost und Sinn an schweren Tagen.</li>
+<li><b>Ältere und übersehene Tiere:</b> oft ruhig, bereits erzogen und die dankbarsten von allen.</li>
+</ul>
+<p style="margin-top:18px">Wenn ein Mensch sich nicht ganz um ein Tier kümmern kann, bringen beaufsichtigte Besuche ruhiger, ausgebildeter Tiere dennoch viel von demselben Trost.</p></div>
+<img alt="Ein Dackel, der den Kopf auf das Bein seines Menschen legt" src="img/yard.jpg" style="aspect-ratio:4/3"/>
+</div></section>
+</div>
+<!-- FIND -->
+<style>
+.quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:18px 0 26px}
+label{display:block;font-weight:600}
+select,input,textarea{width:100%;font:16px inherit;font-family:inherit;padding:12px;border-radius:12px;border:2px solid var(--muted);background:var(--bg);color:var(--ink);margin-top:6px}
+textarea{min-height:90px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:20px}
+.pet{background:var(--bg);border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.pet img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--pink)}
+.pet .b{padding:18px}
+.pet .fit{display:inline-block;background:var(--green);color:#04140d;font-weight:800;border-radius:999px;padding:3px 12px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chips span{background:var(--soft);border-radius:999px;padding:3px 10px;font-size:14px}
+.empty{padding:28px;border:2px dashed var(--muted);border-radius:18px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.form .wide{grid-column:1/-1}
+button{font:inherit;font-weight:600;padding:14px 24px;border-radius:999px;border:0;background:var(--green);color:#04140d;cursor:pointer;min-height:44px}
+#status{margin-top:12px;font-weight:600}
+</style>
+<div class="view" id="v-find">
+<section class="band"><div class="wrap">
+<span class="tag">Ihren Partner finden</span>
+<h2>Tiere, die auf den richtigen Menschen warten</h2>
+<p>Jedes Tier wird vom Tierheim vorgestellt, das es betreut, mit seiner Persönlichkeit in einfachen Worten. Erzählen Sie uns ein wenig von sich, und die passendsten Tiere erscheinen zuerst.</p>
+<div class="quiz">
+<label>Ihre Energie<select id="q-energy"><option value="">Egal</option><option value="1">Ruhige, stille Tage</option><option value="2">Ein paar Spaziergänge und Spiel</option><option value="3">Sehr aktiv</option></select></label>
+<label>Ihr Zuhause<select id="q-home"><option value="">Egal</option><option value="apt">Wohnung</option><option value="house">Haus mit Garten</option></select></label>
+<label>Kinder im Haushalt<select id="q-kids"><option value="">Egal</option><option value="yes">Ja</option></select></label>
+<label>Andere Haustiere<select id="q-pets"><option value="">Egal</option><option value="yes">Ja</option></select></label>
+<label>Gesucht<select id="q-species"><option value="">Jedes Tier</option><option value="Dog">Hund</option><option value="Cat">Katze</option><option value="Other">Andere</option></select></label>
+</div>
+<div class="grid" id="list"></div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Für Tierheime: ein Tier eintragen</h2>
+<p>Tierheime, die mit Human - Animal Matching Mission zusammenarbeiten, können hier jedes Tier mit seiner Persönlichkeit eintragen, damit jeder das richtige findet.</p>
+<form class="form" id="addform">
+<label>Name des Tieres<input maxlength="60" name="name" required=""/></label>
+<label>Tierart<select name="species"><option value="Dog">Hund</option><option value="Cat">Katze</option><option value="Other">Andere</option></select></label>
+<label>Rasse oder Mischung<input maxlength="60" name="breed"/></label>
+<label>Alter<input maxlength="30" name="age" placeholder="z. B. 2 Jahre"/></label>
+<label>Energie<select name="energy"><option value="1">Ruhe</option><option selected="" value="2">Mittel</option><option value="3">Hoch</option></select></label>
+<label>Bestes Zuhause<select name="home"><option value="any">Egal</option><option value="house">Haus mit Garten</option><option value="apt">Wohnung ist in Ordnung</option></select></label>
+<label>Kinderlieb<select name="kids"><option value="yes">Ja</option><option value="no">Nein</option><option value="unknown">Unbekannt</option></select></label>
+<label>Verträgt sich mit anderen Tieren<select name="pets"><option value="yes">Ja</option><option value="no">Nein</option><option value="unknown">Unbekannt</option></select></label>
+<label class="wide">Persönlichkeit, in Ihren eigenen Worten<textarea maxlength="600" name="personality" required=""></textarea></label>
+<label>Name des Tierheims<input maxlength="80" name="rescue" required=""/></label>
+<label>Stadt des Tierheims<input maxlength="60" name="city"/></label>
+<label>Website des Tierheims (https://...)<input maxlength="200" name="link"/></label>
+<label>Link zum Foto (https://...)<input maxlength="300" name="photo"/></label>
+<div class="wide"><button type="submit">Dieses Tier hinzufügen</button><div id="status"></div></div>
+</form>
+</div></section>
+</div>
+<!-- NETWORK -->
+<div class="view" id="v-network">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Das weltweite Tierschutz-Netzwerk</div>
+<h1>Ein Ort, an dem die Tiere jedes Tierheims gesehen, verstanden und vermittelt werden können.</h1>
+<p>Human - Animal Matching Mission lädt Hunde-, Katzen- und Tierheime überall ein, ihre Tiere kostenlos nach Persönlichkeit vorzustellen. Jedes Partnertierheim erreicht Menschen, die den richtigen Gefährten suchen, und jede Vermittlung ist auf Dauer angelegt.</p>
+<a class="btn" href="#join">Dem Netzwerk beitreten</a><a class="btn light" href="#find">Die Tiere ansehen</a>
+</div><img alt="Eine Gruppe von Hunden" class="heroimg" src="img/pack.jpg"/></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Warum Tierheime mitmachen</div><h2>Für Tierheime gemacht, kostenlos</h2>
+<div class="benefits">
+<div><h3>Kostenloser Eintrag</h3><p>Keine Gebühren, keine Verträge. Ein Dienst einer gemeinnützigen 501(c)(3)-Organisation für Tierheime jeder Größe.</p></div>
+<div><h3>Persönlichkeit zuerst</h3><p>Jedes Tier wird nach Charakter und Bedürfnissen vorgestellt, nicht nur nach Rasse und Alter, damit Menschen mit Verständnis wählen.</p></div>
+<div><h3>Verbindungen, die halten</h3><p>Das Ziel sind besser informierte Adoptanten, damit Vermittlungen halten und weniger Tiere zurückkommen.</p></div>
+<div><h3>Ihr Name, Ihr Link</h3><p>Jedes Tier trägt den Namen Ihres Tierheims und einen direkten Link zu Ihnen. Die Adoptionen bleiben bei Ihnen.</p></div>
+<div><h3>Weltweite Reichweite</h3><p>Ein gemeinsames Verzeichnis, offen für Tierheime in jedem Land.</p></div>
+<div><h3>Bildung inklusive</h3><p>Ratgeber zur Wahl eines Gefährten bereiten Menschen vor, bevor sie Sie überhaupt kontaktieren.</p></div>
+</div></div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">So funktioniert es</div><h2>Drei Schritte zum Beitritt</h2>
+<ol class="steps">
+<li><div><h3>Bewerben</h3><p>Senden Sie die Angaben Ihres Tierheims mit dem Formular unten.</p></div></li>
+<li><div><h3>Prüfung</h3><p>Human - Animal Matching Mission prüft jedes Tierheim vor der Aufnahme, damit das Netzwerk vertrauenswürdig bleibt.</p></div></li>
+<li><div><h3>Tragen Sie Ihre Tiere ein</h3><p>Fügen Sie jedes Tier mit Foto und Persönlichkeit hinzu. Menschen finden es unter „Ihren Partner finden“.</p></div></li>
+</ol></div></section>
+<section class="band" id="join"><div class="wrap">
+<div class="eyebrow">Partnerantrag</div><h2>Dem weltweiten Tierschutz-Netzwerk beitreten</h2>
+<form class="form" id="joinform">
+<label>Name des Tierheims<input maxlength="100" name="rescue" required=""/></label>
+<label>Land<input maxlength="60" name="country" required=""/></label>
+<label>Stadt<input maxlength="60" name="city"/></label>
+<label>Tiere, die Sie betreuen<select name="kinds"><option>Hunde</option><option>Katzen</option><option>Hunde und Katzen</option><option>Andere Tiere</option></select></label>
+<label>Name der Kontaktperson<input maxlength="80" name="contact" required=""/></label>
+<label>E-Mail der Kontaktperson<input maxlength="120" name="email" required="" type="email"/></label>
+<label>Website oder Social-Media-Seite (https://...)<input maxlength="200" name="link"/></label>
+<label>Register- oder Vereinsnummer, falls vorhanden<input maxlength="60" name="reg"/></label>
+<label class="wide">Über Ihr Tierheim<textarea maxlength="800" name="about"></textarea></label>
+<div class="wide"><button type="submit">Antrag senden</button><div id="jstatus" style="margin-top:12px;font-weight:600"></div></div>
+</form></div></section>
+</div>
+<!-- MATCHING -->
+<div class="view" id="v-matching">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">So funktioniert die Vermittlung</div>
+<h1>Zwei Persönlichkeiten. Eine Bindung, die hält.</h1>
+<p>Ein kurzer Leitfaden, wie Mensch und Tier nach Temperament zusammengebracht werden, damit das Zuhause vom ersten Tag an stimmt.</p>
+<a class="btn" href="#learn">Den Kurs machen</a><a class="btn light" href="#find">Die Tiere kennenlernen</a>
+</div></div></header>
+<section class="band"><div class="wrap split">
+<div>
+<span class="tag">So funktioniert die Vermittlung</span>
+<h2>Erst die Persönlichkeit, dann die Vermittlung</h2>
+<p>Viele Adoptionen scheitern, weil Mensch und Tier schlecht zusammenpassten, nicht weil einer von beiden schlecht war. Ein ruhiger Mensch und ein energiegeladener Hund können beide wunderbar sein und trotzdem nicht zueinander passen. Human - Animal Matching Mission ist vor allem ein Bildungsprojekt: Es lehrt Menschen, das Temperament eines Tieres und ihr eigenes zu betrachten, bevor ein Tier einzieht.</p>
+</div>
+<img alt="Ein langhaariger brauner Dackel legt den Kopf ab" src="img/rest.jpg"/>
+</div></section>
+<section class="band alt"><div class="wrap">
+<h2>Die vier Schritte</h2>
+<ol class="steps">
+<li><div><h3>Den Menschen kennen</h3><p>Persönlichkeit, Alltag, Zuhause, Bedürfnisse und Hoffnungen.</p></div></li>
+<li><div><h3>Das Tier kennen</h3><p>Temperament, Energie, Geschichte und Bedürfnisse.</p></div></li>
+<li><div><h3>Die Verbindung schaffen</h3><p>Die beiden zusammenbringen, deren Persönlichkeiten passen, zum Wohl beider.</p></div></li>
+<li><div><h3>Sie begleiten</h3><p>Beratung und Begleitung, damit die Bindung hält und verantwortungsvolles Zusammenleben gelernt wird.</p></div></li>
+</ol>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Ein ruhiger Mensch und ein energiegeladener Hund können beide wunderbar sein und trotzdem nicht zueinander passen.</p></blockquote></div></section>
+<section class="band"><div class="wrap split">
+<img alt="Ein Dackel, der den Kopf auf das Bein seines Menschen legt" src="img/yard.jpg" style="aspect-ratio:4/3"/>
+<div><h2>Gegenseitige Rettung</h2><p>Die Rettung geht in beide Richtungen. Der Mensch gewinnt Gesellschaft, Trost, Heilung und einen Sinn. Das Tier gewinnt einen Menschen, der es versteht, und ein Zuhause, das es nicht zurückgibt.</p></div>
+</div></section>
+</div>
+<!-- SISTERS -->
+<div class="view" id="v-sisters">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Die Familie der Organisationen</div>
+<h1>Drei Organisationen. Ein Ziel.</h1>
+<p>Human - Animal Matching Mission und ihre beiden Schwesterorganisationen haben ein Ziel: Liebe und Gesellschaft zu denen zu bringen, die sie am meisten brauchen.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<span class="tag">Schwesterorganisation</span>
+<h2>Unconditional Universal Love</h2>
+<div class="split" style="align-items:start">
+<p>Unconditional Universal Love ist eine spendenbasierte gemeinnützige Organisation, die Menschen in größter Not Fürsorge und Unterstützung bringt, etwa Kindern in Waisenhäusern und Patienten in Krankenhäusern und Hospizen.</p>
+<ul class="facts"><li><b>Art:</b> Gemeinnützige Körperschaft in Texas</li><li><b>Bundesstatus:</b> Gemeinnützige Organisation 501(c)(3)</li><li><b>EIN:</b> 39-4040864</li><li><b>Spenden:</b> steuerlich absetzbar im gesetzlichen Rahmen</li></ul>
+</div>
+</div></section>
+<section class="band alt"><div class="wrap">
+<span class="tag">Schwesterorganisation</span>
+<h2>Unconditional Love Foundation</h2>
+<div class="split" style="align-items:start">
+<p>Unconditional Love Foundation schenkt bedingungslose Liebe denen, die sie am meisten brauchen.</p>
+<ul class="facts"><li><b>Art:</b> Gemeinnützige Körperschaft in Texas</li><li><b>Bundesstatus:</b> Antrag in Vorbereitung</li></ul>
+</div>
+</div></section>
+</div>
+<!-- HELP -->
+<div class="view" id="v-help">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">So helfen Sie</div>
+<h1>Das größte Geschenk ist ein Zuhause.</h1>
+<p>Zuerst adoptieren. Dann verlinken und teilen. Zuletzt spenden. Jede Art zu helfen bringt ein Tier dem richtigen Menschen näher.</p>
+<a class="btn" href="#find">Die Tiere ansehen</a><a class="btn light" href="#network">Verlinken Sie Ihre Website</a>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">So helfen Sie</div><h2>Fünf Wege zu helfen, nach Wirkung geordnet</h2>
+<p>Die größte Hilfe ist nicht Geld. Es ist ein Leben, das ein Zuhause findet, und eine Botschaft, die weitergetragen wird. So können Sie helfen, beginnend mit dem Wichtigsten.</p>
+<ol class="steps" style="margin-top:26px">
+<li><div><h3>Adoptieren</h3><p>Die beste Hilfe von allen. Lernen Sie Ihren Typ kennen, treffen Sie ein passendes Tier und geben Sie ihm ein Zuhause fürs Leben. Eine richtige Verbindung rettet zwei Leben.</p><a class="btn" href="#learn">Mit dem Kurs beginnen</a> <a class="btn" href="#find">Die Tiere ansehen</a></div></li>
+<li><div><h3>Verlinken Sie Ihre Website mit unserer</h3><p>Tierheime, Tierärzte, Zoohandlungen, Trainer, Schulen, Kirchen und Gemeinschaftsseiten: Setzen Sie einen Link zu Human - Animal Matching Mission auf Ihre Website und tragen Sie Ihre Tiere hier ein. Jeder Link bringt die Idee zu mehr Menschen, und jeder, der gut wählen lernt, ist eine Verbindung, die hält.</p><a class="btn" href="#network">Dem Tierschutz-Netzwerk beitreten</a></div></li>
+<li><div><h3>Die Botschaft teilen</h3><p>Schicken Sie diese Seite an einen Menschen, der allein lebt, eine Familie, die über ein Haustier nachdenkt, oder ein Tierheim, das gesehen werden muss. Sprechen Sie über Vermittlung nach Persönlichkeit. Bildung verbreitet sich von Mensch zu Mensch.</p></div></li>
+<li><div><h3>Ehrenamt oder Sachspenden</h3><p>Helfen Sie bei Vermittlung, Nachbesuchen und Bildung. Tierbedarf, Decken und anderes Notwendige gehen an die betreuten Menschen und Tiere.</p><a class="btn" href="#contact">Hilfe anbieten</a></div></li>
+<li><div><h3>Geld spenden</h3><p>Geld gehört zur Mission, aber an letzter Stelle. Spenden an Human - Animal Matching Mission, eine gemeinnützige 501(c)(3)-Organisation (EIN 33-2104876), sind im gesetzlichen Rahmen steuerlich absetzbar. Sie können sicher über PayPal spenden.</p><a class="btn" href="https://www.paypal.com/donate?business=HumanAnimalMatchingMission%40yahoo.com&amp;no_recurring=0&amp;item_name=Human+-+Animal+Matching+Mission&amp;currency_code=USD" rel="noopener" target="_blank">Über PayPal spenden</a></div></li>
+</ol>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Für Websites</div><h2>Fügen Sie diesen Link Ihrer Website hinzu</h2>
+<p>Kopieren Sie den Text unten auf die Link- oder Partnerseite Ihrer Website.</p>
+<pre class="snippet">Human - Animal Matching Mission: nach Persönlichkeit wählen, zwei Leben retten.
+https://www.hammission.org</pre>
+</div></section>
+</div>
+<!-- ABOUT -->
+<div class="view" id="v-about">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Über die Mission</div>
+<h1>Eine Bildungsmission für Menschen und Tiere.</h1>
+<p>Eine gemeinnützige Körperschaft in Texas und 501(c)(3)-Organisation, die Menschen lehrt, einen Gefährten nach Persönlichkeit zu wählen, ihrer eigenen und der des Tieres.</p>
+</div></div></header>
+<section class="band"><div class="wrap split" style="align-items:start">
+<div><h2>Über uns</h2><p>Human - Animal Matching Mission ist eine gemeinnützige Körperschaft in Texas, gegründet im November 2024 und vom IRS als gemeinnützige 501(c)(3)-Organisation anerkannt. Ihre beiden Schwesterorganisationen wurden im August 2025 in Texas gegründet. Alle drei verfolgen ein Ziel: Liebe und Gesellschaft zu denen zu bringen, die sie am meisten brauchen.</p></div>
+<ul class="facts"><li><b>Human - Animal Matching Mission:</b> EIN 33-2104876, gemeinnützige 501(c)(3)-Organisation, steuerbefreit seit 25. November 2024</li><li><b>Unconditional Universal Love:</b> EIN 39-4040864, gemeinnützige 501(c)(3)-Organisation, steuerbefreit seit 28. August 2025</li><li><b>Unconditional Love Foundation:</b> Gemeinnützige Körperschaft in Texas, Bundesantrag in Vorbereitung</li></ul>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="eyebrow">Woran wir glauben</div><h2>Drei Grundsätze</h2>
+<div class="cards">
+<div class="card"><span class="tag">Erstens</span><h3>Bildung zuerst</h3><p>Eine informierte Wahl ist die Verbindung, die hält. Alles hier beginnt damit, das Tier und sich selbst kennenzulernen.</p></div>
+<div class="card"><span class="tag">Zweitens</span><h3>Ein Zuhause vor Geld</h3><p>Die beste Hilfe ist eine Adoption. Links und geteilte Botschaften kommen danach. Geld kommt an letzter Stelle.</p></div>
+<div class="card"><span class="tag">Drittens</span><h3>Kostenlos für jedes Tierheim</h3><p>Tierheime auf der ganzen Welt können ihre Tiere kostenlos eintragen, damit jedes Tier gesehen wird.</p></div>
+</div>
+</div></section>
+<section class="band quoteband"><div class="wrap"><blockquote class="pull"><p>Die richtige Wahl rettet zwei Leben: das des Menschen und das des Tieres.</p></blockquote></div></section>
+</div>
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+<header class="hero"><div class="wrap"><div>
+<div class="eyebrow">Kontakt</div>
+<h1>Wir freuen uns, von Ihnen zu hören.</h1>
+<p>Eine Adresse für alles: Adoptionen, Tierheime, Websites, Ehrenamtliche und Spenden.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="cards">
+<div class="card"><span class="tag">Adoptieren</span><h3>Auf der Suche nach einem Gefährten</h3><p>Erzählen Sie uns von sich und dem Tier, das Sie kennenlernen möchten. Der Kurs hilft Ihnen vorher, Ihren Typ zu kennen.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Adoption">Wegen Adoption schreiben</a></div>
+<div class="card"><span class="tag">Tierheime</span><h3>Tragen Sie Ihre Tiere ein</h3><p>Tierheime auf der ganzen Welt können dem Netzwerk beitreten und ihre Tiere kostenlos eintragen.</p><a href="#network">Dem Netzwerk beitreten</a></div>
+<div class="card"><span class="tag">Websites</span><h3>Verlinken Sie uns</h3><p>Tierärzte, Trainer, Zoohandlungen, Schulen und Gemeinschaftsseiten: Setzen Sie unseren Link und helfen Sie, die Idee zu verbreiten.</p><a href="#help">Den Link holen</a></div>
+<div class="card"><span class="tag">Spenden</span><h3>Ehrenamt oder Spende</h3><p>Zeit, Sachspenden und Geld helfen gleichermaßen. Spenden sind im gesetzlichen Rahmen steuerlich absetzbar.</p><a href="mailto:HumanAnimalMatchingMission@yahoo.com?subject=Helping">Wegen Hilfe schreiben</a></div>
+</div>
+</div></section>
+<section class="band dark"><div class="wrap" style="text-align:center">
+<h2>Kontakt aufnehmen</h2>
+<p>Für Adoption, Verlinkung, Ehrenamt, Partnerschaft oder Spenden schreiben Sie an <a href="mailto:HumanAnimalMatchingMission@yahoo.com">HumanAnimalMatchingMission@yahoo.com</a>.</p>
+<p style="color:#b7cbbf;font-size:15px">Human - Animal Matching Mission, Austin, Texas.</p>
+</div></section>
+</div>
+<!-- BREED PAGE -->
+<div class="view" id="v-breed"><section class="band"><div class="wrap" id="bdetail"></div></section></div>
+<!-- SOURCES -->
+<div class="view" id="v-sources">
+<header class="hero"><div class="wrap" style="grid-template-columns:1fr"><div>
+<div class="eyebrow">Quellen und Bildnachweise</div>
+<h1>Woher dieser Kurs stammt</h1>
+<p>Die Rasseprofile fassen allgemeine Neigungen zusammen, die Zuchtverbände, Register und Tierschutzorganisationen beschreiben. Sie sind ein Ausgangspunkt, keine Garantie: Jedes Tier ist ein Individuum. Die Fotografen unten haben ihre Arbeit unter freien Lizenzen geteilt.</p>
+</div></div></header>
+<section class="band"><div class="wrap">
+<div class="eyebrow">Weiterführende Lektüre</div><h2>Zuchtverbände und Tierschutzorganisationen</h2>
+<ul class="srcs">
+<li><a href="https://www.akc.org" rel="noopener" target="_blank">American Kennel Club</a>: Rassestandards und Temperament bei Hunden</li>
+<li><a href="https://www.thekennelclub.org.uk" rel="noopener" target="_blank">The Kennel Club (UK)</a>: Informationen zu Hunderassen</li>
+<li><a href="https://www.fci.be" rel="noopener" target="_blank">Fédération Cynologique Internationale</a>: die Weltorganisation der Hundezucht</li>
+<li><a href="https://cfa.org" rel="noopener" target="_blank">The Cat Fanciers' Association</a>: Profile von Katzenrassen</li>
+<li><a href="https://tica.org" rel="noopener" target="_blank">The International Cat Association</a>: Profile von Katzenrassen</li>
+<li><a href="https://www.aqha.com" rel="noopener" target="_blank">American Quarter Horse Association</a>: Informationen zu Pferderassen</li>
+<li><a href="https://www.aspca.org" rel="noopener" target="_blank">ASPCA</a>: Ratschläge zu Pflege und Adoption</li>
+<li><a href="https://www.avma.org" rel="noopener" target="_blank">American Veterinary Medical Association</a>: Tiergesundheit und Haltung</li>
+</ul>
+<div class="eyebrow" style="margin-top:36px">Bildnachweise</div><h2>Die Fotografen</h2>
+<p>Die Rassefotos stammen von Wikimedia Commons und werden unter den angegebenen Lizenzen verwendet. Wählen Sie einen Namen, um das Originalfoto und die vollständige Lizenz zu sehen.</p>
+<ol class="srcs" id="credlist"></ol>
+</div></section>
+</div>
+<footer class="bookfoot"><div class="wrap">
+<div><b>Human - Animal Matching Mission</b> · Gemeinnützige Körperschaft in Texas · Gemeinnützige 501(c)(3)-Organisation · EIN 33-2104876</div>
+<div>Schwesterorganisationen: Unconditional Universal Love (EIN 39-4040864) · Unconditional Love Foundation</div>
+<div>© 2026 Human - Animal Matching Mission. Rasseprofile beschreiben allgemeine Neigungen; jedes Tier ist ein Individuum. <a href="#sources">Quellen und Bildnachweise</a></div>
+</div></footer>
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tabs button{background:#fff;color:var(--navy);border:2px solid #e8cfa0;box-shadow:none;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.prof{background:#fff;border:2px solid #f3dcae;border-radius:20px;box-shadow:0 8px 0 #f3dcae;padding:22px}
+.prof .meta{font-family:Fredoka,sans-serif;color:var(--coral);font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+.prof dt{font-family:Fredoka,sans-serif;font-weight:600;margin-top:8px}.prof dd{margin:0}.prof dl{margin:10px 0 0}
+.bars{display:grid;gap:4px;margin-top:10px;font-family:Fredoka,sans-serif;font-size:14px}
+.bars div{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:8px}
+.bars i{display:block;height:10px;border-radius:5px;background:#f3e6cc;overflow:hidden}.bars i b{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--coral))}
+.good{color:#2f7d4f}.warn{color:#b2452b}
+.quizbox{background:#fff;border:3px solid var(--gold);border-radius:22px;padding:26px;margin-top:22px;box-shadow:0 8px 0 #f3dcae}
+.result{margin-top:20px;background:var(--mint);border-left:6px solid var(--teal);border-radius:0 16px 16px 0;padding:18px 22px}
+.result .big{font-family:Fredoka,sans-serif;font-size:28px;font-weight:700;color:var(--coral)}
+.bookfoot{background:var(--navy);color:#e8e6f5;font-size:14px;padding:26px 0;border-top:6px solid var(--gold)}
+.bookfoot b{color:var(--gold)}.bookfoot div div{margin:4px 0}
+.eyebrow,.prof .meta{color:#b4472a!important}.hero .eyebrow,.dark .eyebrow{color:#ffd9a8!important}
+.toc{columns:2 320px;padding-left:22px;font-family:Fredoka,sans-serif;font-size:19px}.toc li{margin:8px 0;break-inside:avoid}.toc a{text-decoration:none;border-bottom:2px dotted var(--coral)}
+section[id]{scroll-margin-top:130px}
+.callout{background:#fff;border:3px solid var(--gold);border-radius:20px;padding:24px;box-shadow:0 8px 0 #f3dcae;font-size:20px}
+.callout ul{margin:0;padding-left:20px}.callout li{margin:6px 0}
+.dark h2::after{left:50%;transform:translateX(-50%)}
+.snippet{background:#fff;border:2px dashed var(--coral);border-radius:14px;padding:18px;white-space:pre-wrap;font-size:16px}
+.steps .btn{margin-top:8px}
+.light-btn{background:#fff!important;color:var(--navy)!important;border:2px solid var(--coral);box-shadow:none!important}
+nav .lang{font-family:Fredoka,sans-serif}nav .lang a{display:inline-block;padding:4px 10px;border:2px solid var(--gold);border-radius:999px;margin-left:6px;text-transform:none}nav .lang a.cur{background:var(--gold);color:var(--navy)}
+/* ===== Book-style theme (matches the Warren Ashford book design) ===== */
+:root{--cream:#fff7e6;--navy:#1b1f4b;--teal:#1d6f86;--coral:#ef7d57;--gold:#f2b33d;--mint:#e6f2f1;--green:var(--teal);--bg:var(--cream);--ink:var(--navy);--soft:var(--mint);--pink:#fde3d6;--muted:#5a5f7d;color-scheme:light}
+body{background:var(--cream);color:var(--navy);font:18px/1.7 Lora,Georgia,serif;border-left:10px solid var(--coral);border-right:10px solid var(--coral)}
+h1,h2,h3,nav b,.btn,button,.tag,.eyebrow,label,.chips span,.fit,.n{font-family:Fredoka,system-ui,sans-serif}
+h1,h2,h3{font-weight:700;letter-spacing:0;color:var(--navy)}
+nav{background:linear-gradient(90deg,var(--navy),var(--teal));border-bottom:5px solid var(--gold)}
+nav b{color:var(--gold);font-size:19px}
+nav a{color:#fff;font-family:Fredoka,sans-serif;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+nav a.on{border-color:var(--coral);color:var(--gold)}
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#1b1f4b 0%,#1d6f86 58%,#f2a24d 100%)}
+.hero::before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg at 50% 70%,rgba(255,255,255,.07) 0 6deg,transparent 6deg 14deg);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{color:var(--gold);text-transform:uppercase;letter-spacing:.01em;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.hero p{color:#fff}
+.hero .btn{background:var(--coral);color:#fff;box-shadow:0 4px 0 #b9543a}
+.hero .btn.light{background:transparent;color:#fff;border:2px solid var(--gold);box-shadow:none}
+.heroimg{border:6px solid var(--gold);border-radius:22px}
+.emblem{width:84px;height:98px;display:block;margin-bottom:14px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.eyebrow{color:var(--coral);font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+.hero .eyebrow{color:#ffd9a8}
+.hero-chips{margin-top:18px}.hero-chips span{border:0;color:#fff;font-weight:600;padding:6px 14px}
+.hero-chips span:nth-child(1){background:var(--teal)}.hero-chips span:nth-child(2){background:var(--coral)}.hero-chips span:nth-child(3){background:#2f8f5b}.hero-chips span:nth-child(4){background:#3b4cc0}
+.tag{background:var(--coral);color:#fff;text-transform:uppercase;letter-spacing:.14em;font-size:12px;padding:5px 14px}
+section.band{padding-block:64px;border-bottom:1px solid #f0dfc0}
+.alt{background:var(--mint)}
+h2{position:relative;padding-bottom:14px}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--coral),var(--gold))}
+.card,.pet{background:#fff;border:2px solid #f3dcae;border-radius:20px;box-shadow:0 8px 0 #f3dcae}
+.card .n{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--coral);color:#fff;font-size:28px;border:4px solid var(--gold)}
+.steps li::before{background:var(--coral);color:#fff;border:4px solid var(--gold);font-family:Fredoka,sans-serif}
+.facts{background:#e3f1f4;border-left:6px solid var(--teal);border-radius:0 14px 14px 0;padding:16px 20px}
+.facts li{color:var(--navy)}
+.strip img,.split img{border:5px solid #fff;box-shadow:0 8px 24px rgba(27,31,75,.18)}
+.benefits div{background:#fff;border:2px solid #f3dcae;border-top:6px solid var(--coral);border-radius:16px;padding:20px}
+button,.btn{background:var(--coral);color:#fff;box-shadow:0 4px 0 #b9543a}
+.pet .fit{background:var(--teal);color:#fff}
+.chips span{background:var(--mint)}
+select,input,textarea{border:2px solid #e8cfa0;background:#fff;color:var(--navy)}
+.dark{background:linear-gradient(180deg,#1b1f4b,#1d6f86);color:#fff}.dark h2{color:var(--gold)}.dark a{color:#ffd9a8}
+.empty{border-color:#e8cfa0;background:#fff}
+a{color:var(--teal)}
+</style>
+<script>
+{
+const views=['home','why','learn','find','network','matching','sisters','help','about','contact','breed','sources'];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https:\/\//.test(u||'')?u:'';
+const BREEDS={
+'Hunde':[
+['Labrador Retriever','Groß','Freundlich, gefallsüchtig, kontaktfreudig','Familien, aktive Menschen, Ersthundehalter','Braucht täglich Bewegung und Beschäftigung; kaut bei Langeweile',[5,5,5,5]],
+['Golden Retriever','Groß','Sanft, geduldig, liebevoll','Familien mit Kindern, Therapiearbeit, mobile Senioren','Haart stark; mag keine langen Stunden allein',[4,5,5,5]],
+['Deutscher Schäferhund','Groß','Treu, beschützend, intelligent','Erfahrene Halter, die täglich trainieren','Braucht konsequente Erziehung und viel Beschäftigung',[5,4,5,3]],
+['Beagle','Mittel','Neugierig, fröhlich, nasengesteuert','Aktive Familien, andere Hunde','Folgt seiner Nase und streunt; kann laut sein',[4,4,2,5]],
+['Dackel','Klein','Mutig, schlau, seinem Menschen ergeben','Wohnungen, Singles, Paare, Senioren','Stur; den langen Rücken vor Sprüngen schützen',[3,5,2,3]],
+['Pudel','Klein bis groß','Sehr klug, elegant, sensibel','Allergikerhaushalte, Menschen, die gern trainieren','Braucht regelmäßige Fellpflege und geistige Arbeit',[4,4,5,4]],
+['Englische Bulldogge','Mittel','Ruhig, gelassen, liebevoll','Wohnungen, ruhige Haushalte, entspannte Halter','Überhitzt leicht; wenig Ausdauer',[2,5,2,4]],
+['Chihuahua','Zwerg','Wachsam, treu, große Persönlichkeit','Senioren, Singles, kleine Räume','Empfindlich bei kleinen Kindern; kann Fremden misstrauen',[3,5,3,2]],
+['Border Collie','Mittel','Brillant, intensiv, unermüdlicher Arbeiter','Bauernhöfe, Sportler, Hundesport','Unglücklich ohne Aufgabe; nichts für ruhige Haushalte',[5,3,5,3]],
+['Cavalier King Charles Spaniel','Klein','Lieb, sanft, menschenbezogen','Senioren, Familien, Kranke oder Einsame','Bleibt ungern allein',[3,5,4,5]],
+['Boxer','Groß','Verspielt, energiegeladen, beschützt die Familie','Aktive Familien mit älteren Kindern','Stürmisch und kräftig; früh erziehen',[5,5,3,4]],
+['Greyhound','Groß','Ruhig, sanft, ein „Sofa-Sprinter“','Ruhige Erwachsene, Wohnungen, Rentner','An der Leine führen; jagt eventuell Kleintiere',[2,4,3,4]],
+['Sibirischer Husky','Groß','Freundlich, unabhängig, Ausbruchskünstler','Sehr aktive Halter in kühlem Klima','Braucht enorm viel Bewegung; heult und streunt',[5,4,2,4]],
+['Shih Tzu','Zwerg','Liebevoll, fröhlich, Schoßhund','Senioren, Wohnungen, ruhige Haushalte','Tägliche Fellpflege',[2,5,3,4]],
+['Australian Shepherd','Mittel','Klug, energiegeladen, treuer Hütehund','Aktive Halter, Ranches, Hundesport','Braucht Aufgabe und tägliche Bewegung; hütet eventuell Kinder',[5,4,5,4]],
+['Yorkshire Terrier','Zwerg','Mutig, lebhaft, liebevoll','Wohnungen, Senioren, Singles','Empfindlich; kann bellen; Fellpflege',[3,5,3,3]],
+['Mops','Klein','Charmant, clownesk, liebt Menschen','Wohnungen, Familien, Senioren','Atem- und Hitzeprobleme durch das flache Gesicht',[2,5,3,5]],
+['Rottweiler','Groß','Selbstbewusst, beschützend, ergeben','Erfahrene Halter mit Zeit für Erziehung','Kraftvoll; braucht frühe Sozialisierung',[4,4,4,3]],
+['Berner Sennenhund','Riesig','Ruhig, sanft, gutmütig','Familien mit Platz, kühles Klima','Kürzere Lebenserwartung; haart stark',[3,5,4,5]],
+['Dobermann','Groß','Wachsam, treu, intelligent','Erfahrene, aktive Halter','Braucht Erziehung und Gesellschaft; sensibel',[5,4,5,3]],
+['Zwergschnauzer','Klein','Temperamentvoll, freundlich, wachsam','Familien, Wohnungen','Bellt zur Warnung; regelmäßige Fellpflege',[4,4,4,4]],
+['Französische Bulldogge','Klein','Gelassen, verspielt, anpassungsfähig','Wohnungen, Stadtleben','Hitze- und Atemprobleme; teure Gesundheitskosten',[2,5,3,4]],
+['Bichon Frisé','Klein','Fröhlich, sanft, menschenbezogen','Allergikerhaushalte, Senioren','Ungern allein; Fellpflege',[3,5,4,5]],
+['Deutsche Dogge','Riesig','Sanft, freundlich, drinnen ruhig','Ruhige Halter mit Platz und Budget','Kürzere Lebenserwartung; hohe Futterkosten',[3,4,3,4]],
+['Mischling aus dem Tierschutz','Alle','Einzigartig; oft robust und anpassungsfähig','Jeder, wenn es nach Temperament passt','Lernen Sie das Tier kennen; fragen Sie das Tierheim nach seiner Geschichte',[3,4,3,4]]],
+'Katzen':[
+['Europäisch Kurzhaar','Mittel','Vielfältig, anpassungsfähig, unabhängig','Fast jedes Zuhause','Persönlichkeit sehr unterschiedlich; lernen Sie die Katze kennen',[3,3,3,4]],
+['Maine Coon','Groß','Sanfter Riese, gesellig, hundeähnlich','Familien, Haushalte mit Hunden','Langes Fell muss gebürstet werden',[3,4,4,5]],
+['Siamkatze','Mittel','Gesprächig, anhänglich, sehr gesellig','Menschen, die meist zu Hause sind','Laut und fordernd, wenn sie einsam ist',[4,5,4,4]],
+['Perserkatze','Mittel','Still, ruhig, dekorativ','Ruhige Haushalte, Senioren','Tägliche Fellpflege; das flache Gesicht kann Atemprobleme verursachen',[1,4,2,3]],
+['Ragdoll','Groß','Entspannt, lässt sich hängen, liebevoll','Familien, Erstkatzenhalter, Kranke','Sollte drinnen gehalten werden; sehr vertrauensvoll',[2,5,3,5]],
+['Bengalkatze','Mittel','Sportlich, neugierig, wildes Aussehen','Aktive Halter, die täglich mit ihr spielen','Klettert überall; gelangweilte Bengalen stellen Unfug an',[5,3,4,3]],
+['Britisch Kurzhaar','Mittel','Gelassen, ruhig, würdevoll','Berufstätige, Wohnungen','Wird nicht gern getragen',[2,3,2,4]],
+['Abessinier','Mittel','Aktiv, neugierig, verspielt','Aktive Haushalte, Menschen, die täglich spielen','Langweilt sich schnell; keine Schoßkatze',[5,3,4,4]],
+['Scottish Fold','Mittel','Lieb, ruhig, anpassungsfähig','Ruhige Haushalte, Senioren','Gefaltete Ohren gehen mit Gelenkproblemen einher; nach der Gesundheit fragen',[2,4,3,4]],
+['Russisch Blau','Mittel','Sanft, zurückhaltend, ihren Menschen treu','Ruhige Haushalte, berufstätige Erwachsene','Scheu bei Fremden; liebt Routine',[3,4,3,3]],
+['Norwegische Waldkatze','Groß','Freundlich, ruhig, naturverbundenes Aussehen','Familien, Haushalte mit Hunden','Dichtes Fell muss gebürstet werden',[3,4,3,4]],
+['Ältere erwachsene Katzen','Alle','Ausgeglichen, ruhig, liebevoll','Senioren, Ersthalter, ruhige Haushalte','Mögliche Gesundheitskosten; sehr dankbar',[1,5,3,4]],
+['Sphynx','Mittel','Warmherzig, extrovertiert, liebt Aufmerksamkeit','Allergiebewusste Haushalte, Menschen, die oft zu Hause sind','Braucht Bäder und Wärme',[4,5,3,4]]],
+'Pferde':[
+['Quarter Horse','Groß','Ruhig, beständig, willig','Anfänger, Ranch-Arbeit, therapeutisches Reiten','Braucht regelmäßige Arbeit, um ausgeglichen zu bleiben',[3,4,5,4]],
+['Araber','Mittel','Temperamentvoll, intelligent, menschenbezogen','Erfahrene Reiter, Distanzreiten','Sensibel; reagiert auf grobe Behandlung',[5,4,4,3]],
+['Englisches Vollblut','Groß','Schnell, sensibel, energiegeladen','Erfahrene Reiter, Sport','Kann nervös sein; braucht eine sichere Hand',[5,3,4,2]],
+['Morgan','Mittel','Vielseitig, freundlich, robust','Familien, Fahren und Reiten','Leichtfuttrig; aufs Gewicht achten',[3,4,4,4]],
+['Minipferd','Klein','Sanft, neugierig, gesellig','Therapiebesuche, Kinder, kleine Weiden','Trotzdem ein Pferd: braucht Platz und Pflege',[3,5,4,5]],
+['Kaltblüter (Clydesdale, Percheron)','Sehr groß','Sanfte Riesen, geduldig','Ruhige Halter mit Platz und Budget','Hohe Futter- und Hufschmiedkosten',[2,4,4,4]]],
+'Andere Tiere':[
+['Kaninchen','Klein','Sanft, gesellig, ruhig','Ruhige Erwachsene, Wohnungshaltung','Empfindlich; nicht ideal für kleine Kinder; wird 8 bis 12 Jahre alt',[3,3,3,2]],
+['Meerschweinchen','Klein','Gesprächig, gesellig, leicht zu handhaben','Kinder mit Hilfe Erwachsener, kleine Wohnungen','Sollte zu zweit leben',[2,4,2,4]],
+['Wellensittich','Klein','Fröhlich, gesellig, kann Wörter lernen','Senioren, Wohnungen','Braucht täglichen Kontakt; zu zweit halten, wenn oft allein',[3,3,3,4]],
+['Ältere Tiere jeder Art','Alle','Ausgeglichen, ruhig, dankbar','Senioren, ruhige Haushalte, Ersthalter','Mögliche Gesundheitskosten; große Belohnung',[1,5,4,5]]]};
+const SING={'Hunde':'Hund','Katzen':'Katze','Pferde':'Pferd','Andere Tiere':'Tier'};
+const BARS=['Energie','Zuneigung','Erziehbarkeit','Mit Kindern'];
+const PEOPLE=[
+['Der ruhige Stubenhocker','Mag ruhige Tage zu Hause, Lesen, Fernsehen, Routine.','Ein ruhiger, liebevoller Gefährte, der das Sofa liebt.'],
+['Der aktive Abenteurer','Läuft, wandert, reist draußen, immer in Bewegung.','Ein energiegeladener Partner, der überall mit hin will.'],
+['Der beschäftigte Berufstätige','Lange Arbeitstage, außer Haus, wenig Zeit.','Ein unabhängiges Tier, das stundenlang gut allein bleibt.'],
+['Der Mittelpunkt der Familie','Kinder, Trubel, Besuch, ein volles Haus.','Ein geduldiges, robustes, menschenliebes Tier.'],
+['Der sanfte Senior','Im Ruhestand, ruhigeres Tempo, sucht Gesellschaft und Sinn.','Ein ruhiger, kleiner bis mittelgroßer, pflegeleichter Gefährte.'],
+['Das heilende Herz','Lebt mit Krankheit, Verlust, Einsamkeit oder Genesung.','Ein sanftes, treues Tier, das Trost spendet.'],
+['Der Trainer','Liebt Lehren, Struktur, Sport und Herausforderungen.','Ein kluges, motiviertes Tier, das bei der Arbeit aufblüht.'],
+['Der Bewohner kleiner Räume','Wohnung oder kleines Zuhause, vielleicht nahe Nachbarn.','Ein ruhiges, kompaktes Tier mit wenig Bewegungsbedarf.']];
+const MATCH=[
+['Der ruhige Stubenhocker','Englische Bulldogge, Shih Tzu, Greyhound, Perserkatze, Britisch Kurzhaar, ältere Tiere','Border Collie, Husky, Bengalkatze'],
+['Der aktive Abenteurer','Labrador, Border Collie, Husky, Boxer, Araber','Englische Bulldogge, Perserkatze, Shih Tzu'],
+['Der beschäftigte Berufstätige','Britisch Kurzhaar, Europäisch Kurzhaar, Katzenpaare, erwachsener Greyhound','Cavalier, Siamkatze, Welpen jeder Rasse'],
+['Der Mittelpunkt der Familie','Golden Retriever, Labrador, Beagle, Maine Coon, Ragdoll, Quarter Horse','Chihuahua, Sibirischer Husky bei kleinen Kindern'],
+['Der sanfte Senior','Cavalier, Shih Tzu, Dackel, Ragdoll, Perserkatze, Minipferd, ältere Tiere','Boxer, Border Collie, Bengalkatze'],
+['Das heilende Herz','Golden Retriever, Cavalier, Ragdoll, Minipferd, ältere Tiere','Arbeitsrassen mit hohem Antrieb'],
+['Der Trainer','Border Collie, Deutscher Schäferhund, Pudel, Araber, Bengalkatze','Englische Bulldogge, Perserkatze'],
+['Der Bewohner kleiner Räume','Dackel, Shih Tzu, Chihuahua, Englische Bulldogge, Greyhound, die meisten Katzen, Kaninchen','Husky, Border Collie, große Kaltblüter']];
+function bars(v){return '<div class="bars">'+BARS.map((b,i)=>`<div><span>${b}</span><i><b style="width:${v[i]*20}%"></b></i></div>`).join('')+'</div>'}
+const CREDIT={"d0": ["IDS.photos from Tiverton, UK", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"], "d1": ["Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedri", "Public domain", "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"], "d2": ["gomagoti", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"], "d3": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"], "d4": ["Katemil94", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"], "d5": ["Tim Wilson from Blaine, MN, USA", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg"], "d6": ["Av3553 at English Wikipedia.", "GFDL", "https://commons.wikimedia.org/wiki/File:Whitebulldog.jpg"], "d7": ["Bonnie van den Born, http://www.bonfoto.nl. The original uploader was ", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"], "d8": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"], "d9": ["Andreweatock", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:CarterBIS.Tiki.13.6.09.jpg"], "d10": ["Mood210", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"], "d11": ["Neurodoc", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:GraceTheGreyhound.jpg"], "d12": ["xJaM (talk · contribs)", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"], "d13": ["Canino21", "Public domain", "https://commons.wikimedia.org/wiki/File:Shihtzu_(cropped).jpg"], "d14": ["Martin Voss", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"], "d15": ["Svenska Mässan from Sweden", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:(2_version)_Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg"], "d16": ["Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; deriva", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"], "d17": ["Dr. Manfred Herrmann Allgemeiner Deutscher Rottweiler-Klub (ADRK) e.V.", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Rottweiler_standing_facing_left.jpg"], "d18": ["FriendlyToaster", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"], "d19": ["Miroslav Cacik", "Copyrighted free use", "https://commons.wikimedia.org/wiki/File:Dobermann_handling.jpg"], "d20": ["Canarian", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper_(cropped).jpg"], "d21": ["Ildar Sagdejev (Specious)", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"], "d22": ["Heike Andres", "CC BY-SA 3.0 de", "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"], "d23": ["Lilly M", "CC BY-SA 2.5", "https://commons.wikimedia.org/wiki/File:Dog_niemiecki_%C5%BC%C3%B3%C5%82ty_LM980.jpg"], "d24": ["Mribakov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Mongrel_1.jpg"], "c0": ["torne (where's my lens cap?)", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Three_stray_cats_in_Japan_street,_August_2014.jpg"], "c1": ["Wikimedia Commons contributor", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg"], "c2": ["Meekahoo", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG"], "c3": ["The original uploader was Lajoma at Finnish Wikipedia.", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Persialainen.jpg"], "c4": ["Simone Johnsson", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg"], "c5": ["User:Lightburst", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg"], "c6": ["BritishEmpire", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg"], "c7": ["Karin Langner-Bahmann", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Gustav_chocolate.jpg"], "c8": ["Heikki Siltala", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Scottish_Fold_-_CFF_cat_show_Heinola_2008-05-03_IMG_7882.JPG"], "c9": ["Anna Utekhina http://kidsphoto.ru/", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Russian_blue_kitten_(cropped).jpg"], "c10": ["Gangburgondes", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Dalaja-Doll-norv%C3%A9gien-ambre-blotched-tabby_avec-blanc_2008_(cropped).jpg"], "c11": ["Karin Langner-Bahmann, upload von Martin Bahmann", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"], "c12": ["Dmitry Makeev", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg"], "h0": ["Rumo", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Roan.jpg"], "h1": ["Ealdgyth", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg"], "h2": ["Wikimedia Commons contributor", "Public domain", "https://commons.wikimedia.org/wiki/File:Applebite-Gentlemen.jpg"], "h3": ["Photo: Anthony Domire JR.", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:ChestnutSilver.jpg"], "h4": ["Just chaos", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Miniature_Horse2.jpg"], "h5": ["Bonnie U. Gruenberg", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Clydesdale_horse_by_Bonnie_Gruenberg.JPG"], "o0": ["Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Heimtier_004_2023_08_26.jpg"], "o1": ["Wikimedia Commons contributor", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:George_the_amazing_guinea_pig.jpg"], "o2": ["Benjamint444", "GFDL 1.2", "https://commons.wikimedia.org/wiki/File:Budgerigar-male-strzelecki-qld.jpg"], "o3": ["Human - Animal Matching Mission", "Used with permission", ""]};
+const UI={full:'Vollständiges Profil',back:'Zurück zu allen Rassen',suits:'Passt zu diesen Menschentypen',twice:'Zweimal überlegen bei diesen Typen',prev:'Zurück',next:'Weiter',quiz:'Den Ein-Minuten-Test machen',see:'Wartende Tiere ansehen',size:'Größe',none:'Passt zu vielen Menschentypen; lernen Sie das einzelne Tier kennen.',type:'Typ'};
+const BTYPE={d0:[[1,3,6],[0,7]],d1:[[3,5,6],[2]],d2:[[6,1],[7,4]],d3:[[3,1],[2]],d4:[[7,4,0],[]],d5:[[6,3,4],[]],d6:[[0,7],[1]],d7:[[4,7,0],[3]],d8:[[6,1],[0,7,2]],d9:[[4,5,0],[2]],d10:[[1,3],[4,7]],d11:[[0,7,2],[]],d12:[[1],[7,2,0]],d13:[[0,4,7],[1]],d14:[[1,6],[0,7,2]],d15:[[7,4,0],[3]],d16:[[7,0,3],[1]],d17:[[6],[4,7]],d18:[[3,0],[7]],d19:[[6,1],[2,7]],d20:[[3,7],[]],d21:[[7,0],[1]],d22:[[4,5,7],[2]],d23:[[0],[7]],d24:[[],[]],c0:[[2,7],[]],c1:[[3],[]],c2:[[0,4,5],[2]],c3:[[0,4],[3]],c4:[[3,5,4],[]],c5:[[1,6],[0,4]],c6:[[2,7,0],[]],c7:[[1,3],[0,4]],c8:[[0,4],[]],c9:[[2,0],[3]],c10:[[3],[]],c11:[[4,0,5],[]],c12:[[0,5],[2]],h0:[[3,5],[]],h1:[[1,6],[4]],h2:[[1,6],[4,3]],h3:[[3],[]],h4:[[5,4,3],[]],h5:[[0],[]],o0:[[0,7],[3]],o1:[[3,7],[]],o2:[[4,7],[]],o3:[[4,5,0],[]]};
+const SPLETTER='dcho';
+function bfind(id){const si=SPLETTER.indexOf(id[0]),k=Object.keys(BREEDS)[si];if(!k)return null;const ix=+id.slice(1);const r=BREEDS[k][ix];return r?{k,ix,r}:null}
+function renderBreed(id){const f=bfind(id),el=$('bdetail');if(!f){el.innerHTML='';return}
+const [n,sz,pers,best,note,v]=f.r,cr=CREDIT[id]||[],list=BREEDS[f.k],L=SPLETTER[Object.keys(BREEDS).indexOf(f.k)];
+const [good,bad]=BTYPE[id]||[[],[]];
+const pt=i=>`<li><b>${UI.type} ${String.fromCharCode(65+i)}:</b> ${esc(PEOPLE[i][0])}. <span>${esc(PEOPLE[i][1])}</span></li>`;
+const pv=f.ix>0?L+(f.ix-1):'',nx=f.ix<list.length-1?L+(f.ix+1):'';
+el.innerHTML=`<p><a href="#learn" data-back="1">← ${UI.back}</a></p><div class="bpage"><figure class="bph big"><img src="img/b/${id}.jpg" alt="${esc(n)}"><figcaption>Foto: ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0]||'')}${cr[1]?' · '+esc(cr[1]):''}</figcaption></figure>
+<div class="prof"><div class="meta">${esc(SING[f.k]||f.k)} · ${UI.size}: ${esc(sz)}</div><h1 style="margin:.2em 0">${esc(n)}</h1><p><b>Persönlichkeit:</b> ${esc(pers)}</p>${bars(v)}<dl><dt class="good">Ideal für</dt><dd>${esc(best)}</dd><dt class="warn">Gut zu wissen</dt><dd>${esc(note)}</dd></dl></div></div>
+<div class="split" style="margin-top:30px;align-items:start"><div><h2>${UI.suits}</h2>${good.length?`<ul class="ptl">${good.map(pt).join('')}</ul>`:`<p>${UI.none}</p>`}</div>${bad.length?`<div><h2>${UI.twice}</h2><ul class="ptl">${bad.map(pt).join('')}</ul></div>`:''}</div>
+<p style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#learn" data-go="p2">${UI.quiz}</a><a class="btn" href="#find">${UI.see}</a></p>
+<p class="pn">${pv?`<a href="#b-${pv}">← ${UI.prev}: ${esc(list[f.ix-1][0])}</a>`:'<span></span>'}${nx?`<a href="#b-${nx}">${UI.next}: ${esc(list[f.ix+1][0])} →</a>`:''}</p>`}
+function renderCredits(){const out=[];Object.keys(BREEDS).forEach((k,si)=>BREEDS[k].forEach((r,ix)=>{const id=SPLETTER[si]+ix,cr=CREDIT[id];if(cr)out.push(`<li><b>${esc(r[0])}:</b> ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0])}${cr[1]?' · '+esc(cr[1]):''}</li>`)}));$('credlist').innerHTML=out.join('')}
+
+function renderMosaic(){const el=document.getElementById('mosaic');if(!el)return;el.innerHTML=['d1','c1','h1','d4','c2','d0','h4','o0'].map(id=>{const f=bfind(id);if(!f)return'';const r=f.r;return `<a href="#b-${id}"><img src="img/b/${id}.jpg" alt="${r[0]}" loading="lazy"><span><b>${r[0]}</b><i>${r[2]}</i></span></a>`}).join('')}
+try{renderMosaic()}catch(e){}
+
+(function(){const L=document.documentElement.lang||'en';const T={en:['Listen','Stop'],es:['Escuchar','Detener'],pt:['Ouvir','Parar'],it:['Ascolta','Ferma'],fr:['Écouter','Arrêter'],de:['Anhören','Stopp']}[L]||['Listen','Stop'];const V={en:'en-US',es:'es-MX',pt:'pt-BR',it:'it-IT',fr:'fr-FR',de:'de-DE'}[L]||'en-US';const b=document.createElement('button');b.id='listen';b.type='button';b.setAttribute('aria-pressed','false');const set=on=>{b.setAttribute('aria-pressed',on);b.innerHTML=(on?'&#9632; ':'&#128266; ')+T[on?1:0]};set(false);document.body.appendChild(b);
+const au=new Audio();au.preload='none';au.onended=()=>set(false);
+function key(){let h=location.hash.slice(1)||'home';if(h==='join')h='network';return h}
+function txt(){const v=[...document.querySelectorAll('.view')].find(x=>x.offsetParent!==null)||document.querySelector('main')||document.body;return [...v.querySelectorAll('h1,h2,h3,p,li,blockquote')].filter(e=>e.offsetParent!==null&&!e.closest('nav,button,.mosaic span i')).map(e=>e.innerText.trim()).filter(Boolean)}
+function synth(){if(!('speechSynthesis' in window)){set(false);return}const parts=txt();if(!parts.length){set(false);return}parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang=V;u.rate=.95;if(i===parts.length-1)u.onend=()=>set(false);speechSynthesis.speak(u)})}
+function stop(){au.pause();au.currentTime=0;if('speechSynthesis' in window)speechSynthesis.cancel();set(false)}
+b.onclick=()=>{if(b.getAttribute('aria-pressed')==='true'){stop();return}set(true);au.src='audio/'+L+'/'+key()+'.mp3';au.play().catch(()=>synth())};
+au.onerror=()=>{if(b.getAttribute('aria-pressed')==='true')synth()};
+window.addEventListener('hashchange',stop)})();
+function showSp(sp){document.querySelectorAll('#sp-tabs button').forEach(b=>b.setAttribute('aria-selected',b.textContent===sp));
+const si=Object.keys(BREEDS).indexOf(sp);$('breeds').innerHTML=BREEDS[sp].map(([n,sz,pers,best,note,v],ix)=>{const id='dcho'[si]+ix,cr=CREDIT[id]||[];return `<article class="prof"><figure class="bph"><a href="#b-${id}" tabindex="-1"><img src="img/b/${id}.jpg" alt="${esc(n)}" loading="lazy"></a><figcaption>Foto: ${cr[2]?`<a href="${esc(cr[2])}" target="_blank" rel="noopener">${esc(cr[0])}</a>`:esc(cr[0]||'')}${cr[1]?' · '+esc(cr[1]):''}</figcaption></figure><div class="meta">${esc(SING[sp]||sp)} · ${esc(sz)}</div><h3><a class="blink" href="#b-${id}">${esc(n)}</a></h3><p><b>Persönlichkeit:</b> ${esc(pers)}</p>${bars(v)}<dl><dt class="good">Ideal für</dt><dd>${esc(best)}</dd><dt class="warn">Gut zu wissen</dt><dd>${esc(note)}</dd></dl><a class="more" href="#b-${id}">${UI.full} →</a></article>`}).join('')}
+$('sp-tabs').innerHTML=Object.keys(BREEDS).map(k=>`<button type="button" role="tab">${esc(k)}</button>`).join('');
+$('sp-tabs').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')showSp(e.target.textContent)});
+showSp('Hunde');
+$('people').innerHTML=PEOPLE.map(([n,d,w],i)=>`<article class="prof"><div class="meta">Typ ${String.fromCharCode(65+i)}</div><h3>${esc(n)}</h3><p>${esc(d)}</p><dl><dt class="good">Sucht</dt><dd>${esc(w)}</dd></dl></article>`).join('');
+$('matches').innerHTML=MATCH.map(([n,g,w],i)=>`<div class="card"><div class="n">${String.fromCharCode(65+i)}</div><h3>${esc(n)}</h3><p class="good"><b>Gute Treffer:</b> ${esc(g)}</p><p class="warn"><b>Zweimal überlegen:</b> ${esc(w)}</p></div>`).join('');
+$('ptype').addEventListener('submit',e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const q=k=>+f[k];
+let t;
+if(q('q5')===3)t=5;else if(q('q3')===1)t=4;else if(q('q4')===1)t=3;else if(q('q5')===2)t=6;else if(q('q1')===1||q('q5')===1)t=1;else if(q('q1')===2||q('q6')===2)t=2;else if(q('q2')===1)t=7;else t=0;
+const P=PEOPLE[t],M=MATCH[t],L=String.fromCharCode(65+t);let extra=(q('q2')===2?' Mit Land kann auch ein Pferd oder ein Minipferd zu Ihnen passen.':'')+(q('q6')===2&&t!==2?' Da das Tier mehr als 8 Stunden allein wäre, eignen sich unabhängige Tiere wie erwachsene Katzen oder ein Katzenpaar.':'');
+$('ptres').innerHTML=`<div class="result"><div class="big">Typ ${L}: ${esc(P[0])}</div><p>${esc(P[1])}</p><p class="good"><b>Gute Treffer:</b> ${esc(M[1])}</p><p class="warn"><b>Zweimal überlegen:</b> ${esc(M[2])}</p><p>${esc(extra)}</p><a class="btn" href="#find">Passende Tiere finden</a></div>`;});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a){e.preventDefault();const go=()=>document.getElementById(a.dataset.go).scrollIntoView({behavior:'smooth'});const want=a.getAttribute('href');if(want&&location.hash!==want){location.hash=want;setTimeout(go,60)}else go()}});
+let animals=[],db=null,loaded=false;
+function score(a){let s=0,m=0;const e=$('q-energy').value,h=$('q-home').value,k=$('q-kids').value,p=$('q-pets').value,sp=$('q-species').value;
+if(sp&&a.species!==sp)return -1;
+if(e){m+=3;s+=3-Math.abs(+e-(+a.energy||2))*1.5}
+if(h){m+=2;s+=(a.home==='any'||a.home===h||(h==='house'))?2:0}
+if(k==='yes'){m+=2;s+=a.kids==='yes'?2:a.kids==='unknown'?1:0}
+if(p==='yes'){m+=2;s+=a.pets==='yes'?2:a.pets==='unknown'?1:0}
+return m?Math.max(0,Math.round(s/m*100)):null}
+const lab={1:'Ruhig',2:'Mittlere Energie',3:'Viel Energie'};
+function render(){const L=$('list');
+if(!loaded){L.innerHTML='<div class="empty">Tiere werden geladen...</div>';return}
+const rows=animals.map(a=>({a,s:score(a)})).filter(x=>x.s!==-1).sort((x,y)=>(y.s??0)-(x.s??0));
+if(!rows.length){L.innerHTML='<div class="empty">Die ersten Tierheime treten gerade bei. Während ihre Tiere eingetragen werden, machen Sie den Kurs, um Ihren Typ kennenzulernen und Ihren Partner zu erkennen. <a href="#learn">Kurs beginnen</a> · <a href="#network">Tierheime: dem Netzwerk beitreten</a></div>';return}
+L.innerHTML=rows.map(({a,s})=>`<article class="pet">${okUrl(a.photo)?`<img src="${esc(a.photo)}" alt="${esc(a.name)}">`:''}<div class="b">${s!=null?`<span class="fit">${s}% Übereinstimmung</span>`:''}<h3 style="margin-top:8px">${esc(a.name)}</h3><div>${esc([a.species,a.breed,a.age].filter(Boolean).join(' · '))}</div><div class="chips"><span>${esc(lab[a.energy]||'')}</span><span>Kinder: ${esc(a.kids)}</span><span>Andere Tiere: ${esc(a.pets)}</span></div><p>${esc(a.personality)}</p><div><b>${esc(a.rescue)}</b>${a.city?', '+esc(a.city):''}${okUrl(a.link)?` · <a href="${esc(a.link)}">Zum Tierheim</a>`:''}</div></div></article>`).join('')}
+['q-energy','q-home','q-kids','q-pets','q-species'].forEach(id=>$(id).addEventListener('change',render));
+render();
+const HASDB=typeof claude!=='undefined'&&claude&&typeof claude.use==='function';
+const timer=HASDB?setTimeout(()=>{if(!loaded){$('list').innerHTML='<div class="empty">Die Tierliste konnte gerade nicht geladen werden.</div>'}},10000):0;
+if(!HASDB){loaded=true;animals=[];render()}
+const mailForm=(subj,f)=>{location.href='mailto:HumanAnimalMatchingMission@yahoo.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(Object.entries(f).filter(([k,v])=>v).map(([k,v])=>k+': '+v).join('\n'))};
+if(HASDB)claude.use('db').then(d=>{db=d;if(!db){clearTimeout(timer);$('list').innerHTML='<div class="empty">Melden Sie sich an, um Tiere zu sehen und hinzuzufügen.</div>';return}
+db.collection('animals').onSnapshot(snap=>{clearTimeout(timer);loaded=true;animals=snap.docs.map(x=>({id:x.id,...x.data()}));render()},()=>{clearTimeout(timer);$('list').innerHTML='<div class="empty">Die Tierliste konnte gerade nicht geladen werden.</div>'})});
+$('joinform').addEventListener('submit',async ev=>{ev.preventDefault();const st=$('jstatus');if(!HASDB){mailForm('Rescue network application',Object.fromEntries(new FormData(ev.target)));st.textContent='Ihr E-Mail-Programm öffnet sich mit Ihrem Antrag. Klicken Sie dort auf Senden.';return}if(!db){st.textContent='Für Anträge müssen Sie derzeit angemeldet sein.';return}
+const f=Object.fromEntries(new FormData(ev.target));f.sent=Date.now();
+try{st.textContent='Wird gesendet...';await db.doc('partners/p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set(f);st.textContent='Danke. Ihr Antrag ist eingegangen.';ev.target.reset()}catch(e){st.textContent='Der Antrag konnte gerade nicht gesendet werden.'}});
+$('addform').addEventListener('submit',async ev=>{ev.preventDefault();const st=$('status');if(!HASDB){mailForm('Animal listing',Object.fromEntries(new FormData(ev.target)));st.textContent='Ihr E-Mail-Programm öffnet sich mit diesem Tier. Klicken Sie dort auf Senden.';return}if(!db){st.textContent='Zum Hinzufügen von Tieren müssen Sie angemeldet sein.';return}
+const f=Object.fromEntries(new FormData(ev.target));f.added=Date.now();
+try{st.textContent='Wird gespeichert...';await db.doc('animals/a'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set(f);st.textContent=f.name+' wurde hinzugefügt.';ev.target.reset()}catch(e){st.textContent='Konnte nicht gespeichert werden. Tierheime müssen eingeladen sein, um Tiere hinzuzufügen.'}});
+function show(){let h=location.hash.slice(1);if(h==='join'){views.forEach(v=>document.getElementById('v-'+v).classList.toggle('show',v==='network'));setTimeout(()=>document.getElementById('join').scrollIntoView(),0);return}let bid='';if(h.startsWith('b-')){bid=h.slice(2);h='breed';renderBreed(bid)}if(h==='sources')renderCredits();if(!views.includes(h))h='home';
+views.forEach(v=>document.getElementById('v-'+v).classList.toggle('show',v===h));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(h==='breed'||h==='sources'?'learn':h)));
+window.scrollTo(0,0);}
+addEventListener('hashchange',show);show();
+window.HAMMDATA={BREEDS,PEOPLE,MATCH,SPLETTER};
+}
+</script>
+<script id="upgrade-js">
+(function(){
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.2}):null;
+document.querySelectorAll('.stat').forEach(function(el,i){el.style.transitionDelay=(i*0.15)+'s';if(io)io.observe(el);else el.classList.add('on')});
+var m=document.getElementById('shareMsg');var msg=m?m.textContent.trim():'';var url=location.origin+location.pathname;
+var L={wa:'https://wa.me/?text='+encodeURIComponent(msg+' '+url),fb:'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),x:'https://twitter.com/intent/tweet?text='+encodeURIComponent(msg)+'&url='+encodeURIComponent(url),em:'mailto:?subject='+encodeURIComponent(document.title)+'&body='+encodeURIComponent(msg+' '+url)};
+document.querySelectorAll('[data-share]').forEach(function(a){a.href=L[a.getAttribute('data-share')];if(a.getAttribute('data-share')!=='em'){a.target='_blank';a.rel='noopener'}});
+})();
+</script>
+<a class="fab" data-goq="" href="#matchq" id="fab"><svg aria-hidden="true" viewbox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"></ellipse><circle cx="5.5" cy="10" r="2.3"></circle><circle cx="9.5" cy="6" r="2.3"></circle><circle cx="14.5" cy="6" r="2.3"></circle><circle cx="18.5" cy="10" r="2.3"></circle></svg><span>Meinen Partner finden</span></a>
+<script id="matchq-js">
+(function(){
+var D=window.HAMMDATA;if(!D)return;var A={};var root=document.getElementById('matchq');if(!root)return;var N=7;
+var FIT={"d0":"fxn","d1":"rfth","d2":"t","d3":"fx","d4":"aspr","d5":"t","d6":"ah","d7":"asr","d8":"xt","d9":"rfh","d10":"rfx","d11":"ar","d12":"x","d13":"ar","d14":"xt","d15":"asr","d16":"arf","d17":"t","d18":"f","d19":"xt","d20":"af","d21":"a","d22":"r","d23":"","d24":"","c0":"","c1":"f","c2":"","c3":"rh","c4":"fn","c5":"x","c6":"at","c7":"x","c8":"rh","c9":"th","c10":"f","c11":"rhn","c12":"","h0":"thn","h1":"t","h2":"t","h3":"f","h4":"fh","h5":"","o0":"","o1":"af","o2":"ar","o3":"rhn"};
+var SZ={"d0": 3, "d1": 3, "d2": 3, "d3": 2, "d4": 1, "d5": 2, "d6": 2, "d7": 0, "d8": 2, "d9": 1, "d10": 3, "d11": 3, "d12": 3, "d13": 0, "d14": 2, "d15": 0, "d16": 1, "d17": 3, "d18": 4, "d19": 3, "d20": 1, "d21": 1, "d22": 1, "d23": 4, "c0": 2, "c1": 3, "c2": 2, "c3": 2, "c4": 3, "c5": 2, "c6": 2, "c7": 2, "c8": 2, "c9": 2, "c10": 3, "c12": 2, "h0": 3, "h1": 2, "h2": 3, "h3": 2, "h4": 1, "h5": 4, "o0": 1, "o1": 1, "o2": 1};
+var T=document.getElementById('mq-t');var t=function(sel){var e=T.querySelector(sel);return e?e.textContent:''};
+function typeOf(){if(A[7]==='healing')return 5;if(A[1]==='retired')return 4;if(A[1]==='family'||A[5]==='kids')return 3;if(A[7]==='training'||A[4]==='org')return 6;if(A[1]==='active'||A[7]==='adventure'||A[4]==='lively')return 1;if(A[1]==='work'||A[6]==='all')return 2;if(A[2]==='apt')return 7;return 0}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function avg(a){a=a.filter(function(x){return x!=null});return a.length?a.reduce(function(p,c){return p+c},0)/a.length:3}
+function score(id,r){var R=r[5];if(!R||!(id in SZ))return null;var c=id[0],sp=A[3]||'any',sz=SZ[id];
+ if(sp!=='any'&&c!==sp)return null;if(c==='h'&&A[2]!=='farm')return null;if(c==='o'&&sp!=='any')return null;
+ var eT=avg([{quiet:1.5,active:5,work:3,family:3.5,retired:2}[A[1]],{calm:1.5,easy:3,lively:5,org:4}[A[4]],{comfort:2,adventure:5,healing:2,training:4}[A[7]]]);
+ var s=100-Math.abs(R[0]-eT)*9;
+ if(A[7]==='comfort'||A[7]==='healing'||A[1]==='retired')s-=(5-R[1])*5;
+ if(A[7]==='training'||A[4]==='org')s-=(5-R[2])*5;
+ if(A[5]==='kids'||A[1]==='family')s-=(5-R[3])*8;
+ if(A[2]==='apt'){if(sz>=3)s-=(sz-2)*12;if(R[0]>=5)s-=6}
+ if(A[6]==='all'&&c==='d')s-=14;if(A[6]==='few'&&c==='d')s-=3;if(A[6]==='home'&&c==='d')s+=3;
+ if(A[1]==='retired'&&sz>=4)s-=10;if(A[6]==='all')s-=Math.max(0,R[1]-3)*5;if(A[2]==='farm'&&c==='h')s+=8;var g=FIT[id]||'',has=function(x){return g.indexOf(x)>-1};if(A[2]==='apt'&&has('a'))s+=6;if(A[5]==='solo'&&has('s'))s+=5;if(A[5]==='pair'&&has('p'))s+=5;if(A[1]==='retired'&&has('r'))s+=7;if((A[5]==='kids'||A[1]==='family')&&has('f'))s+=5;if((A[1]==='active'||A[7]==='adventure'||A[4]==='lively')&&has('x'))s+=5;if((A[7]==='training'||A[4]==='org')&&has('t'))s+=4;if((A[7]==='healing'||A[7]==='comfort')&&has('h'))s+=5;if(A[1]==='work'&&has('b'))s+=5;s+=(R[0]+R[1]+R[2]+R[3])*0.15;if(A[4]==='calm'&&R[0]>=5)s-=6;
+ return s}
+function ranked(){var out=[];Object.keys(D.BREEDS).forEach(function(k,si){D.BREEDS[k].forEach(function(r,ix){var id=D.SPLETTER[si]+ix,v=score(id,r);if(v!=null)out.push({id:id,r:r,v:v})})});
+ out.sort(function(a,b){return b.v-a.v});var top=out.length?out[0].v:0;out.forEach(function(x){x.p=Math.max(60,Math.round(97-(top-x.v)*0.9))});var res=out.slice(0,6);if(A[2]==='farm'&&(A[3]||'any')==='any'&&!res.some(function(x){return x.id[0]==='h'})){var hb=out.filter(function(x){return x.id[0]==='h'})[0];if(hb)res[5]=hb}return res}
+function bfind(id){var si=D.SPLETTER.indexOf(id[0]),k=Object.keys(D.BREEDS)[si];return k?D.BREEDS[k][+id.slice(1)]:null}
+function card(id,r,pct){return '<a href="#b-'+id+'">'+(pct?'<em class="pct">'+pct+'% '+esc(t('q'))+'</em>':'')+'<img src="img/b/'+id+'.jpg" alt="'+esc(r[0])+'" loading="lazy"><b>'+esc(r[0])+'</b><small>'+esc(r[2])+'</small></a>'}
+function show(){var i=typeOf(),P=D.PEOPLE[i],L=String.fromCharCode(65+i),ps=ranked(),sp=A[3]||'any';
+ var res=[];if(sp==='d'||sp==='any')res.push('d24');if(sp==='c'||sp==='any')res.push('c11');if(sp==='any')res.push('o3');
+ var extra=res.map(function(id){var r=bfind(id);return r?card(id,r,0):''}).join('');
+ document.getElementById('mq-result').innerHTML='<div class="mq-res"><div class="k">'+esc(t('b'))+' '+L+'</div><h3>'+esc(P[0])+'</h3><p>'+esc(P[1])+' '+esc(P[2])+'</p><div class="k">'+esc(t('var'))+'</div><div class="mq-cards">'+ps.map(function(x){return card(x.id,x.r,x.p)}).join('')+'</div>'+(extra?'<div class="k">'+esc(t('dfn'))+'</div><div class="mq-cards sm">'+extra+'</div>':'')+'<a class="btn" href="#learn">'+esc(t('u'))+'</a><a class="btn" href="#find">'+esc(t('em'))+'</a><button type="button" class="mq-again">'+esc(t('s'))+'</button></div>';
+ var bar=document.getElementById('mqBar');if(bar)bar.style.width='100%';
+ document.getElementById('mq-result').scrollIntoView({behavior:'smooth',block:'start'})}
+root.addEventListener('click',function(e){var b=e.target.closest('.mq-opt');if(b){var q=+b.dataset.q;A[q]=b.dataset.v;b.parentNode.querySelectorAll('.mq-opt').forEach(function(x){x.classList.toggle('sel',x===b)});var bar=document.getElementById('mqBar');if(bar)bar.style.width=Math.round(q/N*100)+'%';var nx=root.querySelector('.mq-step[data-step="'+(q+1)+'"]');if(nx){nx.hidden=false;setTimeout(function(){nx.scrollIntoView({behavior:'smooth',block:'center'})},150)}else show();return}
+if(e.target.closest('.mq-again')){A={};root.querySelectorAll('.mq-step').forEach(function(s,ix){s.hidden=ix>0});root.querySelectorAll('.mq-opt').forEach(function(x){x.classList.remove('sel')});document.getElementById('mq-result').innerHTML='';var bar=document.getElementById('mqBar');if(bar)bar.style.width='0';root.scrollIntoView({behavior:'smooth'})}});
+})();
+</script>
+<script id="jazz-js">
+(function(){
+const D=window.HAMMDATA||{};
+// ribbon of every breed photo
+const tr=document.getElementById('ribTrack');
+if(tr&&D.BREEDS&&D.SPLETTER){let h='';Object.keys(D.BREEDS).forEach((k,si)=>{D.BREEDS[k].forEach((r,ix)=>{const id=D.SPLETTER[si]+ix;if(r[0]&&!/senior/i.test(k))h+=`<a href="#b-${id}" tabindex="-1"><img src="img/b/${id}.jpg" alt="" loading="lazy" onerror="this.parentNode.remove()"><b>${r[0]}</b></a>`})});tr.innerHTML=h+h}
+// paw grid 100
+const pg=document.getElementById('pawGrid');
+if(pg){const P='<svg viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10" r="2.3"/><circle cx="9.5" cy="6" r="2.3"/><circle cx="14.5" cy="6" r="2.3"/><circle cx="18.5" cy="10" r="2.3"/></svg>';pg.innerHTML=P.repeat(100);
+const hits=[3,11,17,24,28,35,42,46,53,57,61,68,72,77,81,86,90,93,96,99];
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){const s=pg.children;hits.forEach((n,i)=>setTimeout(()=>s[n].classList.add('hit'),300+i*120));o.disconnect()}})},{threshold:.4}).observe(pg)}
+// count-up numbers
+function countUp(el){const t=el.textContent,m=t.match(/\d[\d.,]*/);if(!m)return;const raw=m[0];let val,fmt;
+ if(/^\d{1,3}([.,]\d{3})+$/.test(raw)){const sep=raw.replace(/\d/g,'')[0];val=+raw.replace(/[.,]/g,'');fmt=v=>Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g,sep)}
+ else{const dm=raw.match(/[.,](\d+)$/);const dec=dm?dm[1].length:0,sep=dm?raw[raw.length-dec-1]:'.';val=parseFloat(raw.replace(',','.'));fmt=v=>v.toFixed(dec).replace('.',sep)}
+ if(!(val>1))return;const st=performance.now(),dur=1800;
+ (function f(n){const p=Math.min(1,(n-st)/dur),e=1-Math.pow(1-p,3);el.textContent=t.replace(raw,fmt(val*e));if(p<1)requestAnimationFrame(f);else el.textContent=t})(st)}
+const cu=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){countUp(e.target);o.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('#problem .big, .nums b, .nums strong').forEach(el=>cu.observe(el));
+// reveal on scroll
+const rv=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('#v-home .band h2, #v-home .band .lead, .mosaic a, .step3, .act, .vs-col, .vs-mid, .story img, .paw-txt').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*.08+'s';rv.observe(el)});
+// go to quiz from anywhere
+function goQ(ev){ev.preventDefault();if(location.hash!=='#home'&&location.hash!==''){location.hash='#home'}setTimeout(()=>{const q=document.getElementById('matchq');if(q)q.scrollIntoView({behavior:'smooth'})},120)}
+document.querySelectorAll('[data-goq]').forEach(a=>a.addEventListener('click',goQ));
+// floating button: show once past the quiz, hide when quiz visible
+const fab=document.getElementById('fab'),q=document.getElementById('matchq');
+if(fab&&q){let qv=true;new IntersectionObserver(es=>{qv=es[0].isIntersecting;upd()}).observe(q);
+ function upd(){const home=q.offsetParent!==null;fab.classList.toggle('show',home&&!qv&&window.scrollY>q.offsetTop)}
+ addEventListener('scroll',upd,{passive:true});addEventListener('hashchange',()=>setTimeout(upd,200))}
+})();
+</script>
+<script id="p3-js">
+(function(){
+// manifesto: words light up with scroll
+const m=document.getElementById('manif');
+if(m){const words=m.textContent.trim().split(/\s+/);m.innerHTML=words.map(w=>'<span>'+w+'</span> ').join('');const sp=[...m.children];const last=sp.length;
+ function lit(){const r=m.getBoundingClientRect(),vh=innerHeight;let p=(vh*0.85-r.top)/(r.height+vh*0.35);p=Math.max(0,Math.min(1,p));const n=Math.round(p*last);sp.forEach((s,i)=>{s.classList.toggle('lit',i<n);s.classList.toggle('hot',i<n&&i>=last-4)})}
+ addEventListener('scroll',lit,{passive:true});lit()}
+// donation amount chips
+const btn=document.getElementById('giveBtn');
+if(btn){const base=btn.href.replace(/&amount=\d*/,'');document.querySelectorAll('.amts button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.amts button').forEach(x=>x.classList.remove('on'));b.classList.add('on');btn.href=base+(b.dataset.amt?'&amount='+b.dataset.amt:'')}))}
+// reveal new blocks
+if('IntersectionObserver' in window){const o=new IntersectionObserver((es,ob)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ob.unobserve(e.target)}})},{threshold:.15});
+ document.querySelectorAll('.gv,.give-box,.bbtl li,.book3d,.lf,.life-pic').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(i%4)*.12+'s';o.observe(el)})}
+})();
+</script>
+<script id="p4-js">
+(function(){
+var D=window.HAMMDATA||{};var T=document.getElementById('mq-t');function t(sel){var e=T&&T.querySelector(sel);return e?e.textContent:''}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bget(id){var si=(D.SPLETTER||'').indexOf(id[0]),k=D.BREEDS&&Object.keys(D.BREEDS)[si];return k?D.BREEDS[k][+id.slice(1)]:null}
+var URL='https://hammission.org/';
+function shareLinks(msg){var m=encodeURIComponent(msg+' '+URL),u=encodeURIComponent(URL);return{wa:'https://wa.me/?text='+m,fb:'https://www.facebook.com/sharer/sharer.php?u='+u+'&quote='+encodeURIComponent(msg),x:'https://twitter.com/intent/tweet?text='+m}}
+// confetti
+function confetti(){var c=document.createElement('canvas');c.className='confetti';document.body.appendChild(c);var x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;var C=['#ef7d57','#f2b33d','#1d6f86','#3aa66b','#fff7e6'],P=[];for(var i=0;i<160;i++)P.push({x:c.width/2+(Math.random()-.5)*200,y:c.height*.35,vx:(Math.random()-.5)*16,vy:-Math.random()*14-4,s:6+Math.random()*8,r:Math.random()*6,c:C[i%5]});var n=0;(function f(){x.clearRect(0,0,c.width,c.height);P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.45;p.vx*=.99;p.r+=.2;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);x.restore()});if(++n<150)requestAnimationFrame(f);else c.remove()})()}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)confetti=function(){};
+// flip cards on the mosaic
+var mo=document.getElementById('mosaic');
+function flipify(){if(!mo)return;[].forEach.call(mo.querySelectorAll('a:not(.flip)'),function(a){var id=(a.getAttribute('href')||'').replace('#b-',''),r=bget(id);if(!r)return;var front=a.innerHTML;a.classList.add('flip');a.innerHTML='<div class="flip-in"><div class="flip-f">'+front+'</div><div class="flip-b"><h4>'+esc(r[0])+'</h4><dl><dt>'+esc(t('cite'))+'</dt><dd>'+esc(r[3])+'</dd><dt>'+esc(t('abbr'))+'</dt><dd>'+esc(r[4])+'</dd></dl><span class="go">'+esc(t('big'))+' &rarr;</span></div></div>';
+ a.addEventListener('click',function(e){if(matchMedia('(hover: none)').matches&&!a.classList.contains('on')){e.preventDefault();a.classList.add('on')}})})}
+if(mo){flipify();new MutationObserver(flipify).observe(mo,{childList:true})}
+// share your match + confetti on result
+var res=document.getElementById('mq-result');
+if(res)new MutationObserver(function(){var box=res.querySelector('.mq-res');if(!box||box.querySelector('.mq-share'))return;
+ var type=(box.querySelector('h3')||{}).textContent||'',top=box.querySelector('.mq-cards a'),tn=top?(top.querySelector('b')||{}).textContent:'',tp=top&&top.querySelector('.pct')?top.querySelector('.pct').textContent.split(' ')[0]:'';
+ var msg=t('ins')+' "'+type+'". '+t('del')+': '+tn+(tp?' ('+tp+')':'')+'. '+t('kbd');var L=shareLinks(msg);
+ var d=document.createElement('div');d.className='mq-share';d.innerHTML='<div class="k">'+esc(t('small'))+'</div><div class="sharebar mini"><a class="sh-wa" target="_blank" rel="noopener" href="'+L.wa+'">WhatsApp</a><a class="sh-fb" target="_blank" rel="noopener" href="'+L.fb+'">Facebook</a><a class="sh-x" target="_blank" rel="noopener" href="'+L.x+'">X</a><button type="button" class="sh-cp">'+esc(t('mark'))+'</button></div>';
+ var cards=box.querySelectorAll('.mq-cards');var after=cards[0];after.parentNode.insertBefore(d,after.nextSibling);
+ d.querySelector('.sh-cp').addEventListener('click',function(){var b=this;try{navigator.clipboard.writeText(msg+' '+URL).then(function(){b.textContent=t('samp')+' \u2713'})}catch(e){}});
+ setTimeout(confetti,350)}).observe(res,{childList:true});
+// promise
+var boxes=[].slice.call(document.querySelectorAll('.pr input')),pb=document.getElementById('prBtn');
+boxes.forEach(function(b){b.addEventListener('change',function(){pb.disabled=!boxes.every(function(x){return x.checked})})});
+if(pb)pb.addEventListener('click',function(){var done=document.getElementById('prDone');done.hidden=false;pb.style.display='none';confetti();var L=shareLinks(document.getElementById('prMsg').textContent.trim());[].forEach.call(done.querySelectorAll('[data-pshare]'),function(a){a.href=L[a.dataset.pshare];a.target='_blank';a.rel='noopener'});done.scrollIntoView({behavior:'smooth',block:'center'})});
+// tell a rescue
+var nt=document.getElementById('nbTell');if(nt){var m=document.getElementById('nbMsg').textContent.trim();nt.href='mailto:?subject='+encodeURIComponent('Human - Animal Matching Mission')+'&body='+encodeURIComponent(m+' '+URL+'#network')}
+// reveal
+if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es,ob){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');ob.unobserve(e.target)}})},{threshold:.15});[].forEach.call(document.querySelectorAll('.pr,.nb-globe,.nb-pts span'),function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%4)*.12+'s';o.observe(el)})}
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script id="world-js">
+(function(){
+var D=window.HAMMDATA||{};var T=document.getElementById('mq-t');function t(sel){var e=T&&T.querySelector(sel);return e?e.textContent:''}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function safeUrl(u){return /^https:\/\//i.test(u||'')?u:''}
+var EM='HumanAnimalMatchingMission@yahoo.com';
+// breed list for the form
+var sel=document.getElementById('afBreed');
+if(sel&&D.BREEDS){var h='';Object.keys(D.BREEDS).forEach(function(k,si){h+='<optgroup label="'+esc(k)+'">';D.BREEDS[k].forEach(function(r,ix){h+='<option value="'+D.SPLETTER[si]+ix+'">'+esc(r[0])+'</option>'});h+='</optgroup>'});sel.innerHTML=h}
+// form -> email
+var f=document.getElementById('addanimal');
+if(f)f.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(f),lines=[];var lab={};[].forEach.call(f.querySelectorAll('label'),function(l){var i=l.querySelector('input,select,textarea');if(i)lab[i.name]=l.firstChild.textContent.trim()});
+ fd.forEach(function(v,k){if(k==='breed'){var o=sel.options[sel.selectedIndex];v=(o?o.text:'')+' ['+v+']'}lines.push((lab[k]||k)+': '+v)});
+ var at=document.getElementById('afT');var subj=at.querySelector('b').textContent+': '+fd.get('animal')+' ('+fd.get('city')+', '+fd.get('country')+')';
+ var body=lines.join('\n')+'\n\n'+at.querySelector('i').textContent;
+ location.href='mailto:'+EM+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body)});
+document.querySelectorAll('[data-goadd]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();f.scrollIntoView({behavior:'smooth',block:'start'})})});
+// data
+var AN=[];
+function counts(){var r={},c={};AN.forEach(function(a){r[a.rescue]=1;c[a.country]=1});document.getElementById('wAnimals').textContent=AN.length;document.getElementById('wRescues').textContent=Object.keys(r).length;document.getElementById('wCountries').textContent=Object.keys(c).length;var fp=document.querySelector('.w-first');if(fp&&AN.length)fp.style.display='none';[].forEach.call(document.querySelectorAll('.w-count'),function(x){x.style.display=AN.length?'':'none'})}
+function bname(id){var si=(D.SPLETTER||'').indexOf((id||' ')[0]),k=D.BREEDS&&Object.keys(D.BREEDS)[si],r=k&&D.BREEDS[k][+id.slice(1)];return r?r[0]:''}
+function popup(a){var img=safeUrl(a.photo)||(a.photo&&/^[\w.-]+\.(jpg|jpeg|png|webp)$/i.test(a.photo)?'animals/'+a.photo:'');var link=safeUrl(a.link);
+ return (img?'<img src="'+esc(img)+'" alt="">':'')+'<b>'+esc(a.name)+'</b><br>'+esc(bname(a.breed)||a.breedText||'')+(a.age?', '+esc(a.age):'')+'<br>'+esc(a.city)+', '+esc(a.country)+'<br><i>'+esc(a.rescue)+'</i>'+(link?'<br><a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(t('time'))+' &rarr;</a>':'')}
+// map
+var map=null;
+function initMap(){var el=document.getElementById('wmap');if(!el||!window.L||map)return;
+ map=L.map(el,{scrollWheelZoom:false,worldCopyJump:true}).setView([22,-20],2);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(map);
+ var hq=L.divIcon({className:'',html:'<div class="hpin hq" style="width:26px;height:26px"></div>',iconSize:[26,26],iconAnchor:[13,26]});
+ L.marker([30.2672,-97.7431],{icon:hq}).addTo(map).bindPopup('<b>Human - Animal Matching Mission</b><br>Austin, Texas');
+ var ic=L.divIcon({className:'',html:'<div class="hpin" style="width:22px;height:22px"></div>',iconSize:[22,22],iconAnchor:[11,22]});
+ AN.forEach(function(a){if(typeof a.lat==='number'&&typeof a.lng==='number')L.marker([a.lat,a.lng],{icon:ic}).addTo(map).bindPopup(popup(a))})}
+var wm=document.getElementById('wmap');
+if(wm&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){initMap();o.disconnect()}},{rootMargin:'300px'}).observe(wm)}
+fetch('animals.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():[]}).then(function(d){AN=Array.isArray(d)?d.filter(function(a){return a&&a.name&&a.status!=='adopted'}):[];counts();if(map){map.remove();map=null;initMap()}}).catch(function(){});
+// matcher: real animals for the top matches
+var res=document.getElementById('mq-result');
+if(res)new MutationObserver(function(){var box=res.querySelector('.mq-res');if(!box||box.querySelector('.mq-world')||!AN.length)return;
+ var ids=[].map.call(box.querySelectorAll('.mq-cards a'),function(a){return(a.getAttribute('href')||'').replace('#b-','')});
+ var hits=AN.filter(function(a){return ids.indexOf(a.breed)>-1}).slice(0,6);if(!hits.length)return;
+ var d=document.createElement('div');d.className='mq-world';d.innerHTML='<div class="k">'+esc(t('data'))+'</div><div class="mq-cards">'+hits.map(function(a){var img=safeUrl(a.photo)||(a.photo?'animals/'+a.photo:'img/b/'+a.breed+'.jpg'),link=safeUrl(a.link)||'#world';return '<a href="'+esc(link)+'"'+(safeUrl(a.link)?' target="_blank" rel="noopener"':'')+'><img src="'+esc(img)+'" alt="'+esc(a.name)+'" loading="lazy"><b>'+esc(a.name)+'</b><small class="loc">'+esc(a.city)+', '+esc(a.country)+'</small><small>'+esc(a.rescue)+'</small></a>'}).join('')+'</div>';
+ var first=box.querySelector('.mq-cards');first.parentNode.insertBefore(d,first.nextSibling)}).observe(res,{childList:true});
+})();
+</script>
+</body>
+</html>
